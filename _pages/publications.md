@@ -229,17 +229,6 @@ toc: true
       </div>
     </div>
 
-    <div class="pub-item">
-      <img class="pub-thumb" src="../assets/images/paper/taslp_ale.png" alt="Mels-TTS">
-      <div class="pub-info">
-        <p class="pub-title">End-to-End Sleep Sound Event Detection from Ambient Audio via Adaptive Line Enhancer Confidence Fusion</p>
-        <p class="pub-authors"><span class="first-author">Chanwoo Park</span> and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
-        <p class="pub-venue">
-        IEEE Trans. On Audio, Speech and Language Processing (TASLP), Nov. 2026.
-        <span style="color: red;">(JIF Top 8.5 % in the JCR category of "Acoustics")</span>
-        </p>
-      </div>
-    </div>
 
     <div class="pub-item">
       <img class="pub-thumb" src="../assets/images/paper/higraph.PNG" alt="Mels-TTS">
@@ -278,6 +267,18 @@ Processing (EMNLP) (Findings), Oct. 2026.
         <p class="pub-title">Adaptive Line Enhancer-Derived ECG Separation and Weighted Reconstruction for Sleep Apena Detection</p>
         <p class="pub-authors"><span class="first-author">Iksoo Choi</span>, Chanwoo Park, <span class="pi-author">Kyung-Joon Park</span><sup>*</sup> and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE Biomedical Circuits And Systems (BioCAS), Oct. 2026.</p>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <img class="pub-thumb" src="../assets/images/paper/taslp_ale.png" alt="Mels-TTS">
+      <div class="pub-info">
+        <p class="pub-title">End-to-End Sleep Sound Event Detection from Ambient Audio via Adaptive Line Enhancer Confidence Fusion</p>
+        <p class="pub-authors"><span class="first-author">Chanwoo Park</span> and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
+        <p class="pub-venue">
+        IEEE Trans. On Audio, Speech and Language Processing (TASLP), Sept. 2026.
+        <span style="color: red;">(JIF Top 8.5 % in the JCR category of "Acoustics")</span>
+        </p>
       </div>
     </div>
 
