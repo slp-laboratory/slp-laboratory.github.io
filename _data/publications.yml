@@ -78,6 +78,24 @@
       doi       = {10.1109/jbhi.2026.3756002},
       url       = {https://doi.org/10.1109/jbhi.2026.3756002}
     }
+- title: 'PreHypo: Financial Document Question Answering with Two Types of Hypothetical Questions and a Preconstructed Chunk Graph'
+  authors: '[Yeun Woo Sung], Giyong Kim and {Chanwoo Kim}*'
+  venue: Proc. Annual Conference of KIPS (ACK 2026), Vol. 33, No. 2, Nov. 2026, pp. 919&ndash;922 (in Korean).
+  year: 2026
+  type: domestic
+  short: ACK
+  image: /assets/images/paper/ack2026_prehypo.png
+  bibtex: |
+    @inproceedings{sung2026prehypo,
+      title     = {PreHypo: Financial Document Question Answering with Two Types of Hypothetical Questions and a Preconstructed Chunk Graph (in Korean)},
+      author    = {Sung, Yeun Woo and Kim, Giyong and Kim, Chanwoo},
+      booktitle = {Proc. Annual Conference of KIPS (ACK 2026)},
+      volume    = {33},
+      number    = {2},
+      pages     = {919--922},
+      month     = {nov},
+      year      = {2026}
+    }
 - title: 'HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment'
   authors: '[Hyunku Kang], Eunseo Choi, Ireh Kim and {Chanwoo Kim}*'
   venue: Proc. Empirical Methods in Natural Language Processing (EMNLP) (Findings), Oct. 2026.

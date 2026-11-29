@@ -418,11 +418,14 @@ toc: true
         {%- if v.name == name and f.type != "journal" and f.type != "book" -%}, {{ v.name }}: {{ v.size }}{%- endif -%}
       {%- endfor -%}{%- endfor -%}
       {%- for s in (1..y.size) reversed -%}{%- for v in venues -%}{%- assign f = v.items | first -%}
-        {%- unless venue_order contains v.name or venue_last contains v.name or f.type == "journal" or f.type == "book" -%}{%- if v.size == s -%}, {{ v.name }}: {{ v.size }}{%- endif -%}{%- endunless -%}
+        {%- unless venue_order contains v.name or venue_last contains v.name or f.type == "journal" or f.type == "book" or f.type == "domestic" -%}{%- if v.size == s -%}, {{ v.name }}: {{ v.size }}{%- endif -%}{%- endunless -%}
       {%- endfor -%}{%- endfor -%}
       {%- for name in venue_last -%}{%- for v in venues -%}
         {%- if v.name == name -%}, {{ v.name }}: {{ v.size }}{%- endif -%}
       {%- endfor -%}{%- endfor -%}
+      {%- for v in venues -%}{%- assign f = v.items | first -%}
+        {%- if f.type == "domestic" -%}, {{ v.name }} (Domestic): {{ v.size }}{%- endif -%}
+      {%- endfor -%}
     {%- endcapture %}
     <p class="year-count">{{ vline | remove_first: ", " }}</p>
 {% for p in y.items %}
