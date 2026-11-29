@@ -204,6 +204,13 @@ toc: true
     </div>
   </div>
 
+  <h2>Societies &amp; Committees</h2>
+  <ul class="tl">
+    <li><span class="d">2025.01 &ndash; Present</span><span class="t">Vice Chair, Acoustical Society of Korea</span></li>
+    <li><span class="d">2025.01 &ndash; Present</span><span class="t">Vice Chair, IEEE Signal Processing Society Seoul Chapter</span></li>
+    <li><span class="d">2022.01 &ndash; 2024</span><span class="t">Member, Seoul AI Promotion Committee</span></li>
+  </ul>
+
   <h2>Awards &amp; Honors</h2>
   <ul class="tl">
     <li><span class="d">2025.02</span><span class="t">IEEE Signal Processing Society Newsletter, Member Highlight <a class="art" href="https://signalprocessingsociety.org/newsletter/2025/02/member-highlight-dr-chanwoo-kim">Article</a></span></li>
@@ -218,7 +225,6 @@ toc: true
   </ul>
 
   <h2>Professional Activities</h2>
-  <h3>Conferences</h3>
   <ul class="tl">
     <li><span class="d">2026.09</span><span class="t">Area Chair, INTERSPEECH 2026</span></li>
     <li><span class="d">2025.12</span><span class="t">General Chair, IEEE Automatic Speech Recognition and Understanding Workshop (ASRU) 2025</span></li>
@@ -226,12 +232,6 @@ toc: true
     <li><span class="d">2022.09</span><span class="t">Industry Liaison Chair, INTERSPEECH 2022</span></li>
     <li><span class="d">2021</span><span class="t">Senior Program Committee, AAAI 2021</span></li>
     <li><span class="d">2020</span><span class="t">Session Chair, INTERSPEECH 2020</span></li>
-  </ul>
-  <h3>Societies &amp; Committees</h3>
-  <ul class="tl">
-    <li><span class="d">2025.01 &ndash; Present</span><span class="t">Vice Chair, Acoustical Society of Korea</span></li>
-    <li><span class="d">2025.01 &ndash; Present</span><span class="t">Vice Chair, IEEE Signal Processing Society Seoul Chapter</span></li>
-    <li><span class="d">2022.01 &ndash; 2024</span><span class="t">Member, Seoul AI Promotion Committee</span></li>
   </ul>
 
   <h2>Courses</h2>
