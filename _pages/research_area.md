@@ -6,25 +6,31 @@ toc: true
 #  nav: "docs"
 ---
 
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Technology Services</title>
+
+
 <style>
-  body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
-  .section { display: flex; align-items: center; justify-content: space-around; padding: 40px 20px; background: #081c24; color: white; border-radius: 25px;}
-  .section:nth-child(even) { background: #032539; }
-  .content { width: 50%; }
-  .image { width: 40%; height: auto; border-radius: 10px; margin-top: 50px;}
-  .section h2 { font-size: 24px; margin-bottom: 20px; }
-  .section p, li { font-size: 16px !important; line-height: 1.5;}
-  .section ul { list-style: none; padding: 0; }
-  .features-list li:before {content: "✔"; color: limegreen; margin-right: 10px; font-size: 16px;}
-  .image img {width: 100%; height: 300px; object-fit: cover; border-radius: 10px;}
+  .section {
+    display: flex; align-items: center; justify-content: space-between; gap: 40px;
+    padding: 40px 44px; margin: 0 0 28px; color: #fff; border-radius: 18px;
+    background: linear-gradient(135deg, #0b2545 0%, #13315c 100%);
+    box-shadow: 0 10px 28px rgba(11,37,69,0.15);
+  }
+  .section:nth-of-type(even) { flex-direction: row-reverse; background: linear-gradient(135deg, #13315c 0%, #1d4ed8 100%); }
+  .content { flex: 1 1 55%; }
+  .image { flex: 1 1 40%; }
+  .section h2 { font-size: 24px; margin: 0 0 14px; color: #fff; border: none; }
+  .section p, .section li { font-size: 16px !important; line-height: 1.6; color: #e5edf8; }
+  .section ul { list-style: none; padding: 0; margin: 14px 0 0; }
+  .section li { margin: 0 0 8px; padding-left: 26px; position: relative; }
+  .features-list li:before { content: "✔"; color: #7dd3fc; position: absolute; left: 0; font-size: 15px; }
+  .image img { width: 100%; height: 300px; object-fit: cover; border-radius: 12px; background: #fff; display: block; }
+  @media (max-width: 800px) {
+    .section, .section:nth-of-type(even) { flex-direction: column; padding: 26px 20px; gap: 20px; }
+    .image img { height: 220px; }
+  }
 </style>
-</head>
-<body>
+
+
 <div class="section">
   <div class="content">
     <h2>1. Generative Speech/Language Model</h2>
@@ -111,5 +117,4 @@ toc: true
     <img src="../assets/images/research_area/biomedical.png" alt="Biomedical AI">
   </div>
 </div>
-</body>
-</html>
+

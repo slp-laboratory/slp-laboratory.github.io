@@ -88,3 +88,59 @@ and maintains a balanced visual hierarchy relative to the massive header.
     letter-spacing: 0;   /* Reset any inherited tight tracking */
   }
 }
+
+/* ==========================================================================
+   SLP Lab site-wide polish
+   ========================================================================== */
+$slp-navy: #0b2545;
+$slp-blue: #1d4ed8;
+$slp-crimson: #8b0029;
+
+body,
+.masthead,
+.page__content,
+.page__footer {
+  font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+
+/* Masthead / navigation */
+.masthead {
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 10px rgba(11, 37, 69, 0.06);
+  background: #fff;
+}
+.greedy-nav {
+  background: #fff;
+  a {
+    font-weight: 600;
+    color: $slp-navy;
+    transition: color 0.15s ease;
+    &:hover { color: $slp-crimson; }
+  }
+  .visible-links a:before {
+    background: $slp-crimson;
+    height: 3px;
+  }
+  .site-logo img { max-height: 2.6rem; }
+}
+
+/* Page titles */
+.page__title {
+  color: $slp-navy;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+/* Links */
+.page__content a:not(.slp-btn):not(.pub-link):not(.pub-doi):not(.slp-card) {
+  color: $slp-blue;
+}
+
+/* Footer */
+.page__footer {
+  background: $slp-navy;
+  color: #cbd5e1;
+  border-top: 4px solid $slp-crimson;
+  a { color: #fff; }
+  .page__footer-copyright { color: #cbd5e1; }
+}

@@ -15,27 +15,35 @@ toc: true
 
 ## M. S. Students -->
 
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ph.D. Students</title>
+
+
 <style>
-  body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
-  .container { width: 95%; max-width: 1000px; margin: 20px auto; padding: 20px; background-color: #fff; }
-  .profile { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
-  .student { background: #e9e9e9; padding: 10px; border-radius: 10px; }
-  .info { margin-left: 20px; margin-top: 10px;}
-  .name { font-size: 17px; font-weight: bold; }
-  .email { margin-top: 5px; font-size: 16px; }
-  ul { padding-left: 10px; text-align: left; }
-  .container li { font-size: 16px !important;}
-  .student img { width: 289px; height: 385px; object-fit:cover; border-radius: 10px; display: block; margin: 0 auto; }
+  .container { width: 100%; max-width: 1300px; margin: 10px auto; padding: 10px 8px 60px; }
+  .container h1 {
+    margin: 40px 0 18px; padding: 2px 0 2px 12px; font-size: 24px; color: #0b2545;
+    border-left: 5px solid #8b0029; border-bottom: none;
+  }
+  .container h1 .count { font-size: 0.7em; color: #5b6472; font-weight: 700; }
+  .profile { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 22px; }
+  .student {
+    background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden;
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .student:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(11,37,69,0.14); }
+  .student img { width: 100%; aspect-ratio: 3 / 4; height: auto; object-fit: cover; display: block; }
+  .info { padding: 14px 16px 16px; }
+  .name { font-size: 17px; font-weight: 800; color: #0b2545; }
+  .email { margin-top: 4px; font-size: 13px; color: #4b5563; word-break: break-all; }
+  .info ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+  .container .info li {
+    font-size: 12px !important; font-weight: 600; color: #1d4ed8; background: #eff6ff;
+    border: 1px solid #bfdbfe; border-radius: 999px; padding: 2px 10px; margin: 0;
+  }
 </style>
-</head>
-<body>
+
+
 <div class="container">
-  <h1>Ph.D. & MS/Ph.D. Students</h1>
+  <h1>Ph.D. & MS/Ph.D. Students <span class="count">(12)</span></h1>
   <div class="profile">
     <div class="student" data-nosnippet>
       <img src="../assets/images/member/tahir.png" alt="Tahir Sher">
@@ -62,9 +70,9 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/Eunseo.jpg" alt="Enseo Choi">
+      <img src="../assets/images/member/Eunseo.jpg" alt="Eunseo Choi">
       <div class="info">
-        <div class="name">Enseo Choi (최은서)</div>
+        <div class="name">Eunseo Choi (최은서)</div>
         <div class="email"><strong>Email</strong>: ces4669@korea.ac.kr</div>
         <ul>
           <li>Speech Recognition</li>
@@ -74,7 +82,7 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/kyoungseok.png" alt="Ham Yanghun">
+      <img src="../assets/images/member/kyoungseok.png" alt="Kyungseok Oh">
       <div class="info">
         <div class="name"> Kyungseok Oh (오경석)</div>
         <div class="email"><strong>Email</strong>: lshh0000@korea.ac.kr </div>
@@ -86,7 +94,7 @@ toc: true
       </div>
     </div>
      <div class="student" data-nosnippet>
-      <img src="../assets/images/member/TaewooKim.png" alt="Ham Yanghun">
+      <img src="../assets/images/member/TaewooKim.png" alt="Taewoo Kim">
       <div class="info">
         <div class="name"> Taewoo Kim (김태우)</div>
         <div class="email"><strong>Email</strong>: rlataewoo@gmail.com </div>
@@ -110,7 +118,7 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/buzzi2.JPG" alt="Ham Yanghun">
+      <img src="../assets/images/member/buzzi2.JPG" alt="Hayoung Lim">
       <div class="info">
         <div class="name"> Hayoung Lim (임하영)</div>
         <div class="email"><strong>Email</strong>: hayoung10.lim@gmail.com </div>
@@ -147,7 +155,7 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/seoungwoon.jpg" alt="Ham Yanghun">
+      <img src="../assets/images/member/seoungwoon.jpg" alt="Seongwoon Cho">
       <div class="info">
         <div class="name"> Seongwoon Cho (조성운)</div>
         <div class="email"><strong>Email</strong>: swjo@korea.ac.kr </div>
@@ -159,7 +167,7 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/yang-hoon.JPG" alt="Ham Yanghun">
+      <img src="../assets/images/member/yang-hoon.JPG" alt="Yanghun Ham">
       <div class="info">
         <div class="name"> Yanghun Ham (함양훈)</div>
         <div class="email"><strong>Email</strong>: eric9898@naver.com </div>
@@ -171,7 +179,7 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/kimjihan.jpg" alt="Ham Yanghun">
+      <img src="../assets/images/member/kimjihan.jpg" alt="Jihan Kim">
       <div class="info">
         <div class="name"> Jihan Kim (김지한)</div>
         <div class="email"><strong>Email</strong>: jihankim@korea.ac.kr </div>
@@ -186,7 +194,7 @@ toc: true
   </div>
 </div>
 <div class="container">
-  <h1>Master Students</h1>
+  <h1>Master Students <span class="count">(7)</span></h1>
     <div class="profile">
      <div class="student" data-nosnippet>
       <img src="../assets/images/member/In-sub.png" alt="Inseop Shin">
@@ -224,7 +232,7 @@ toc: true
       </div>
       </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/buzzi2.JPG" alt="Yerin Ryu">
+      <img src="../assets/images/member/buzzi2.JPG" alt="Hyowon Ahn">
       <div class="info">
         <div class="name"> Hyowon Ahn (안효원)</div>
         <div class="email"><strong>Email</strong>: hw1204@korea.ac.kr </div>
@@ -236,7 +244,7 @@ toc: true
       </div>
     </div>
       <div class="student" data-nosnippet>
-      <img src="../assets/images/member/dongjun.jpg" alt="Ham Yanghun">
+      <img src="../assets/images/member/dongjun.jpg" alt="Dongjun Kim">
       <div class="info">
         <div class="name"> Dongjun Kim (김동준)</div>
         <div class="email"><strong>Email</strong>: djunkim@korea.ac.kr </div>
@@ -248,7 +256,7 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/Nathanael_Senjaya.jpg" alt="Ham Yanghun">
+      <img src="../assets/images/member/Nathanael_Senjaya.jpg" alt="Nathanael Senjaya">
       <div class="info">
         <div class="name"> Nathanael Senjaya</div>
         <div class="email"><strong>Email</strong>: senjayanathanael@gmail.com </div>
@@ -260,7 +268,7 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/semin.jpg" alt="Ham Yanghun">
+      <img src="../assets/images/member/semin.jpg" alt="Semin Kim">
       <div class="info">
         <div class="name"> Semin Kim (김세민)</div>
         <div class="email"><strong>Email</strong>: smin1363@naver.com </div>
@@ -275,10 +283,10 @@ toc: true
   </div>
 </div>
 <div class="container">
-  <h1>Research Interns</h1>
+  <h1>Research Interns <span class="count">(3)</span></h1>
     <div class="profile">
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/jihan.jpeg" alt="Ham Yanghun">
+      <img src="../assets/images/member/jihan.jpeg" alt="Jeehan Ahn">
       <div class="info">
         <div class="name"> Jeehan Ahn (안지한)</div>
         <div class="email"><strong>Email</strong>: ajhan5552@gmail.com </div>
@@ -290,7 +298,7 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/minwoo.jpg" alt="Ham Yanghun">
+      <img src="../assets/images/member/minwoo.jpg" alt="Minwoo Chun">
       <div class="info">
         <div class="name"> Minwoo Chun (천민우)</div>
         <div class="email"><strong>Email</strong>: minwoce@gmail.com </div>
@@ -302,7 +310,7 @@ toc: true
       </div>
     </div>
     <div class="student" data-nosnippet>
-      <img src="../assets/images/member/jaehee.jpg" alt="Ham Yanghun">
+      <img src="../assets/images/member/jaehee.jpg" alt="Jayhee Kim">
       <div class="info">
         <div class="name"> Jayhee Kim (김재희)</div>
         <div class="email"><strong>Email</strong>: kimjayhee323@gmail.com </div>
@@ -338,5 +346,5 @@ toc: true
 </div>
   
 <script src="/assets/js/easteregg.js"></script>
-</body>
-</html>
+
+
