@@ -147,7 +147,7 @@ toc: true
       </div>
     </div>
     <div class="cv-item">
-      <div class="cv-logo mono">i-S</div>
+      <div class="cv-logo"><img src="../assets/images/logos/i-scream.svg" alt="I-Scream Media"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">I-Scream Media</span><span class="cv-date">2025.03 &ndash; 2026.02</span></div>
         <div class="cv-role">Independent Director</div>
