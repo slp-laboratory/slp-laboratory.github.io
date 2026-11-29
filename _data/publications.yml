@@ -19,6 +19,39 @@
 #
 # To add a new paper: copy an entry, put it at the right place (newest first) and edit it.
 
+- title: Dissecting Metric-Aligned Reinforcement Learning for AudioLLM Clinical Note Generation
+  authors: '[Jeehan Ahn], Giyong Kim and {Chanwoo Kim}*'
+  venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, 2026.
+  year: 2026
+  type: conference
+  short: SLT
+  award: Ranked 2nd, BeTraC 2026 Heavyweight Track
+  url: https://github.com/slp-lab-research/BeTraC-challenge-2026/tree/main/Heavyweight-track
+  url_label: Code
+  bibtex: |
+    @inproceedings{ahn2026dissecting,
+      title     = {Dissecting Metric-Aligned Reinforcement Learning for AudioLLM Clinical Note Generation},
+      author    = {Ahn, Jeehan and Kim, Giyong and Kim, Chanwoo},
+      booktitle = {Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track},
+      year      = {2026}
+    }
+- title: Faithfulness Has a Price for End-to-End Audio-Grounded Clinical Note Generation
+  authors: '[Jeehan Ahn], Giyong Kim and {Chanwoo Kim}*'
+  venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, 2026.
+  year: 2026
+  type: conference
+  short: SLT
+  image: /assets/images/paper/slt2026_faithfulness.png
+  award: Ranked 3rd, BeTraC 2026 Lightweight Track
+  url: https://github.com/slp-lab-research/BeTraC-challenge-2026/tree/main/Lightweight-track
+  url_label: Code
+  bibtex: |
+    @inproceedings{ahn2026faithfulness,
+      title     = {Faithfulness Has a Price for End-to-End Audio-Grounded Clinical Note Generation},
+      author    = {Ahn, Jeehan and Kim, Giyong and Kim, Chanwoo},
+      booktitle = {Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track},
+      year      = {2026}
+    }
 - title: Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification
   authors: '[Chanwoo Park], Iksoo Choi, and {Chanwoo Kim}*'
   venue: IEEE Journal of Biomedical and Health Informatics (J-BHI), Nov. 2026.
