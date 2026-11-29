@@ -1,0 +1,44 @@
+# Lab news shown on the home page (newest first). tag: PAPER, LAB, AWARD, ...
+
+- date: '2026.11'
+  tag: PAPER
+  text: Paper on self-supervised multi-band EEG representation learning for dementia classification published in IEEE J-BHI.
+- date: '2026.10'
+  tag: PAPER
+  text: Two papers (HiGraph, TOOLDF) presented at EMNLP 2026 (Findings).
+- date: '2026.10'
+  tag: PAPER
+  text: Two papers presented at IEEE BioCAS 2026.
+- date: '2026.09'
+  tag: PAPER
+  text: Four papers presented at INTERSPEECH 2026, including one in the Long Paper Track.
+- date: '2026.09'
+  tag: PAPER
+  text: Paper on sleep sound event detection published in IEEE/ACM TASLP.
+- date: '2026.07'
+  tag: PAPER
+  text: LMMSE published in Information Sciences.
+- date: '2026.06'
+  tag: PAPER
+  text: One paper presented at IJCNN 2026.
+- date: '2026.05'
+  tag: PAPER
+  text: One paper presented at ICASSP 2026.
+- date: '2025.12'
+  tag: PAPER
+  text: One paper presented at IEEE ASRU 2025.
+- date: '2025.11'
+  tag: PAPER
+  text: Paper on chain-of-thought reasoning for Alzheimer's disease detection published in IEEE TNSRE.
+- date: '2025.03'
+  tag: LAB
+  text: One integrated Ph.D. student and three M.S. students joined the lab.
+- date: '2024.09'
+  tag: LAB
+  text: One Ph.D. student and two M.S. students joined the lab.
+- date: '2024.03'
+  tag: LAB
+  text: Two M.S. students joined the lab.
+- date: '2024.03'
+  tag: LAB
+  text: Speech and Language Processing Lab was founded at Korea University.

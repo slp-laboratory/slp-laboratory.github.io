@@ -1,0 +1,274 @@
+# Patent list (newest first). kind: us = US patent issued, kr = Korea patent issued,
+# app = US patent application. {Name} = Prof. Chanwoo Kim (blue).
+
+- title: System and method for recognizing user's speech
+  inventors: '{Chanwoo Kim}, D. N. Gowda, K. Kim, and K. Lee'
+  kind: us
+  number: US 11,523,310
+  date: Dec. 20, 2022.
+  year: 2022
+- title: System and method for modifying speech recognition result
+  inventors: '{Chanwoo Kim}, D. N. Gowda, A. Garg, and K. Lee'
+  kind: us
+  number: US 11,521,619
+  date: Dec. 6, 2022.
+  year: 2022
+- title: Server that supports speech recognition of device, and operation method of the server
+  inventors: '{Chanwoo Kim}, J. Sichen, K. Lee, D. N. Gowda, and K. Kim'
+  kind: us
+  number: US 11,514,916
+  date: Nov. 29, 2022.
+  year: 2022
+- title: Auralization for multi-microphone devices
+  inventors: R. Nongpiur, A. Misra, and {Chanwoo Kim}
+  kind: us
+  number: US 11,470,419
+  date: Oct. 11, 2022.
+  year: 2022
+- title: Query endpointing based on lip detection
+  inventors: '{Chanwoo Kim}, R. Nongpiur, and M. Bacchiani'
+  kind: us
+  number: US 11,308,963
+  date: Apr. 19, 2022.
+  year: 2022
+- title: Method and device for speech recognition
+  inventors: D. N. Gowda, K. Kim, A. Garg, and {Chanwoo Kim}
+  kind: us
+  number: US 11,302,331
+  date: Apr. 12, 2022.
+  year: 2022
+- title: Device-specific multi-channel data compression neural network
+  inventors: '{Chanwoo Kim}, R. C. Nongpiur, and T. Sainath'
+  kind: us
+  number: US 10,490,198
+  date: Nov. 26, 2019.
+  year: 2019
+- title: Speech recognition using acoustic features in conjunction with distance information
+  inventors: '{Chanwoo Kim}, R. C. Nongpiur, V. Peddinti, and M. Bacchiani'
+  kind: us
+  number: US 10,339,929
+  date: July 2, 2019.
+  year: 2019
+- title: query endpointing based on lip detection
+  inventors: '{Chanwoo Kim}, R. C. Nongpiur, and M. Bacchiani'
+  kind: us
+  number: US 10,332,515
+  date: June 25, 2019.
+  year: 2019
+- title: Sound source estimation using neural networks
+  inventors: '{Chanwoo Kim}, R. C. Nongpiur, and A. Narayanan'
+  kind: us
+  number: US 10,063,965
+  date: Aug. 28, 2018.
+  year: 2018
+- title: Auralization for multi-microphone devices
+  inventors: '{Chanwoo Kim}, R. C. Nongpiur, and A. Misra'
+  kind: us
+  number: US 9,992,570
+  date: June 5, 2018.
+  year: 2018
+- title: Device specific multi-channel data compression
+  inventors: '{Chanwoo Kim}, R. C. Nongpiur, and T. Sainath'
+  kind: us
+  number: US 9,875,747
+  date: Jan. 23, 2018.
+  year: 2018
+- title: Target object angle determination using multiple cameras, United States Patents
+  inventors: C. Khwand and {Chanwoo Kim}
+  kind: us
+  number: US 9,269,146
+  date: Feb. 23, 2016.
+  year: 2016
+- title: Multi-microphone Audio Source Separation Based On Combined Statistical Angle Distributions
+  inventors: '{Chanwoo Kim} and C. Khwand'
+  kind: us
+  number: US 9,131,295
+  date: Sept. 8, 2015.
+  year: 2015
+- title: Signal separation system and method for automatically selecting threshold to separate sound sources
+  inventors: '{Chanwoo Kim}, K. Eom, J. Lee, and R. M. Stern'
+  kind: us
+  number: US 8,718,293
+  date: May 6, 2014.
+  year: 2014
+- title: Automatically optimizing capture of images of one or more subjects
+  inventors: '{Chanwoo Kim}, C. Khawand, and J. Moon'
+  kind: app
+  number: US 2012/0300092
+  date: Nov. 29, 2012.
+  year: 2012
+  url: http://www.lens.org/lens/patent/US_2012_0300092_A1
+- title: Formants extracting method combining spectral peak picking and roots extraction
+  inventors: '{Chanwoo Kim}'
+  kind: us
+  number: US 8,000,959
+  date: Aug. 16, 2011.
+  year: 2011
+- title: Speech distinction method
+  inventors: '{Chanwoo Kim}'
+  kind: us
+  number: US 7,761,294
+  date: July 20, 2010.
+  year: 2010
+- title: Synchronizing video/audio data of mobile communication terminal
+  inventors: K. Seo and {Chanwoo Kim}
+  kind: us
+  number: US 7,710,943
+  date: May 4, 2010.
+  year: 2010
+- title: Method of filtering speech signals to enhance quality of speech and apparatus thereof
+  inventors: '{Chanwoo Kim}'
+  kind: us
+  number: US 7,590,524
+  date: Sept. 15, 2009.
+  year: 2009
+- title: Baseband modem for speech recognition and mobile communication terminal using the same
+  inventors: '{Chanwoo Kim}'
+  kind: us
+  number: US 7,593,853
+  date: Sept. 22, 2009.
+  year: 2009
+- title: Mobile device and method for preventing undesired key depression in the same
+  inventors: '{Chanwoo Kim}'
+  kind: us
+  number: US 7,602,377
+  date: Oct. 13, 2009.
+  year: 2009
+- title: Speech coding apparatus with perceptual weighting and method therefor
+  inventors: '{Chanwoo Kim}'
+  kind: us
+  number: US 7,603,271
+  date: Oct. 13, 2009.
+  year: 2009
+- title: Telephone number retrieval system and method
+  inventors: '{Chanwoo Kim}'
+  kind: us
+  number: US 7,356,356
+  date: Apr. 8, 2008.
+  year: 2008
+- title: A mobile terminal having a support power pack
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0677397
+  date: Jan. 26, 2007.
+  year: 2007
+- title: Separable mobile terminal
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0677347
+  date: Jan. 26, 2007.
+  year: 2007
+- title: Voice coding/decoding method, and apparatus for the same
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0672355
+  date: Jan. 16, 2007.
+  year: 2007
+- title: Mobile phone
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0677304
+  date: Jan., 2007.
+  year: 2007
+- title: A multi-party system and method for requires reduced computational amount
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0733713
+  date: June 23, 2007.
+  year: 2007
+- title: Apparatus for removing noise by using hands-free mike of mobile terminal
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0739178
+  date: July 6, 2007.
+  year: 2007
+- title: Voice coding/decoding method and apparatus
+  inventors: '{Chanwoo Kim}'
+  kind: app
+  number: US 2006/0015330
+  date: Jan. 19, 2006.
+  year: 2006
+  url: http://www.lens.org/lens/patent/US_2006_0015330_A1
+- title: Voice coding apparatus and method using PLP in mobile communications terminal
+  inventors: '{Chanwoo Kim}'
+  kind: app
+  number: US 2006/0025991
+  date: Feb 2, 2006.
+  year: 2006
+  url: http://www.lens.org/lens/patent/US_2006_0025991_A1
+- title: Mobile terminal having support power pack
+  inventors: '{Chanwoo Kim}'
+  kind: app
+  number: US 2006/0111155
+  date: May 25, 2006.
+  year: 2006
+  url: http://www.lens.org/lens/patent/US_2006_0111155_A1
+- title: Method for extracting feature vectors for speech recognition
+  inventors: '{Chanwoo Kim}'
+  kind: app
+  number: US 2006/0129392
+  date: June 15, 2006.
+  year: 2006
+  url: http://www.lens.org/lens/patent/US_2006_0129392_A1
+- title: Slide type mobile communication terminal applying subdisplay device
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0560919
+  date: March 7, 2006.
+  year: 2006
+- title: A method and a apparatus of synchronization videosignal with audio signal for mobile phone
+  inventors: '{Chanwoo Kim} and K. Seo'
+  kind: kr
+  number: Korea 10-0565333
+  date: March, 2006.
+  year: 2006
+- title: Guidance method and apparatus for telephone number
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0595610
+  date: June, 2006.
+  year: 2006
+- title: Key pushing prevention method for portable apparatus
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0595614
+  date: June 23, 2006.
+  year: 2006
+- title: A method and a apparatus of advanced low bit rate linear prediction coding with plp coefficient for mobile phone
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0619893
+  date: Aug. 28, 2006.
+  year: 2006
+- title: Method and apparatus for enhancing quality of speech
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0640865
+  date: Oct. 25, 2006.
+  year: 2006
+- title: Baseband modem and mobile terminal for voice recognition
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0640893
+  date: Oct. 25, 2006.
+  year: 2006
+- title: Apparatus and method for reducing power consumption in a mobile communication terminal
+  inventors: '{Chanwoo Kim}'
+  kind: app
+  number: US 2005/0057548
+  date: March 17, 2005.
+  year: 2005
+  url: http://www.lens.org/lens/patent/US_2005_0057548_A1
+- title: Voice recognition method
+  inventors: '{Chanwoo Kim}'
+  kind: app
+  number: US 2005/0131693
+  date: June 16, 2005.
+  year: 2005
+  url: http://www.lens.org/lens/patent/US_2005_0131693_A1
+- title: Formant frequency detecting method of voice signal
+  inventors: '{Chanwoo Kim}'
+  kind: kr
+  number: Korea 10-0511316
+  date: Aug. 23, 2005.
+  year: 2005

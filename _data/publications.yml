@@ -1,0 +1,1862 @@
+# Publication list (newest first). The Publications page, numbering ([J-n], [C-n], ...),
+# yearly counts and the downloadable .bib file are all generated from this file.
+#
+# Fields:
+#   title    : paper title
+#   authors  : [Name] = first author (bold+underline), {Name} = Prof. Chanwoo Kim (blue),
+#              * = corresponding author, <b>Name</b> = other highlighted author
+#   venue    : venue text (HTML allowed, e.g. <em>...</em>)
+#   year     : publication year (used for grouping)
+#   type     : journal | conference | book | domestic   ->  J / C / B / DC numbering
+#   short    : short venue name for yearly counts and the placeholder thumbnail (e.g. ICASSP)
+#   image    : (optional) thumbnail path, e.g. /assets/images/paper/xxx.png
+#   kiise    : (optional) true -> KIISE top-tier conference badge
+#   jcr      : (optional) {top: "6.7", category: "..."} -> JIF Top x% tag
+#   award    : (optional) award note
+#   doi      : (optional) DOI -> "Paper Link" and DOI link
+#   url      : (optional) link when there is no DOI (url_label: PDF to label it PDF)
+#   bibtex   : BibTeX entry shown on the page and included in the .bib download
+#
+# To add a new paper: copy an entry, put it at the right place (newest first) and edit it.
+
+- title: Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification
+  authors: '[Chanwoo Park], Iksoo Choi, and {Chanwoo Kim}*'
+  venue: IEEE Journal of Biomedical and Health Informatics (J-BHI), Nov. 2026.
+  year: 2026
+  type: journal
+  short: J-BHI
+  image: /assets/images/paper/jbhi_2026_fig_2.png
+  jcr:
+    top: '6.7'
+    category: Mathematical & Computational Biology
+  doi: 10.1109/jbhi.2026.3756002
+  bibtex: |
+    @article{park2026self,
+      title     = {Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification},
+      author    = {Park, Chanwoo and Choi, Iksoo and Kim, Chanwoo},
+      journal   = {IEEE Journal of Biomedical and Health Informatics},
+      pages     = {1--13},
+      year      = {2026},
+      publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+      doi       = {10.1109/jbhi.2026.3756002},
+      url       = {https://doi.org/10.1109/jbhi.2026.3756002}
+    }
+- title: 'HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment'
+  authors: '[Hyunku Kang], Eunseo Choi, Ireh Kim and {Chanwoo Kim}*'
+  venue: Proc. Empirical Methods in Natural Language Processing (EMNLP) (Findings), Oct. 2026.
+  year: 2026
+  type: conference
+  short: EMNLP(F)
+  image: /assets/images/paper/higraph.PNG
+  kiise: true
+  doi: 10.18653/2026.findings-emnlp.1060
+  bibtex: |
+    @inproceedings{kang2026higraph,
+      title     = {HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment},
+      author    = {Kang, Hyunku and Choi, Eunseo and Kim, Ireh and Kim, Chanwoo},
+      booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+      pages     = {22441--22455},
+      year      = {2026},
+      publisher = {Association for Computational Linguistics},
+      doi       = {10.18653/2026.findings-emnlp.1060},
+      url       = {https://doi.org/10.18653/2026.findings-emnlp.1060}
+    }
+- title: 'TOOLDF: Tool-Integrated Reasoning for Mixed-Authenticity Audio Deepfake Detection'
+  authors: '[Taewoo Kim], Younghan Lee, Namin Park and {Chanwoo Kim}*'
+  venue: Proc. Empirical Methods in Natural Language Processing (EMNLP) (Findings), Oct. 2026.
+  year: 2026
+  type: conference
+  short: EMNLP(F)
+  image: /assets/images/paper/tooldf.PNG
+  kiise: true
+  doi: 10.18653/2026.findings-emnlp.842
+  bibtex: |
+    @inproceedings{kim2026tooldf,
+      title     = {ToolDF: Tool-Integrated Reasoning for Mixed-Authenticity Audio Deepfake Detection},
+      author    = {Kim, Taewoo and Lee, Young Han and Park, Nam IN and Kim, Chanwoo},
+      booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+      pages     = {17814--17826},
+      year      = {2026},
+      publisher = {Association for Computational Linguistics},
+      doi       = {10.18653/2026.findings-emnlp.842},
+      url       = {https://doi.org/10.18653/2026.findings-emnlp.842}
+    }
+- title: 'Delta2Gamma: Band-Wise Adaptive Contrastive Learning of EEG Rhythms for Alzheimer''s Disease Detection'
+  authors: '[Chanwoo Park] and {Chanwoo Kim}*'
+  venue: Proc. IEEE Biomedical Circuits And Systems (BioCAS), Oct. 2026.
+  year: 2026
+  type: conference
+  short: BioCAS
+  image: /assets/images/paper/delta2gamma.PNG
+  bibtex: |
+    @inproceedings{park2026delta2gamma,
+      title     = {Delta2Gamma: Band-Wise Adaptive Contrastive Learning of EEG Rhythms for Alzheimer's Disease Detection},
+      author    = {Chanwoo Park and Chanwoo Kim},
+      booktitle = {IEEE Biomedical Circuits And Systems (BioCAS)},
+      year      = {2026}
+    }
+- title: Adaptive Line Enhancer-Derived ECG Separation and Weighted Reconstruction for Sleep Apnea Detection
+  authors: '[Iksoo Choi], Chanwoo Park, <b>Kyung-Joon Park</b>* and {Chanwoo Kim}*'
+  venue: Proc. IEEE Biomedical Circuits And Systems (BioCAS), Oct. 2026.
+  year: 2026
+  type: conference
+  short: BioCAS
+  image: /assets/images/paper/ale.PNG
+  bibtex: |
+    @inproceedings{choi2026adaptive,
+      title     = {Adaptive Line Enhancer-Derived ECG Separation and Weighted Reconstruction for Sleep Apnea Detection},
+      author    = {Iksoo Choi and Chanwoo Park and Kyung-Joon Park and Chanwoo Kim},
+      booktitle = {IEEE Biomedical Circuits And Systems (BioCAS)},
+      year      = {2026}
+    }
+- title: End-to-End Sleep Sound Event Detection from Ambient Audio via Adaptive Line Enhancer Confidence Fusion
+  authors: '[Chanwoo Park] and {Chanwoo Kim}*'
+  venue: IEEE Trans. On Audio, Speech and Language Processing (TASLP), Sept. 2026.
+  year: 2026
+  type: journal
+  short: TASLP
+  image: /assets/images/paper/taslp_ale.png
+  jcr:
+    top: '8.5'
+    category: Acoustics
+  doi: 10.1109/taslpro.2026.3739137
+  bibtex: |
+    @article{park2026end,
+      title     = {End-to-End Sleep Sound Event Detection From Ambient Audio via Adaptive Line Enhancer Confidence Fusion},
+      author    = {Park, Chanwoo and Kim, Chanwoo},
+      journal   = {IEEE Transactions on Audio, Speech and Language Processing},
+      volume    = {34},
+      pages     = {5084--5099},
+      year      = {2026},
+      publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+      doi       = {10.1109/taslpro.2026.3739137},
+      url       = {https://doi.org/10.1109/taslpro.2026.3739137}
+    }
+- title: 'Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab-Treated Non-Small-Cell Lung Cancer: A Model-Based Analysis'
+  authors: '[Heungjo Kim], Sungjae Lee, Hongjae Lee, Ji Won Lim, Tahir Sher, {Chanwoo Kim}, Junejeong Choi, Sun Min Lim, and <b>Min Jung Chang</b>*'
+  venue: Pharmaceutics, Sept. 2026.
+  year: 2026
+  type: journal
+  short: Pharmaceutics
+  image: /assets/images/paper/pharmaceutics_overview.png
+  jcr:
+    top: '9.4'
+    category: Pharmacology & Pharmacy
+  doi: 10.3390/pharmaceutics18091177
+  bibtex: |
+    @article{kim2026long,
+      title     = {Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab-Treated Non-Small-Cell Lung Cancer: A Model-Based Analysis},
+      author    = {Kim, Heungjo and Lee, Sungjae and Lee, Hongjae and Lim, Ji Woo and Sher, Tahir and Kim, Chanwoo and Choi, Junjeong and Lim, Sun Min and Chang, Min Jung},
+      journal   = {Pharmaceutics},
+      volume    = {18},
+      number    = {9},
+      pages     = {1177},
+      year      = {2026},
+      month     = {Sept},
+      publisher = {MDPI AG},
+      doi       = {10.3390/pharmaceutics18091177},
+      url       = {https://doi.org/10.3390/pharmaceutics18091177}
+    }
+- title: Sleep Sound Event Detection Powered by Learnable Multi-Resolution Adaptive Line Enhancer
+  authors: '[Chanwoo Park] and {Chanwoo Kim}*'
+  venue: Proc. INTERSPEECH, (The Long Paper Track), Sept. 2026
+  year: 2026
+  type: conference
+  short: INTERSPEECH
+  image: /assets/images/paper/sleep.PNG
+  kiise: true
+  doi: 10.21437/interspeech.2026-130
+  bibtex: |
+    @inproceedings{park2026sleep,
+      title     = {Sleep Sound Event Detection Powered by Learnable Multi-Resolution Adaptive Line Enhancer},
+      author    = {Park, Chanwoo and Kim, Chanwoo},
+      booktitle = {Interspeech 2026},
+      pages     = {2780--2789},
+      year      = {2026},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2026-130},
+      url       = {https://doi.org/10.21437/interspeech.2026-130}
+    }
+- title: 'SISER : Speaker Invariant Speech Emotion Recognition with Entropy-Based Adversarial Training'
+  authors: '[Eunseo Choi], Hyunku Kang, and {Chanwoo Kim}*'
+  venue: Proc. INTERSPEECH, Sept. 2026.
+  year: 2026
+  type: conference
+  short: INTERSPEECH
+  image: /assets/images/paper/siser.PNG
+  kiise: true
+  doi: 10.21437/interspeech.2026-2186
+  bibtex: |
+    @inproceedings{choi2026siser,
+      title     = {SISER: Speaker-Invariant Speech Emotion Recognition with Entropy-Based Adversarial Training},
+      author    = {Choi, Eunseo and Kang, Hyunku and Kim, Chanwoo},
+      booktitle = {Interspeech 2026},
+      pages     = {7479--7484},
+      year      = {2026},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2026-2186},
+      url       = {https://doi.org/10.21437/interspeech.2026-2186}
+    }
+- title: 'Beyond Short Segments : Expanding Speaker Embeddings with Vector Archives'
+  authors: '[Hyunku Kang], [Minkyu Cho], and {Chanwoo Kim}*'
+  venue: Proc. INTERSPEECH, Sept. 2026.
+  year: 2026
+  type: conference
+  short: INTERSPEECH
+  image: /assets/images/paper/tvamsp.PNG
+  kiise: true
+  doi: 10.21437/interspeech.2026-3192
+  bibtex: |
+    @inproceedings{kang2026beyond,
+      title     = {Beyond Short Segments : Expanding Speaker Embeddings with Vector Archives},
+      author    = {Kang, Hyunku and Cho, Minkyu and Kim, Chanwoo},
+      booktitle = {Interspeech 2026},
+      pages     = {387--392},
+      year      = {2026},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2026-3192},
+      url       = {https://doi.org/10.21437/interspeech.2026-3192}
+    }
+- title: 'From Masking to Merging: Rethinking SpecAugment for Efficient Audio Spectrogram Transformer'
+  authors: '[Minhee Park], Hyowon Ahn, and {Chanwoo Kim}*'
+  venue: Proc. INTERSPEECH, Sept. 2026.
+  year: 2026
+  type: conference
+  short: INTERSPEECH
+  image: /assets/images/paper/minhee.PNG
+  kiise: true
+  doi: 10.21437/interspeech.2026-3273
+  bibtex: |
+    @inproceedings{park2026from,
+      title     = {From Masking to Merging: Rethinking SpecAugment for Efficient Audio Spectrogram Transformer},
+      author    = {Park, Minhee and Ahn, Hyowon and Kim, Chanwoo},
+      booktitle = {Interspeech 2026},
+      pages     = {2625--2629},
+      year      = {2026},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2026-3273},
+      url       = {https://doi.org/10.21437/interspeech.2026-3273}
+    }
+- title: 'LMMSE: A Clinically Inspired Framework for Cognitive Evaluation of Large Language Models'
+  authors: '[Chanwoo Park] and {Chanwoo Kim}*'
+  venue: Information Sciences, July 2026
+  year: 2026
+  type: journal
+  short: Information Sciences
+  image: /assets/images/paper/lmmse_overview.png
+  jcr:
+    top: '18.2'
+    category: Computer Science, Information Systems
+  doi: 10.1016/j.ins.2026.123956
+  bibtex: |
+    @article{park2027lmmse,
+      title     = {LMMSE: A clinically inspired framework for cognitive evaluation of large language models},
+      author    = {Park, Chanwoo and Kim, Chanwoo},
+      journal   = {Information Sciences},
+      volume    = {758},
+      pages     = {123956},
+      year      = {2027},
+      month     = {Jan},
+      publisher = {Elsevier BV},
+      doi       = {10.1016/j.ins.2026.123956},
+      url       = {https://doi.org/10.1016/j.ins.2026.123956}
+    }
+- title: Efficient Punctuation Restoration via Weighted Lookahead Scoring Method for Streaming ASR Systems
+  authors: '[Sungmook Woo], Hyunku Kang, and {Chanwoo Kim}*'
+  venue: Proc. International Joint Conference on Neural Networks (IJCNN), June, 2026.
+  year: 2026
+  type: conference
+  short: IJCNN
+  image: /assets/images/paper/sungmook.PNG
+  doi: 10.1109/ijcnn69854.2026.11729481
+  bibtex: |
+    @inproceedings{woo2026efficient,
+      title     = {Efficient Punctuation Restoration via Weighted Lookahead Scoring Method for Streaming ASR Systems},
+      author    = {Woo, Sungmook and Kang, Hyunku and Kim, Chanwoo},
+      booktitle = {2026 International Joint Conference on Neural Networks (IJCNN)},
+      pages     = {1--6},
+      year      = {2026},
+      month     = {June},
+      publisher = {IEEE},
+      doi       = {10.1109/ijcnn69854.2026.11729481},
+      url       = {https://doi.org/10.1109/ijcnn69854.2026.11729481}
+    }
+- title: Enhancing Document-Level Machine Translation via filtered synthetic corpora and two-stage LLM adaptation
+  authors: '[Ireh Kim], Tesia Sker, and {Chanwoo Kim}*'
+  venue: Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), May, 2026.
+  year: 2026
+  type: conference
+  short: ICASSP
+  image: /assets/images/paper/doc-llm.PNG
+  kiise: true
+  doi: 10.1109/icassp55912.2026.11461046
+  bibtex: |
+    @inproceedings{kim2026enhancing,
+      title     = {Enhancing Document-Level Machine Translation via Filtered Synthetic Corpora and Two-Stage LLM Adaptation},
+      author    = {Kim, Ireh and Sker, Tesia and Kim, Chanwoo},
+      booktitle = {ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {18582--18586},
+      year      = {2026},
+      month     = {May},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp55912.2026.11461046},
+      url       = {https://doi.org/10.1109/icassp55912.2026.11461046}
+    }
+- title: Controllable Singing Voice Synthesis using Phoneme-Level Energy Sequence
+  authors: '[Yerin Ryu], Inseop Shin, and {Chanwoo Kim}*'
+  venue: Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Dec. 2025.
+  year: 2025
+  type: conference
+  short: ASRU
+  image: /assets/images/paper/controllable-energy.PNG
+  doi: 10.1109/asru65441.2025.11434790
+  bibtex: |
+    @inproceedings{ryu2025controllable,
+      title     = {Controllable Singing Voice Synthesis using Phoneme-Level Energy Sequence},
+      author    = {Ryu, Yerin and Shin, Inseop and Kim, Chanwoo},
+      booktitle = {2025 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {1--7},
+      year      = {2025},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru65441.2025.11434790},
+      url       = {https://doi.org/10.1109/asru65441.2025.11434790}
+    }
+- title: A Novel Chain-of-Thought Reasoning Approach for Alzheimer’s Disease Detection Using Large Language and Vision-Language Models
+  authors: '[Chanwoo Park] and {Chanwoo Kim}*'
+  venue: IEEE Trans. Neural Systems and Rehabilitation Engineering (TNSRE), Nov. 2025.
+  year: 2025
+  type: journal
+  short: TNSRE
+  image: /assets/images/paper/novelcot.PNG
+  jcr:
+    top: '1.4'
+    category: Rehabilitation
+  doi: 10.1109/tnsre.2025.3624762
+  bibtex: |
+    @article{park2025novel,
+      title     = {A Novel Chain-of-Thought Reasoning Approach for Alzheimer’s Disease Detection Using Large Language and Vision-Language Models},
+      author    = {Park, Chanwoo and Kim, Chanwoo},
+      journal   = {IEEE Transactions on Neural Systems and Rehabilitation Engineering},
+      volume    = {33},
+      pages     = {4386--4395},
+      year      = {2025},
+      publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+      doi       = {10.1109/tnsre.2025.3624762},
+      url       = {https://doi.org/10.1109/tnsre.2025.3624762}
+    }
+- title: Reasoning-Based Approach with Chain-of-Thought for Alzheimer’s Detection Using Speech and Large Language Models
+  authors: '[Chanwoo Park], Anna Seo Gyoung Choi, Sunghye Cho and {Chanwoo Kim}*'
+  venue: Proc. INTERSPEECH, 2025.
+  year: 2025
+  type: conference
+  short: INTERSPEECH
+  image: /assets/images/paper/resoningbasedcot.PNG
+  kiise: true
+  doi: 10.21437/interspeech.2025-1226
+  bibtex: |
+    @inproceedings{park2025reasoning,
+      title     = {Reasoning-Based Approach with Chain-of-Thought for Alzheimer’s Detection Using Speech and Large Language Models},
+      author    = {Park, Chanwoo and Choi, Anna Seo Gyeong and Cho, Sunghye and Kim, Chanwoo},
+      booktitle = {Interspeech 2025},
+      pages     = {2185--2189},
+      year      = {2025},
+      month     = {Aug},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2025-1226},
+      url       = {https://doi.org/10.21437/interspeech.2025-1226}
+    }
+- title: 'Wave-U-Mamba: An End-To-End Framework For High-Quality And Efficient Speech Super Resolution'
+  authors: '[Yongjoon Lee*] and {Chanwoo Kim}*'
+  venue: Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2025.
+  year: 2025
+  type: conference
+  short: ICASSP
+  image: /assets/images/paper/wavumamba.PNG
+  kiise: true
+  doi: 10.1109/icassp49660.2025.10890511
+  bibtex: |
+    @inproceedings{lee2025wave,
+      title     = {Wave-U-Mamba: An End-To-End Framework For High-Quality And Efficient Speech Super Resolution},
+      author    = {Lee, Yongjoon and Kim, Chanwoo},
+      booktitle = {ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {1--5},
+      year      = {2025},
+      month     = {Apr},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp49660.2025.10890511},
+      url       = {https://doi.org/10.1109/icassp49660.2025.10890511}
+    }
+- title: 'Mels-Tts: Multi-Emotion Multi-Lingual Multi-Speaker Text-To-Speech System Via Disentangled Style Tokens'
+  authors: '[Heejin Choi], Jae-Sung Bae, Joun Yeop Lee, Seongkyu Mun, Jihwan Lee, Hoon-Young Cho, and {Chanwoo Kim}*'
+  venue: Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2024.
+  year: 2024
+  type: conference
+  short: ICASSP
+  image: /assets/images/paper/melt-tts.PNG
+  kiise: true
+  doi: 10.1109/icassp48485.2024.10446852
+  bibtex: |
+    @inproceedings{choi2024mels,
+      title     = {Mels-Tts : Multi-Emotion Multi-Lingual Multi-Speaker Text-To-Speech System Via Disentangled Style Tokens},
+      author    = {Choi, Heejin and Bae, Jae-Sung and Lee, Joun Yeop and Mun, Seongkyu and Lee, Jihwan and Cho, Hoon-Young and Kim, Chanwoo},
+      booktitle = {ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {12682--12686},
+      year      = {2024},
+      month     = {Apr},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp48485.2024.10446852},
+      url       = {https://doi.org/10.1109/icassp48485.2024.10446852}
+    }
+- title: 'Latent Filling: Latent Space Data Augmentation for Zero-Shot Speech Synthesis'
+  authors: '[Jae-Sung Bae], Joun Yeop Lee, Ji-Hyun Lee, Seongkyu Mun, Taehwa Kang, Hoon-Young Cho, and {Chanwoo Kim}*'
+  venue: Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2024.
+  year: 2024
+  type: conference
+  short: ICASSP
+  image: /assets/images/paper/latent-filling.PNG
+  kiise: true
+  doi: 10.1109/icassp48485.2024.10446098
+  bibtex: |
+    @inproceedings{bae2024latent,
+      title     = {Latent Filling: Latent Space Data Augmentation for Zero-Shot Speech Synthesis},
+      author    = {Bae, Jae-Sung and Lee, Joun Yeop and Lee, Ji-Hyun and Mun, Seongkyu and Kang, Taehwa and Cho, Hoon-Young and Kim, Chanwoo},
+      booktitle = {ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {11166--11170},
+      year      = {2024},
+      month     = {Apr},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp48485.2024.10446098},
+      url       = {https://doi.org/10.1109/icassp48485.2024.10446098}
+    }
+- title: Physics informed distillation for diffusion models
+  authors: '[J. T. J. Tee], K. Zhang, H. S. Yoon, D. N. Gowda, {Chanwoo Kim}, and C. D. Yoo'
+  venue: <em>Transactions on Machine Learning Research</em>, 2024.
+  year: 2024
+  type: journal
+  short: TMLR
+  url: https://openreview.net/forum?id=rOvaUsF996
+  bibtex: |
+    @article{tee2024physics,
+      title     = {Physics informed distillation for diffusion models},
+      author    = {J. T. J. Tee and K. Zhang and H. S. Yoon and D. N. Gowda and Chanwoo Kim and C. D. Yoo},
+      journal   = {Transactions on Machine Learning Research},
+      year      = {2024},
+      url       = {https://openreview.net/forum?id=rOvaUsF996}
+    }
+- title: Data driven grapheme-to-phoneme representations for a lexicon-free text-to-speech
+  authors: '[A. Garg], J. Kim, S. Khyalia, {Chanwoo Kim}, and D. Gowda'
+  venue: <em>ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2024, pp. 11091&ndash;11095.
+  year: 2024
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp48485.2024.10446275
+  bibtex: |
+    @inproceedings{garg2024data,
+      title     = {Data Driven Grapheme-to-Phoneme Representations for a Lexicon-Free Text-to-Speech},
+      author    = {Garg, Abhinav and Kim, Jiyeon and Khyalia, Sushil and Kim, Chanwoo and Gowda, Dhananjaya},
+      booktitle = {ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {11091--11095},
+      year      = {2024},
+      month     = {Apr},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp48485.2024.10446275},
+      url       = {https://doi.org/10.1109/icassp48485.2024.10446275}
+    }
+- title: 'Adamer-ctc: Connectionist temporal classification with adaptive maximum entropy regularization for automatic speech recognition'
+  authors: '[S. Eom], E. Yoon, H. S. Yoon, {Chanwoo Kim}, M. Hasegawa-Johnson, and C. D. Yoo'
+  venue: <em>ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2024, pp. 12707&ndash;12711.
+  year: 2024
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp48485.2024.10446721
+  bibtex: |
+    @inproceedings{eom2024adamer,
+      title     = {AdaMER-CTC: Connectionist Temporal Classification with Adaptive Maximum Entropy Regularization for Automatic Speech Recognition},
+      author    = {Eom, SooHwan and Yoon, Eunseop and Yoon, Hee Suk and Kim, Chanwoo and Hasegawa-Johnson, Mark and Yoo, Chang D.},
+      booktitle = {ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {12707--12711},
+      year      = {2024},
+      month     = {Apr},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp48485.2024.10446721},
+      url       = {https://doi.org/10.1109/icassp48485.2024.10446721}
+    }
+- title: Hierarchical Timbre-Cadence Speaker Encoder for Zero-shot Speech Synthesis
+  authors: '[Joun Yeop Lee], Jae-Sung Bae, Seongkyu Mun, Jihwan Lee, Ji-Hyun Lee, Hoon-Young Cho, and {Chanwoo Kim}*'
+  venue: Proc. INTERSPEECH, 2023.
+  year: 2023
+  type: conference
+  short: INTERSPEECH
+  image: /assets/images/paper/tica.PNG
+  kiise: true
+  doi: 10.21437/interspeech.2023-1128
+  bibtex: |
+    @inproceedings{lee2023hierarchical,
+      title     = {Hierarchical Timbre-Cadence Speaker Encoder for Zero-shot Speech Synthesis},
+      author    = {Lee, Joun Yeop and Bae, Jae-Sung and Mun, Seongkyu and Lee, Jihwan and Lee, Ji-Hyun and Cho, Hoon-Young and Kim, Chanwoo},
+      booktitle = {INTERSPEECH 2023},
+      pages     = {4334--4338},
+      year      = {2023},
+      month     = {Aug},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2023-1128},
+      url       = {https://doi.org/10.21437/interspeech.2023-1128}
+    }
+- title: Self-Supervised Accent Learning for Under-Resourced Accents Using Native Language Data
+  authors: '[Mehul Kumar], Jiyeon Kim, Dhananjaya Gowda, Abhinav Garg, and {Chanwoo Kim}*'
+  venue: Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2023.
+  year: 2023
+  type: conference
+  short: ICASSP
+  image: /assets/images/paper/ssl-accent.PNG
+  kiise: true
+  doi: 10.1109/icassp49357.2023.10096854
+  bibtex: |
+    @inproceedings{kumar2023self,
+      title     = {Self-Supervised Accent Learning for Under-Resourced Accents Using Native Language Data},
+      author    = {Kumar, Mehul and Kim, Jiyeon and Gowda, Dhananjaya and Garg, Abhinav and Kim, Chanwoo},
+      booktitle = {ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {1--5},
+      year      = {2023},
+      month     = {June},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp49357.2023.10096854},
+      url       = {https://doi.org/10.1109/icassp49357.2023.10096854}
+    }
+- title: Mitigating the exposure bias in sentence-level grapheme-to-phoneme (g2p) transduction
+  authors: '[E. Yoon], H. S. Yoon, D. Gowda, S. Eom, D. Kim, J. Harvill, H. Gao, M. Hasegawa-Johnson, {Chanwoo Kim}, and C. D. Yoo'
+  venue: <em>Proc. Interspeech 2023</em>, 2023 (accepted).
+  year: 2023
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2023-2336
+  bibtex: |
+    @inproceedings{yoon2023mitigating,
+      title     = {Mitigating the Exposure Bias in Sentence-Level Grapheme-to-Phoneme (G2P) Transduction},
+      author    = {Yoon, Eunseop and Yoon, Hee Suk and Gowda, Dhananjaya and Eom, SooHwan and Kim, Daehyeok and Harvill, John and Gao, Heting and Hasegawa-Johnson, Mark and Kim, Chanwoo and Yoo, Chang D.},
+      booktitle = {INTERSPEECH 2023},
+      pages     = {2028--2032},
+      year      = {2023},
+      month     = {Aug},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2023-2336},
+      url       = {https://doi.org/10.21437/interspeech.2023-2336}
+    }
+- title: Counterfactual two-stage debiasing for video corpus moment retrieval
+  authors: '[S. Yoon], J. W. Hong, S. Eom, H. S. Yoon, E. Yoon, D. Kim, J. Kim, {Chanwoo Kim}, and C. D. Yoo'
+  venue: <em>ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2023, pp. 1&ndash;5.
+  year: 2023
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp49357.2023.10095182
+  bibtex: |
+    @inproceedings{yoon2023counterfactual,
+      title     = {Counterfactual Two-Stage Debiasing For Video Corpus Moment Retrieval},
+      author    = {Yoon, Sunjae and Hong, Ji Woo and Eom, Soohwan and Yoon, Hee Suk and Yoon, Eunseop and Kim, Daehyeok and Kim, Junyeong and Kim, Chanwoo and Yoo, Chang D.},
+      booktitle = {ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {1--5},
+      year      = {2023},
+      month     = {June},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp49357.2023.10095182},
+      url       = {https://doi.org/10.1109/icassp49357.2023.10095182}
+    }
+- title: Conformer-Based on-Device Streaming Speech Recognition with KD Compression and Two-Pass Architecture
+  authors: '[Jinhwan Park], Sichen Jin, Junmo Park, Sungsoo Kim, Dhairya Sandhyana, Changheon Lee, Myoungji Han, Jungin Lee, Seokyeong Jung, Changwoo Han, and {Chanwoo Kim}*'
+  venue: Proc. IEEE Spoken Language Technology Workshop (SLT), 2022.
+  year: 2022
+  type: conference
+  short: SLT
+  image: /assets/images/paper/conformer.PNG
+  doi: 10.1109/slt54892.2023.10023291
+  bibtex: |
+    @inproceedings{park2023conformer,
+      title     = {Conformer-Based on-Device Streaming Speech Recognition with KD Compression and Two-Pass Architecture},
+      author    = {Park, Jinhwan and Jin, Sichen and Park, Junmo and Kim, Sungsoo and Sandhyana, Dhairya and Lee, Changheon and Han, Myoungji and Lee, Jungin and Jung, Seokyeong and Han, Changwoo and Kim, Chanwoo},
+      booktitle = {2022 IEEE Spoken Language Technology Workshop (SLT)},
+      pages     = {92--99},
+      year      = {2023},
+      month     = {Jan},
+      publisher = {IEEE},
+      doi       = {10.1109/slt54892.2023.10023291},
+      url       = {https://doi.org/10.1109/slt54892.2023.10023291}
+    }
+- title: Macro-Block Dropout for Improved Regularization in Training End-to-End Speech Recognition Models
+  authors: '[{Chanwoo Kim}], Sathish Indurti, Jinhwan Park, and Wonyong Sung'
+  venue: Proc. IEEE Spoken Language Technology Workshop (SLT), 2022.
+  year: 2022
+  type: conference
+  short: SLT
+  image: /assets/images/paper/macro.PNG
+  doi: 10.1109/slt54892.2023.10023451
+  bibtex: |
+    @inproceedings{kim2023macro,
+      title     = {Macro-Block Dropout for Improved Regularization in Training End-to-End Speech Recognition Models},
+      author    = {Kim, Chanwoo and Indurti, Sathish and Park, Jinhwan and Sung, Wonyong},
+      booktitle = {2022 IEEE Spoken Language Technology Workshop (SLT)},
+      pages     = {331--338},
+      year      = {2023},
+      month     = {Jan},
+      publisher = {IEEE},
+      doi       = {10.1109/slt54892.2023.10023451},
+      url       = {https://doi.org/10.1109/slt54892.2023.10023451}
+    }
+- title: Cross-Modal Decision Regularization for Simultaneous Speech Translation
+  authors: '[M. A. Zaidi], B. Lee, S. Kim, and {Chanwoo Kim}'
+  venue: <em>Proc. Interspeech 2022</em>, 2022, pp. 116&ndash;120.
+  year: 2022
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2022-10617
+  bibtex: |
+    @inproceedings{zaidi2022cross,
+      title     = {Cross-Modal Decision Regularization for Simultaneous Speech Translation},
+      author    = {Zaidi, Mohd Abbas and Lee, Beomseok and Kim, Sangha and Kim, Chanwoo},
+      booktitle = {Interspeech 2022},
+      pages     = {116--120},
+      year      = {2022},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2022-10617},
+      url       = {https://doi.org/10.21437/interspeech.2022-10617}
+    }
+- title: Prototypical speaker-interference loss for target voice separation using non-parallel audio samples
+  authors: '[S. Mun], D. Gowda, J. Lee, C. Han, D. Lee, and {Chanwoo Kim}'
+  venue: <em>Proc. Interspeech 2022</em>, 2022, pp. 276&ndash;280.
+  year: 2022
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2022-11236
+  bibtex: |
+    @inproceedings{mun2022prototypical,
+      title     = {Prototypical speaker-interference loss for target voice separation using non-parallel audio samples},
+      author    = {Mun, Seongkyu and Gowda, Dhananjaya and Lee, Jihwan and Han, Changwoo and Lee, Dokyun and Kim, Chanwoo},
+      booktitle = {Interspeech 2022},
+      pages     = {276--280},
+      year      = {2022},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2022-11236},
+      url       = {https://doi.org/10.21437/interspeech.2022-11236}
+    }
+- title: Semi-supervised transfer learning for language expansion of end-to-end speech recognition models to low-resource languages
+  authors: '[J. Kim], M. Kumar, D. Gowda, A. Garg, and {Chanwoo Kim}'
+  venue: <em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 984&ndash;988.
+  year: 2021
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru51503.2021.9688019
+  bibtex: |
+    @inproceedings{kim2021semi,
+      title     = {Semi-Supervised Transfer Learning for Language Expansion of End-to-End Speech Recognition Models to Low-Resource Languages},
+      author    = {Kim, Jiyeon and Kumar, Mehul and Gowda, Dhananjaya and Garg, Abhinav and Kim, Chanwoo},
+      booktitle = {2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {984--988},
+      year      = {2021},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru51503.2021.9688019},
+      url       = {https://doi.org/10.1109/asru51503.2021.9688019}
+    }
+- title: A comparison of streaming models and data augmentation methods for robust speech recognition
+  authors: '[J. Kim], M. Kumar, D. Gowda, A. Garg, and {Chanwoo Kim}'
+  venue: <em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 989&ndash;995.
+  year: 2021
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru51503.2021.9688002
+  bibtex: |
+    @inproceedings{kim2021comparison,
+      title     = {A Comparison of Streaming Models and Data Augmentation Methods for Robust Speech Recognition},
+      author    = {Kim, Jiyeon and Kumar, Mehul and Gowda, Dhananjaya and Garg, Abhinav and Kim, Chanwoo},
+      booktitle = {2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {989--995},
+      year      = {2021},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru51503.2021.9688002},
+      url       = {https://doi.org/10.1109/asru51503.2021.9688002}
+    }
+- title: 'Hitnet: Byte-to-bpe hierarchical transcription network for end-to-end speech recognition'
+  authors: '[D. Gowda], A. Garg, J. Kim, M. Kumar, S. Singh, A. Gupta, A. Kumar, N. Dawalatabad, A. Maghan, S. Singh, and {Chanwoo Kim}'
+  venue: <em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 395&ndash;402.
+  year: 2021
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru51503.2021.9687943
+  bibtex: |
+    @inproceedings{gowda2021hitnet,
+      title     = {HiTNet: Byte-to-BPE Hierarchical Transcription Network for End-to-End Speech Recognition},
+      author    = {Gowda, Dhananjaya and Garg, Abhinav and Kim, Jiyeon and Kumar, Mehul and Singh, Sachin and Gupta, Ashutosh and Kumar, Ankur and Dawalatabad, Nauman and Maghan, Aman and Singh, Shatrughan and Kim, Chanwoo},
+      booktitle = {2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {395--402},
+      year      = {2021},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru51503.2021.9687943},
+      url       = {https://doi.org/10.1109/asru51503.2021.9687943}
+    }
+- title: Two-pass end-to-end asr model compression
+  authors: '[N. Dawalatabad], T. Vatsal, A. Gupta, S. Kim, S. Singh, D. Gowda, and {Chanwoo Kim}'
+  venue: <em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 403&ndash;410.
+  year: 2021
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru51503.2021.9688121
+  bibtex: |
+    @inproceedings{dawalatabad2021two,
+      title     = {Two-Pass End-to-End ASR Model Compression},
+      author    = {Dawalatabad, Nauman and Vatsal, Tushar and Gupta, Ashutosh and Kim, Sungsoo and Singh, Shatrughan and Gowda, Dhananjaya and Kim, Chanwoo},
+      booktitle = {2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {403--410},
+      year      = {2021},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru51503.2021.9688121},
+      url       = {https://doi.org/10.1109/asru51503.2021.9688121}
+    }
+- title: Comparative study of different tokenization strategies for streaming end-to-end asr
+  authors: '[S. Singh], A. Gupta, A. Maghan, D. Gowda, S. Singh, and {Chanwoo Kim}'
+  venue: <em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 388&ndash;394.
+  year: 2021
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru51503.2021.9687921
+  bibtex: |
+    @inproceedings{singh2021comparative,
+      title     = {Comparative Study of Different Tokenization Strategies for Streaming End-to-End ASR},
+      author    = {Singh, Sachin and Gupta, Ashutosh and Maghan, Aman and Gowda, Dhananjaya and Singh, Shatrughan and Kim, Chanwoo},
+      booktitle = {2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {388--394},
+      year      = {2021},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru51503.2021.9687921},
+      url       = {https://doi.org/10.1109/asru51503.2021.9687921}
+    }
+- title: 'Voice to action: Spoken language understanding for memory-constrained systems'
+  authors: '[A. Gupta], A. Jayasimha, A. Maghan, S. Singh, D. Gowda, and {Chanwoo Kim}'
+  venue: <em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 473&ndash;479.
+  year: 2021
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru51503.2021.9688150
+  bibtex: |
+    @inproceedings{gupta2021voice,
+      title     = {Voice to Action: Spoken Language Understanding for Memory-Constrained Systems},
+      author    = {Gupta, Ashutosh and Jayasimha, Aditya and Maghan, Aman and Singh, Shatrughan and Gowda, Dhananjaya and Kim, Chanwoo},
+      booktitle = {2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {473--479},
+      year      = {2021},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru51503.2021.9688150},
+      url       = {https://doi.org/10.1109/asru51503.2021.9688150}
+    }
+- title: Streaming end-to-end speech recognition with jointly trained neural feature enhancement
+  authors: '[{Chanwoo Kim}], A. Garg, D. Gowda, S. Mun, and C. Han'
+  venue: <em>ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2021, pp. 6773&ndash;6777.
+  year: 2021
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp39728.2021.9414117
+  bibtex: |
+    @inproceedings{kim2021streaming,
+      title     = {Streaming End-to-End Speech Recognition with Jointly Trained Neural Feature Enhancement},
+      author    = {Kim, Chanwoo and Garg, Abhinav and Gowda, Dhananjaya and Mun, Seongkyu and Han, Changwoo},
+      booktitle = {ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {6773--6777},
+      year      = {2021},
+      month     = {June},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp39728.2021.9414117},
+      url       = {https://doi.org/10.1109/icassp39728.2021.9414117}
+    }
+- title: Neural utterance confidence measure for rnn-transducers and two pass models
+  authors: '[A. Gupta], A. Kumar, D. Gowda, K. Kim, S. Singh, S. Singh, and {Chanwoo Kim}'
+  venue: <em>ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2021, pp. 6398&ndash;6402.
+  year: 2021
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp39728.2021.9414467
+  bibtex: |
+    @inproceedings{gupta2021neural,
+      title     = {Neural Utterance Confidence Measure for RNN-Transducers and Two Pass Models},
+      author    = {Gupta, Ashutosh and Kumar, Ankur and Gowda, Dhananjaya and Kim, Kwangyoun and Singh, Sachin and Singh, Shatrughan and Kim, Chanwoo},
+      booktitle = {ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {6398--6402},
+      year      = {2021},
+      month     = {June},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp39728.2021.9414467},
+      url       = {https://doi.org/10.1109/icassp39728.2021.9414467}
+    }
+- title: Task aware multi-task learning for speech to text tasks
+  authors: '[S. Indurthi], M. A. Zaidi, N. Kumar Lakumarapu, B. Lee, H. Han, S. Ahn, S. Kim, {Chanwoo Kim}, and I. Hwang'
+  venue: <em>ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2021, pp. 7723&ndash;7727.
+  year: 2021
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp39728.2021.9414703
+  bibtex: |
+    @inproceedings{indurthi2021task,
+      title     = {Task Aware Multi-Task Learning for Speech to Text Tasks},
+      author    = {Indurthi, Sathish and Zaidi, Mohd Abbas and Kumar Lakumarapu, Nikhil and Lee, Beomseok and Han, Hyojung and Ahn, Seokchan and Kim, Sangha and Kim, Chanwoo and Hwang, Inchul},
+      booktitle = {ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {7723--7727},
+      year      = {2021},
+      month     = {June},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp39728.2021.9414703},
+      url       = {https://doi.org/10.1109/icassp39728.2021.9414703}
+    }
+- title: Convolution-based attention model with positional encoding for streaming speech recognition on embedded devices
+  authors: '[J. Park], {Chanwoo Kim}, and W. Sung'
+  venue: <em>2021 IEEE Spoken Language Technology Workshop (SLT)</em>, 2021, pp. 30&ndash;37.
+  year: 2021
+  type: conference
+  short: SLT
+  doi: 10.1109/slt48900.2021.9383583
+  bibtex: |
+    @inproceedings{park2021convolution,
+      title     = {Convolution-Based Attention Model With Positional Encoding For Streaming Speech Recognition On Embedded Devices},
+      author    = {Park, Jinhwan and Kim, Chanwoo and Sung, Wonyong},
+      booktitle = {2021 IEEE Spoken Language Technology Workshop (SLT)},
+      pages     = {30--37},
+      year      = {2021},
+      month     = {Jan},
+      publisher = {IEEE},
+      doi       = {10.1109/slt48900.2021.9383583},
+      url       = {https://doi.org/10.1109/slt48900.2021.9383583}
+    }
+- title: A review of on-device fully neural end-to-end automatic speech recognition algorithms
+  authors: '[{Chanwoo Kim}], D. Gowda, D. Lee, J. Kim, A. Kumar, S. Kim, A. Garg, and C. Han'
+  venue: <em>2020 54th Asilomar Conference on Signals, Systems, and Computers</em>, Nov. 2020.
+  year: 2020
+  type: conference
+  short: Asilomar
+  doi: 10.1109/ieeeconf51394.2020.9443456
+  bibtex: |
+    @inproceedings{kim2020review,
+      title     = {A Review of On-Device Fully Neural End-to-End Automatic Speech Recognition Algorithms},
+      author    = {Kim, Chanwoo and Gowda, Dhananjaya and Lee, Dongsoo and Kim, Jiyeon and Kumar, Ankur and Kim, Sungsoo and Garg, Abhinav and Han, Changwoo},
+      booktitle = {2020 54th Asilomar Conference on Signals, Systems, and Computers},
+      pages     = {277--283},
+      year      = {2020},
+      month     = {Nov},
+      publisher = {IEEE},
+      doi       = {10.1109/ieeeconf51394.2020.9443456},
+      url       = {https://doi.org/10.1109/ieeeconf51394.2020.9443456}
+    }
+- title: Streaming On-Device End-to-End ASR System for Privacy-Sensitive Voice-Typing
+  authors: '[A. Garg], G. P. Vadisetti, D. Gowda, S. Jin, A. Jayasimha, Y. Han, J. Kim, J. Park, K. Kim, S. Kim, Y. yoon Lee, K. Min, and {Chanwoo Kim}'
+  venue: <em>Proc. Interspeech 2020</em>, 2020, pp. 3371&ndash;3375.
+  year: 2020
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2020-3172
+  bibtex: |
+    @inproceedings{garg2020streaming,
+      title     = {Streaming On-Device End-to-End ASR System for Privacy-Sensitive Voice-Typing},
+      author    = {Garg, Abhinav and Vadisetti, Gowtham P. and Gowda, Dhananjaya and Jin, Sichen and Jayasimha, Aditya and Han, Youngho and Kim, Jiyeon and Park, Junmo and Kim, Kwangyoun and Kim, Sooyeon and Lee, Young-yoon and Min, Kyungbo and Kim, Chanwoo},
+      booktitle = {Interspeech 2020},
+      pages     = {3371--3375},
+      year      = {2020},
+      month     = {Oct},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2020-3172},
+      url       = {https://doi.org/10.21437/interspeech.2020-3172}
+    }
+- title: Hierarchical Multi-Stage Word-to-Grapheme Named Entity Corrector for Automatic Speech Recognition
+  authors: '[A. Garg], A. Gupta, D. Gowda, S. Singh, and {Chanwoo Kim}'
+  venue: <em>Proc. Interspeech 2020</em>, 2020, pp. 1793&ndash;1797.
+  year: 2020
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2020-3174
+  bibtex: |
+    @inproceedings{garg2020hierarchical,
+      title     = {Hierarchical Multi-Stage Word-to-Grapheme Named Entity Corrector for Automatic Speech Recognition},
+      author    = {Garg, Abhinav and Gupta, Ashutosh and Gowda, Dhananjaya and Singh, Shatrughan and Kim, Chanwoo},
+      booktitle = {Interspeech 2020},
+      pages     = {1793--1797},
+      year      = {2020},
+      month     = {Oct},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2020-3174},
+      url       = {https://doi.org/10.21437/interspeech.2020-3174}
+    }
+- title: Utterance confidence measure for end-to-end speech recognition with applications to distributed speech recognition scenarios
+  authors: '[A. Kumar], S. Singh, D. Gowda, A. Garg, S. Singh, and {Chanwoo Kim}'
+  venue: <em>INTERSPEECH-2020</em>, Oct. 2020.
+  year: 2020
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2020-3216
+  bibtex: |
+    @inproceedings{kumar2020utterance,
+      title     = {Utterance Confidence Measure for End-to-End Speech Recognition with Applications to Distributed Speech Recognition Scenarios},
+      author    = {Kumar, Ankur and Singh, Sachin and Gowda, Dhananjaya and Garg, Abhinav and Singh, Shatrughan and Kim, Chanwoo},
+      booktitle = {Interspeech 2020},
+      pages     = {4357--4361},
+      year      = {2020},
+      month     = {Oct},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2020-3216},
+      url       = {https://doi.org/10.21437/interspeech.2020-3216}
+    }
+- title: Utterance Invariant Training for Hybrid Two-Pass End-to-End Speech Recognition
+  authors: '[D. Gowda], A. Kumar, K. Kim, H. Yang, A. Garg, S. Singh, J. Kim, M. Kumar, S. Jin, S. Singh, and {Chanwoo Kim}'
+  venue: <em>Proc. Interspeech 2020</em>, 2020, pp. 2827&ndash;2831.
+  year: 2020
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2020-3230
+  bibtex: |
+    @inproceedings{gowda2020utterance,
+      title     = {Utterance Invariant Training for Hybrid Two-Pass End-to-End Speech Recognition},
+      author    = {Gowda, Dhananjaya and Kumar, Ankur and Kim, Kwangyoun and Yang, Hejung and Garg, Abhinav and Singh, Sachin and Kim, Jiyeon and Kumar, Mehul and Jin, Sichen and Singh, Shatrughan and Kim, Chanwoo},
+      booktitle = {Interspeech 2020},
+      pages     = {2827--2831},
+      year      = {2020},
+      month     = {Oct},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2020-3230},
+      url       = {https://doi.org/10.21437/interspeech.2020-3230}
+    }
+- title: Small energy masking for improved neural network training for end-to-end speech recognition
+  authors: '[{Chanwoo Kim}], K. Kim, and S. Indurthi'
+  venue: <em>2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, May 2020, pp. 7684&ndash;7688.
+  year: 2020
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp40776.2020.9054382
+  bibtex: |
+    @inproceedings{kim2020small,
+      title     = {Small Energy Masking for Improved Neural Network Training for End-To-End Speech Recognition},
+      author    = {Kim, Chanwoo and Kim, Kwangyoun and Reddy Indurthi, Sathish},
+      booktitle = {ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {7684--7688},
+      year      = {2020},
+      month     = {May},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp40776.2020.9054382},
+      url       = {https://doi.org/10.1109/icassp40776.2020.9054382}
+    }
+- title: End-end speech-to-text translation with modality agnostic meta-learning
+  authors: '[S. Indurthi], H. Han, N. K. Lakumarapu, B. Lee, I. Chung, S. Kim, and {Chanwoo Kim}'
+  venue: <em>2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, May 2020, pp. 7904&ndash;7908.
+  year: 2020
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp40776.2020.9054759
+  bibtex: |
+    @inproceedings{indurthi2020end,
+      title     = {End-end Speech-to-Text Translation with Modality Agnostic Meta-Learning},
+      author    = {Indurthi, Sathish and Han, Houjeung and Lakumarapu, Nikhil Kumar and Lee, Beomseok and Chung, Insoo and Kim, Sangha and Kim, Chanwoo},
+      booktitle = {ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {7904--7908},
+      year      = {2020},
+      month     = {May},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp40776.2020.9054759},
+      url       = {https://doi.org/10.1109/icassp40776.2020.9054759}
+    }
+- title: Power-law nonlinearity with maximally uniform distribution criterion for improved neural network training in automatic speech recognition
+  authors: '[{Chanwoo Kim}], M. Kumar, K. Kim, and D. Gowda'
+  venue: <em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 988&ndash;995.
+  year: 2019
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru46091.2019.9003973
+  bibtex: |
+    @inproceedings{kim2019power,
+      title     = {Power-Law Nonlinearity with Maximally Uniform Distribution Criterion for Improved Neural Network Training in Automatic Speech Recognition},
+      author    = {Kim, Chanwoo and Kumar, Mehul and Kim, Kwangyoun and Gowda, Dhananjaya},
+      booktitle = {2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {988--995},
+      year      = {2019},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru46091.2019.9003973},
+      url       = {https://doi.org/10.1109/asru46091.2019.9003973}
+    }
+- title: End-to-end training of a large vocabulary end-to-end speech recognition system
+  authors: '[{Chanwoo Kim}], S. Kim, K. Kim, M. Kumar, J. Kim, K. Lee, C. Han, A. Garg, E. Kim, M. Shin, S. Singh, L. Heck, and D. Gowda'
+  venue: <em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 562&ndash;569.
+  year: 2019
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru46091.2019.9003976
+  bibtex: |
+    @inproceedings{kim2019end,
+      title     = {End-to-End Training of a Large Vocabulary End-to-End Speech Recognition System},
+      author    = {Kim, Chanwoo and Kim, Sungsoo and Kim, Kwangyoun and Kumar, Mehul and Kim, Jiyeon and Lee, Kyungmin and Han, Changwoo and Garg, Abhinav and Kim, Eunhyang and Shin, Minkyoo and Singh, Shatrughan and Heck, Larry and Gowda, Dhananjaya},
+      booktitle = {2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {562--569},
+      year      = {2019},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru46091.2019.9003976},
+      url       = {https://doi.org/10.1109/asru46091.2019.9003976}
+    }
+- title: Improved multi-stage training of online attention-based encoder-decoder models
+  authors: '[A. Garg], D. Gowda, A. Kumar, K. Kim, M. Kumar, and {Chanwoo Kim}'
+  venue: <em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 70&ndash;77.
+  year: 2019
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru46091.2019.9003936
+  bibtex: |
+    @inproceedings{garg2019improved,
+      title     = {Improved Multi-Stage Training of Online Attention-Based Encoder-Decoder Models},
+      author    = {Garg, Abhinav and Gowda, Dhananjaya and Kumar, Ankur and Kim, Kwangyoun and Kumar, Mehul and Kim, Chanwoo},
+      booktitle = {2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {70--77},
+      year      = {2019},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru46091.2019.9003936},
+      url       = {https://doi.org/10.1109/asru46091.2019.9003936}
+    }
+- title: Attention based on-device streaming speech recognition with large speech corpus
+  authors: '[K. Kim], K. Lee, D. Gowda, J. Park, S. Kim, S. Jin, Y.-Y. Lee, J. Yeo, D. Kim, S. Jung, J. Lee, M. Han, and {Chanwoo Kim}'
+  venue: <em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 956&ndash;963.
+  year: 2019
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru46091.2019.9004027
+  bibtex: |
+    @inproceedings{kim2019attention,
+      title     = {Attention Based On-Device Streaming Speech Recognition with Large Speech Corpus},
+      author    = {Kim, Kwangyoun and Lee, Kyungmin and Gowda, Dhananjaya and Park, Junmo and Kim, Sungsoo and Jin, Sichen and Lee, Young-Yoon and Yeo, Jinsu and Kim, Daehyun and Jung, Seokyeong and Lee, Jungin and Han, Myoungji and Kim, Chanwoo},
+      booktitle = {2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {956--963},
+      year      = {2019},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru46091.2019.9004027},
+      url       = {https://doi.org/10.1109/asru46091.2019.9004027}
+    }
+- title: Improved vocal tract length perturbation for a state-of-the-art end-to-end speech recognition system
+  authors: '[{Chanwoo Kim}], M. Shin, A. Garg, and D. Gowda'
+  venue: <em>INTERSPEECH-2019</em>, Graz, Austria, Sept. 2019, pp. 739&ndash;743.
+  year: 2019
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2019-3227
+  bibtex: |
+    @inproceedings{kim2019improved,
+      title     = {Improved Vocal Tract Length Perturbation for a State-of-the-Art End-to-End Speech Recognition System},
+      author    = {Kim, Chanwoo and Shin, Minkyu and Garg, Abhinav and Gowda, Dhananjaya},
+      booktitle = {Interspeech 2019},
+      pages     = {739--743},
+      year      = {2019},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2019-3227},
+      url       = {https://doi.org/10.21437/interspeech.2019-3227}
+    }
+- title: Multi-task multi-resolution char-to-bpe cross-attention decoder for end-to-end speech recognition
+  authors: '[D. Gowda], A. Garg, K. Kim, M. Kumar, and {Chanwoo Kim}'
+  venue: <em>INTERSPEECH-2019</em>, Graz, Austria, Sept. 2019, pp. 2783&ndash;2787.
+  year: 2019
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2019-3216
+  bibtex: |
+    @inproceedings{gowda2019multi,
+      title     = {Multi-Task Multi-Resolution Char-to-BPE Cross-Attention Decoder for End-to-End Speech Recognition},
+      author    = {Gowda, Dhananjaya and Garg, Abhinav and Kim, Kwangyoun and Kumar, Mehul and Kim, Chanwoo},
+      booktitle = {Interspeech 2019},
+      pages     = {2783--2787},
+      year      = {2019},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2019-3216},
+      url       = {https://doi.org/10.21437/interspeech.2019-3216}
+    }
+- title: Robust recognition of reverberant and noisy speech using coherence-based processing
+  authors: '[A. Menon], {Chanwoo Kim}, and R. M. Stern'
+  venue: <em>ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, May 2019, pp. 6775&ndash;6779.
+  year: 2019
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp.2019.8682581
+  bibtex: |
+    @inproceedings{menon2019robust,
+      title     = {Robust Recognition of Reverberant and Noisy Speech Using Coherence-based Processing},
+      author    = {Menon, Anjali and Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {6775--6779},
+      year      = {2019},
+      month     = {May},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp.2019.8682581},
+      url       = {https://doi.org/10.1109/icassp.2019.8682581}
+    }
+- title: Efficient implementation of the room simulator for training deep neural network acoustic models
+  authors: '[{Chanwoo Kim}], E. Variani, A. Narayanan, and M. Bacchiani'
+  venue: <em>INTERSPEECH-2018</em>, Sept 2018, pp. 3028&ndash;3032.
+  year: 2018
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2018-2566
+  bibtex: |
+    @inproceedings{kim2018efficient,
+      title     = {Efficient Implementation of the Room Simulator for Training Deep Neural Network Acoustic Models},
+      author    = {Kim, Chanwoo and Variani, Ehsan and Narayanan, Arun and Bacchiani, Michiel},
+      booktitle = {Interspeech 2018},
+      pages     = {3028--3032},
+      year      = {2018},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2018-2566},
+      url       = {https://doi.org/10.21437/interspeech.2018-2566}
+    }
+- title: A comparative study of spatial speech separation techniques to improve speech recognition
+  authors: '[X. Zhou], C. Kwan, B. Ayhan, {Chanwoo Kim}, K. Kumar, and R. Stern'
+  venue: <em>International Symposium on Neural Networks</em>, June 2018, pp. 494&ndash;502.
+  year: 2018
+  type: conference
+  short: ISNN
+  doi: 10.1007/978-3-319-92537-0_57
+  bibtex: |
+    @inbook{zhou2018comparative,
+      title     = {A Comparative Study of Spatial Speech Separation Techniques to Improve Speech Recognition},
+      author    = {Zhou, Xinhui and Kwan, Chiman and Ayhan, Bulent and Kim, Chanwoo and Kumar, K. and Stern, Richard},
+      booktitle = {Advances in Neural Networks – ISNN 2018},
+      pages     = {494--502},
+      year      = {2018},
+      publisher = {Springer International Publishing},
+      doi       = {10.1007/978-3-319-92537-0_57},
+      url       = {https://doi.org/10.1007/978-3-319-92537-0_57}
+    }
+- title: Spectral distortion model for training phase-sensitive deep-neural networks for far-field speech recognition
+  authors: '[{Chanwoo Kim}], T. Sainath, A. Narayanan, A. Misra, R. Nongpiur, and M. Bacchiani'
+  venue: <em>2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, April 2018, pp. 5729&ndash;5733.
+  year: 2018
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp.2018.8462223
+  bibtex: |
+    @inproceedings{kim2018spectral,
+      title     = {Spectral Distortion Model for Training Phase-Sensitive Deep-Neural Networks for Far-Field Speech Recognition},
+      author    = {Kim, Chanwoo and Sainath, Tara and Narayanan, Arun and Misra, Ananya and Nongpiur, Rajeev and Bacchiani, Michiel},
+      booktitle = {2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {5729--5733},
+      year      = {2018},
+      month     = {Apr},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp.2018.8462223},
+      url       = {https://doi.org/10.1109/icassp.2018.8462223}
+    }
+- title: Sound source separation using phase difference and reliable mask selection selection
+  authors: '[{Chanwoo Kim}], A. Menon, M. Bacchiani, and R. Stern'
+  venue: <em>2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, April 2018, pp. 5559&ndash;5563.
+  year: 2018
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp.2018.8462269
+  bibtex: |
+    @inproceedings{kim2018sound,
+      title     = {Sound Source Separation Using Phase Difference and Reliable Mask Selection Selection},
+      author    = {Kim, Chanwoo and Menon, Anjali and Bacchiani, Michiel and Stern, Richard},
+      booktitle = {2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {5559--5563},
+      year      = {2018},
+      month     = {Apr},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp.2018.8462269},
+      url       = {https://doi.org/10.1109/icassp.2018.8462269}
+    }
+- title: Multichannel signal processing with deep neural networks for automatic speech recognition
+  authors: '[T. Sainath], R. J. Weiss, K. W. Wilson, B. Li, A. Narayanan, E. Variani, M. Bacchiani, I. Shafran, A. Senior, K. Chin, A. Misra, and {Chanwoo Kim}'
+  venue: <em>IEEE/ACM Trans. Audio, Speech, Lang. Process.</em>, Feb. 2017.
+  year: 2017
+  type: journal
+  short: TASLP
+  doi: 10.1109/taslp.2017.2672401
+  bibtex: |
+    @article{sainath2017multichannel,
+      title     = {Multichannel Signal Processing With Deep Neural Networks for Automatic Speech Recognition},
+      author    = {Sainath, Tara N. and Weiss, Ron J. and Wilson, Kevin W. and Li, Bo and Narayanan, Arun and Variani, Ehsan and Bacchiani, Michiel and Shafran, Izhak and Senior, Andrew and Chin, Kean and Misra, Ananya and Kim, Chanwoo},
+      journal   = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+      volume    = {25},
+      number    = {5},
+      pages     = {965--979},
+      year      = {2017},
+      month     = {May},
+      publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+      doi       = {10.1109/taslp.2017.2672401},
+      url       = {https://doi.org/10.1109/taslp.2017.2672401}
+    }
+- title: Raw Multichannel Processing Using Deep Neural Networks
+  authors: '[T. Sainath], R. J. Weiss, K. W. Wilson, B. Li, A. Narayanan, E. Variani, M. Bacchiani, I. Shafran, A. Senior, K. Chin, A. Misra, and {Chanwoo Kim}'
+  venue: '<em>New Era for Robust Speech Recognition: Exploiting Deep Learning</em>, S. Watanabe, M. Delcroix, F. Metze, and J. R. Hershey, Eds. Springer, Oct. 2017.'
+  year: 2017
+  type: book
+  short: Book Chapter
+  doi: 10.1007/978-3-319-64680-0_5
+  bibtex: |
+    @incollection{sainath2017raw,
+      title     = {Raw Multichannel Processing Using Deep Neural Networks},
+      author    = {Sainath, Tara N. and Weiss, Ron J. and Wilson, Kevin W. and Narayanan, Arun and Bacchiani, Michiel and Li, Bo and Variani, Ehsan and Shafran, Izhak and Senior, Andrew and Chin, Kean and Misra, Ananya and Kim, Chanwoo},
+      booktitle = {New Era for Robust Speech Recognition},
+      pages     = {105--133},
+      year      = {2017},
+      publisher = {Springer International Publishing},
+      doi       = {10.1007/978-3-319-64680-0_5},
+      url       = {https://doi.org/10.1007/978-3-319-64680-0_5}
+    }
+- title: Binaural processing for robust recognition of degraded speech
+  authors: '[A. Menon], {Chanwoo Kim}, U. Kurokawa, and R. M. Stern'
+  venue: <em>2017 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec 2017, pp. 24&ndash;31.
+  year: 2017
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru.2017.8268912
+  bibtex: |
+    @inproceedings{menon2017binaural,
+      title     = {Binaural processing for robust recognition of degraded speech},
+      author    = {Menon, Anjali and Kim, Chanwoo and Kurokawa, Umpei and Stern, Richard M.},
+      booktitle = {2017 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+      pages     = {24--31},
+      year      = {2017},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru.2017.8268912},
+      url       = {https://doi.org/10.1109/asru.2017.8268912}
+    }
+- title: Generation of simulated utterances in virtual rooms to train deep-neural networks for far-field speech recognition in Google Home
+  authors: '[{Chanwoo Kim}], A. Misra, K.K. Chin, T. Hughes, A. Narayanan, T. Sainath, and M. Bacchiani'
+  venue: <em>INTERSPEECH-2017</em>, Aug. 2017, pp. 379&ndash;383.
+  year: 2017
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2017-1510
+  bibtex: |
+    @inproceedings{kim2017generation,
+      title     = {Generation of Large-Scale Simulated Utterances in Virtual Rooms to Train Deep-Neural Networks for Far-Field Speech Recognition in Google Home},
+      author    = {Kim, Chanwoo and Misra, Ananya and Chin, Kean and Hughes, Thad and Narayanan, Arun and Sainath, Tara N. and Bacchiani, Michiel},
+      booktitle = {Interspeech 2017},
+      pages     = {379--383},
+      year      = {2017},
+      month     = {Aug},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2017-1510},
+      url       = {https://doi.org/10.21437/interspeech.2017-1510}
+    }
+- title: Acoustic modeling for Google Home
+  authors: '[B. Li], T. Sainath, A. Narayanan, J. Caroselli, M. Bacchiani, A. Misra, I. Shafran, H. Sak, G. Pundak, K. Chin, K-C Sim, R. Weiss, K. Wilson, E. Variani, {Chanwoo Kim}, O. Siohan, M. Weintraub, E. McDermott, R. Rose, and M. Shannon'
+  venue: <em>INTERSPEECH-2017</em>, Aug. 2017, pp. 399&ndash;403.
+  year: 2017
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2017-234
+  bibtex: |
+    @inproceedings{li2017acoustic,
+      title     = {Acoustic Modeling for Google Home},
+      author    = {Li, Bo and Sainath, Tara N. and Narayanan, Arun and Caroselli, Joe and Bacchiani, Michiel and Misra, Ananya and Shafran, Izhak and Sak, Haşim and Pundak, Golan and Chin, Kean and Sim, Khe Chai and Weiss, Ron J. and Wilson, Kevin W. and Variani, Ehsan and Kim, Chanwoo and Siohan, Olivier and Weintraub, Mitchel and McDermott, Erik and Rose, Richard and Shannon, Matt},
+      booktitle = {Interspeech 2017},
+      pages     = {399--403},
+      year      = {2017},
+      month     = {Aug},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2017-234},
+      url       = {https://doi.org/10.21437/interspeech.2017-234}
+    }
+- title: Robust Speech Recognition Based on Binaural Auditory Processing
+  authors: '[A. Menon], {Chanwoo Kim}, and R. M. Stern'
+  venue: <em>INTERSPEECH-2017</em>, Aug. 2017, pp. 3872&ndash;3876.
+  year: 2017
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2017-1665
+  bibtex: |
+    @inproceedings{menon2017robust,
+      title     = {Robust Speech Recognition Based on Binaural Auditory Processing},
+      author    = {Menon, Anjali and Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {Interspeech 2017},
+      pages     = {3872--3876},
+      year      = {2017},
+      month     = {Aug},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2017-1665},
+      url       = {https://doi.org/10.21437/interspeech.2017-1665}
+    }
+- title: Power-normalized cepstral coefficients (PNCC) for robust speech recognition
+  authors: '[{Chanwoo Kim}] and R. M. Stern'
+  venue: <em>IEEE/ACM Trans. Audio, Speech, Lang. Process.</em>, pp. 1315&ndash;1329, July 2016.
+  year: 2016
+  type: journal
+  short: TASLP
+  award: IEEE Signal Processing Society (SPS) Best Paper Award - 2019
+  doi: 10.1109/taslp.2016.2545928
+  bibtex: |
+    @article{kim2016power,
+      title     = {Power-Normalized Cepstral Coefficients (PNCC) for Robust Speech Recognition},
+      author    = {Kim, Chanwoo and Stern, Richard M.},
+      journal   = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+      volume    = {24},
+      number    = {7},
+      pages     = {1315--1329},
+      year      = {2016},
+      month     = {July},
+      publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+      doi       = {10.1109/taslp.2016.2545928},
+      url       = {https://doi.org/10.1109/taslp.2016.2545928}
+    }
+- title: A Subband-Based Stationary-Component Suppression Method Using Harmonics and Power Ratio for Reverberant Speech Recognition
+  authors: '[B. Cho], H. Kwon, J-W. Cho, {Chanwoo Kim}, R. M. Stern, and H. Park'
+  venue: <em>IEEE Signal Process. Lett.</em>, pp. 780&ndash;784, June 2016.
+  year: 2016
+  type: journal
+  short: IEEE SPL
+  doi: 10.1109/lsp.2016.2554888
+  bibtex: |
+    @article{cho2016subband,
+      title     = {A Subband-Based Stationary-Component Suppression Method Using Harmonics and Power Ratio for Reverberant Speech Recognition},
+      author    = {Cho, Byung Joon and Kwon, Haeyong and Cho, Ji-Won and Kim, Chanwoo and Stern, Richard M. and Park, Hyung-Min},
+      journal   = {IEEE Signal Processing Letters},
+      volume    = {23},
+      number    = {6},
+      pages     = {780--784},
+      year      = {2016},
+      month     = {June},
+      publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+      doi       = {10.1109/lsp.2016.2554888},
+      url       = {https://doi.org/10.1109/lsp.2016.2554888}
+    }
+- title: Binaural technology and automatic speech recognition
+  authors: '[R. M. Stern], {Chanwoo Kim}, A. R. Moghimi, and A. Menon'
+  venue: <em>International Congress on Acoustics, ICA1016-633</em>, Buenos Aires, Argentina, Sept. 2016, pp. 1&ndash;10.
+  year: 2016
+  type: conference
+  short: ICA
+  url: http://www.ica2016.org.ar/ica2016proceedings/ica2016/ICA2016-0633.pdf
+  url_label: PDF
+  bibtex: |
+    @inproceedings{stern2016binaural,
+      title     = {Binaural technology and automatic speech recognition},
+      author    = {R. M. Stern and Chanwoo Kim and A. R. Moghimi and A. Menon},
+      booktitle = {International Congress on Acoustics, ICA1016-633},
+      pages     = {1--10},
+      year      = {2016},
+      url       = {http://www.ica2016.org.ar/ica2016proceedings/ica2016/ICA2016-0633.pdf}
+    }
+- title: Sound source separation algorithm using phase difference and angle distribution modeling near the target
+  authors: '[{Chanwoo Kim}] and K. Chin'
+  venue: <em>INTERSPEECH-2015</em>, Sept. 2015, pp. 751&ndash;755.
+  year: 2015
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2015-250
+  bibtex: |
+    @inproceedings{kim2015sound,
+      title     = {Sound source separation algorithm using phase difference and angle distribution modeling near the target},
+      author    = {Kim, Chanwoo and Chin, Kean K.},
+      booktitle = {Interspeech 2015},
+      pages     = {751--755},
+      year      = {2015},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2015-250},
+      url       = {https://doi.org/10.21437/interspeech.2015-250}
+    }
+- title: Robust speech recognition using temporal masking and thresholding algorithm
+  authors: '[{Chanwoo Kim}], K. Chin, M. Bacchiani, and R. M. Stern'
+  venue: <em>INTERSPEECH-2014</em>, Sept. 2014, pp. 2734&ndash;2738.
+  year: 2014
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2014-157
+  bibtex: |
+    @inproceedings{kim2014robust,
+      title     = {Robust speech recognition using temporal masking and thresholding algorithm},
+      author    = {Kim, Chanwoo and Chin, Kean K. and Bacchiani, Michiel and Stern, Richard M.},
+      booktitle = {Interspeech 2014},
+      pages     = {2734--2738},
+      year      = {2014},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2014-157},
+      url       = {https://doi.org/10.21437/interspeech.2014-157}
+    }
+- title: Robust speech recognition in reverberant environments using subband-based steady-state monaural and binaural suppression
+  authors: '[H. Park], M. Maciejewski, {Chanwoo Kim}, and R. M. Stern'
+  venue: <em>INTERSPEECH-2014</em>, Sept. 2014, pp. 2715&ndash;2718.
+  year: 2014
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2014-153
+  bibtex: |
+    @inproceedings{park2014robust,
+      title     = {Robust speech recognition in reverberant environments using subband-based steady-state monaural and binaural suppression},
+      author    = {Park, Hyung-Min and Maciejewski, Matthew and Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {Interspeech 2014},
+      pages     = {2715--2718},
+      year      = {2014},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2014-153},
+      url       = {https://doi.org/10.21437/interspeech.2014-153}
+    }
+- title: Two-microphone source separation algorithm based on statistical modeling of angle distributions
+  authors: '[{Chanwoo Kim}], C. Khawand, and R. M. Stern'
+  venue: <em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, March 2012, pp. 4629&ndash;4632.
+  year: 2012
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp.2012.6288950
+  bibtex: |
+    @inproceedings{kim2012two,
+      title     = {Two-microphone source separation algorithm based on statistical modeling of angle distributions},
+      author    = {Kim, Chanwoo and Khawand, Charbel and Stern, Richard M.},
+      booktitle = {2012 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {4629--4632},
+      year      = {2012},
+      month     = {Mar},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp.2012.6288950},
+      url       = {https://doi.org/10.1109/icassp.2012.6288950}
+    }
+- title: Power-normalized cepstral coefficients (PNCC) for robust speech recognition
+  authors: '[{Chanwoo Kim}] and R. M. Stern'
+  venue: <em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, March 2012, pp. 4101&ndash;4104.
+  year: 2012
+  type: conference
+  short: ICASSP
+  kiise: true
+  award: 17th Samsung Humantech Thesis Bronze Prize
+  doi: 10.1109/icassp.2012.6288820
+  bibtex: |
+    @inproceedings{kim2012power,
+      title     = {Power-Normalized Cepstral Coefficients (PNCC) for robust speech recognition},
+      author    = {Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {2012 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {4101--4104},
+      year      = {2012},
+      month     = {Mar},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp.2012.6288820},
+      url       = {https://doi.org/10.1109/icassp.2012.6288820}
+    }
+- title: Delta-spectral cepstral coefficients for robust speech recognition
+  authors: '[K. Kumar], {Chanwoo Kim}, and R. M. Stern'
+  venue: <em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, May 2011, pp. 4784&ndash;4787.
+  year: 2011
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp.2011.5947425
+  bibtex: |
+    @inproceedings{kumar2011delta,
+      title     = {Delta-spectral cepstral coefficients for robust speech recognition},
+      author    = {Kumar, Kshitiz and Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {2011 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {4784--4787},
+      year      = {2011},
+      month     = {May},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp.2011.5947425},
+      url       = {https://doi.org/10.1109/icassp.2011.5947425}
+    }
+- title: Binaural sound source separation motivated by auditory processing
+  authors: '[{Chanwoo Kim}], K. Kumar, and R. M. Stern'
+  venue: <em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, May 2011, pp. 5072&ndash;5075.
+  year: 2011
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp.2011.5947497
+  bibtex: |
+    @inproceedings{kim2011binaural,
+      title     = {Binaural sound source separation motivated by auditory processing},
+      author    = {Kim, Chanwoo and Kumar, Kshitiz and Stern, Richard M.},
+      booktitle = {2011 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages     = {5072--5075},
+      year      = {2011},
+      month     = {May},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp.2011.5947497},
+      url       = {https://doi.org/10.1109/icassp.2011.5947497}
+    }
+- title: Feature extraction for robust speech recognition based on maximizing the sharpness of the power distribution and on power flooring
+  authors: '[{Chanwoo Kim}] and R. M. Stern'
+  venue: <em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, March 2010, pp. 4574&ndash;4577.
+  year: 2010
+  type: conference
+  short: ICASSP
+  kiise: true
+  doi: 10.1109/icassp.2010.5495570
+  bibtex: |
+    @inproceedings{kim2010feature,
+      title     = {Feature extraction for robust speech recognition based on maximizing the sharpness of the power distribution and on power flooring},
+      author    = {Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {2010 IEEE International Conference on Acoustics, Speech and Signal Processing},
+      pages     = {4574--4577},
+      year      = {2010},
+      publisher = {IEEE},
+      doi       = {10.1109/icassp.2010.5495570},
+      url       = {https://doi.org/10.1109/icassp.2010.5495570}
+    }
+- title: Nonlinear enhancement of onset for robust speech recognition
+  authors: '[{Chanwoo Kim}] and R. M. Stern'
+  venue: <em>INTERSPEECH-2010</em>, Sept. 2010, pp. 2058&ndash;2061.
+  year: 2010
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2010-581
+  bibtex: |
+    @inproceedings{kim2010nonlinear,
+      title     = {Nonlinear enhancement of onset for robust speech recognition},
+      author    = {Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {Interspeech 2010},
+      pages     = {2058--2061},
+      year      = {2010},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2010-581},
+      url       = {https://doi.org/10.21437/interspeech.2010-581}
+    }
+- title: Automatic selection of thresholds for signal separation algorithms based on interaural delay
+  authors: '[{Chanwoo Kim}], K. Eom, J. Lee, and R. M. Stern'
+  venue: <em>INTERSPEECH-2010</em>, Sept. 2010, pp. 729&ndash;732.
+  year: 2010
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2010-271
+  bibtex: |
+    @inproceedings{kim2010automatic,
+      title     = {Automatic selection of thresholds for signal separation algorithms based on interaural delay},
+      author    = {Kim, Chanwoo and Stern, Richard M. and Eom, Kiwan and Lee, Jaewon},
+      booktitle = {Interspeech 2010},
+      pages     = {729--732},
+      year      = {2010},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2010-271},
+      url       = {https://doi.org/10.21437/interspeech.2010-271}
+    }
+- title: Robust speech recognition using small power boosting algorithm
+  authors: '[{Chanwoo Kim}], K. Kumar and R. M. Stern'
+  venue: <em>IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2009, pp. 243&ndash;248.
+  year: 2009
+  type: conference
+  short: ASRU
+  award: 16th Samsung Humantech Thesis Honour Prize
+  doi: 10.1109/asru.2009.5373230
+  bibtex: |
+    @inproceedings{kim2009robust,
+      title     = {Robust speech recognition using a Small Power Boosting algorithm},
+      author    = {Kim, Chanwoo and Kumar, Kshitiz and Stern, Richard M.},
+      booktitle = {2009 IEEE Workshop on Automatic Speech Recognition &amp; Understanding},
+      pages     = {243--248},
+      year      = {2009},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru.2009.5373230},
+      url       = {https://doi.org/10.1109/asru.2009.5373230}
+    }
+- title: Power function-based power distribution normalization algorithm for robust speech recognition
+  authors: '[{Chanwoo Kim}] and R. M. Stern'
+  venue: <em>IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2009, pp. 188&ndash;193.
+  year: 2009
+  type: conference
+  short: ASRU
+  doi: 10.1109/asru.2009.5373233
+  bibtex: |
+    @inproceedings{kim2009power,
+      title     = {Power function-based power distribution normalization algorithm for robust speech recognition},
+      author    = {Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {2009 IEEE Workshop on Automatic Speech Recognition &amp; Understanding},
+      pages     = {188--193},
+      year      = {2009},
+      month     = {Dec},
+      publisher = {IEEE},
+      doi       = {10.1109/asru.2009.5373233},
+      url       = {https://doi.org/10.1109/asru.2009.5373233}
+    }
+- title: Feature extraction for robust speech recognition using a power-law nonlinearity and power-bias subtraction
+  authors: '[{Chanwoo Kim}] and R. M. Stern'
+  venue: <em>INTERSPEECH-2009</em>, Sept. 2009, pp. 28&ndash;31.
+  year: 2009
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2009-5
+  bibtex: |
+    @inproceedings{kim2009feature,
+      title     = {Feature extraction for robust speech recognition using a power-law nonlinearity and power-bias subtraction},
+      author    = {Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {Interspeech 2009},
+      pages     = {28--31},
+      year      = {2009},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2009-5},
+      url       = {https://doi.org/10.21437/interspeech.2009-5}
+    }
+- title: Signal separation for robust speech recognition based on phase difference information obtained in the frequency domain
+  authors: '[{Chanwoo Kim}], K. Kumar, B. Raj, and R. M. Stern'
+  venue: <em>INTERSPEECH-2009</em>, Sept. 2009, pp. 2495&ndash;2498.
+  year: 2009
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2009-372
+  bibtex: |
+    @inproceedings{kim2009signal,
+      title     = {Signal separation for robust speech recognition based on phase difference information obtained in the frequency domain},
+      author    = {Kim, Chanwoo and Kumar, Kshitiz and Raj, Bhiksha and Stern, Richard M.},
+      booktitle = {Interspeech 2009},
+      pages     = {2495--2498},
+      year      = {2009},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2009-372},
+      url       = {https://doi.org/10.21437/interspeech.2009-372}
+    }
+- title: Robust signal-to-noise ratio estimation based on waveform amplitude distribution analysis
+  authors: '[{Chanwoo Kim}] and R. M. Stern'
+  venue: <em>INTERSPEECH-2008</em>, Sept. 2008, pp. 2598&ndash;2601.
+  year: 2008
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2008-644
+  bibtex: |
+    @inproceedings{kim2008robust,
+      title     = {Robust signal-to-noise ratio estimation based on waveform amplitude distribution analysis},
+      author    = {Kim, Chanwoo and Stern, Richard M.},
+      booktitle = {Interspeech 2008},
+      pages     = {2598--2601},
+      year      = {2008},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2008-644},
+      url       = {https://doi.org/10.21437/interspeech.2008-644}
+    }
+- title: Binaural and multiple-microphone signal processing motivated by auditory perception
+  authors: '[R. M. Stern], E. Gouvea, {Chanwoo Kim}, K. Kumar, and H.-M. Park'
+  venue: <em>Hands-Free Speech Communication and Microphone Arrays (HSCMA)</em>, May. 2008, pp. 98&ndash;103.
+  year: 2008
+  type: conference
+  short: HSCMA
+  doi: 10.1109/hscma.2008.4538697
+  bibtex: |
+    @inproceedings{stern2008binaural,
+      title     = {Binaural and Multiple-Microphone Signal Processing Motivated by Auditory Perception},
+      author    = {Stern, Richard M. and Gouvea, Evandro and Kim, Chanwoo and Kumar, Kshitiz and Park, Hyung-Min},
+      booktitle = {2008 Hands-Free Speech Communication and Microphone Arrays},
+      pages     = {98--103},
+      year      = {2008},
+      month     = {May},
+      publisher = {IEEE},
+      doi       = {10.1109/hscma.2008.4538697},
+      url       = {https://doi.org/10.1109/hscma.2008.4538697}
+    }
+- title: A robust formant extraction algorithm combining spectral peak-picking and roots polishing
+  authors: '[{Chanwoo Kim}], K. Seo, and W. Sung'
+  venue: <em>Eurasip Journ. on Applied Signal Processing</em>, vol. 2006, pp. Article ID 67960, 16 pages, 2006.
+  year: 2006
+  type: journal
+  short: EURASIP
+  doi: 10.1155/asp/2006/67960
+  bibtex: |
+    @article{kim2006robust,
+      title     = {A Robust Formant Extraction Algorithm Combining Spectral Peak Picking and Root Polishing},
+      author    = {Kim, Chanwoo and Seo, Kwang-deok and Sung, Wonyong},
+      journal   = {EURASIP Journal on Advances in Signal Processing},
+      volume    = {2006},
+      number    = {1},
+      year      = {2006},
+      month     = {Feb},
+      publisher = {Springer Science and Business Media LLC},
+      doi       = {10.1155/asp/2006/67960},
+      url       = {https://doi.org/10.1155/asp/2006/67960}
+    }
+- title: Efficient media synchronization method for video telephony system
+  authors: '[{Chanwoo Kim}], K. Seo, and W. Sung'
+  venue: <em>IEICE Trans. Information and Systems</em>, vol. E89-D, no. 6, pp. 1901&ndash;1905, June 2006.
+  year: 2006
+  type: journal
+  short: IEICE
+  doi: 10.1093/ietisy/e89-d.6.1901
+  bibtex: |
+    @article{kim2006efficient,
+      title     = {Efficient Media Synchronization Method for Video Telephony System},
+      author    = {KIM, C.},
+      journal   = {IEICE Transactions on Information and Systems},
+      volume    = {E89-D},
+      number    = {6},
+      pages     = {1901--1905},
+      year      = {2006},
+      month     = {June},
+      publisher = {Institute of Electronics, Information and Communications Engineers (IEICE)},
+      doi       = {10.1093/ietisy/e89-d.6.1901},
+      url       = {https://doi.org/10.1093/ietisy/e89-d.6.1901}
+    }
+- title: Physiologically-motivated synchrony-based processing for robust automatic speech recognition
+  authors: '[{Chanwoo Kim}], Y.-H. Chiu, and R. M. Stern'
+  venue: <em>INTERSPEECH-2006</em>, Sept. 2006, pp. 1975&ndash;1978.
+  year: 2006
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/interspeech.2006-424
+  bibtex: |
+    @inproceedings{kim2006physiologically,
+      title     = {Physiologically-motivated synchrony-based processing for robust automatic speech recognition},
+      author    = {Kim, Chanwoo and Chiu, Yu-Hsiang and Stern, Richard M.},
+      booktitle = {Interspeech 2006},
+      pages     = {paper 1975--Wed1A2O.2--0},
+      year      = {2006},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/interspeech.2006-424},
+      url       = {https://doi.org/10.21437/interspeech.2006-424}
+    }
+- title: Efficient audio/video synchronization method for video telephony system in consumer cellular phones
+  authors: '[{Chanwoo Kim}], K. Seo, W. Sung, and S. Jung'
+  venue: <em>IEEE Int. Conf. on Consumer Electronics</em>, Jan. 2006, pp. 137&ndash;138.
+  year: 2006
+  type: conference
+  short: ICCE
+  doi: 10.1109/icce.2006.1598348
+  bibtex: |
+    @inproceedings{kimefficient,
+      title     = {Efficient Audio/Video Synchronization Method for Video Telephony System in Consumer Cellular Phones},
+      author    = {Chanwoo Kim and Kwang-deok Seo and Wonyong Sung and Soon-heung Jung},
+      booktitle = {2006 Digest of Technical Papers International Conference on Consumer Electronics},
+      pages     = {137--138},
+      publisher = {IEEE},
+      doi       = {10.1109/icce.2006.1598348},
+      url       = {https://doi.org/10.1109/icce.2006.1598348}
+    }
+- title: Robust DTW-based recognition algorithm for hand-held consumer devices
+  authors: '[{Chanwoo Kim}] and K. Seo'
+  venue: <em>IEEE Trans. Consumer Electronics</em>, vol. 51, no. 2, pp. 699&ndash;709, May 2005.
+  year: 2005
+  type: journal
+  short: IEEE T-CE
+  doi: 10.1109/tce.2005.1468022
+  bibtex: |
+    @article{kim2005robust,
+      title     = {Robust DTW-based recognition algorithm for hand-held consumer devices},
+      author    = {Chanwoo Kim and Kwang-deok Seo},
+      journal   = {IEEE Transactions on Consumer Electronics},
+      volume    = {51},
+      number    = {2},
+      pages     = {699--709},
+      year      = {2005},
+      month     = {May},
+      publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+      doi       = {10.1109/tce.2005.1468022},
+      url       = {https://doi.org/10.1109/tce.2005.1468022}
+    }
+- title: Robust dtw-based recognition algorithm for hand-held consumer device
+  authors: '[{Chanwoo Kim}] and K. Seo'
+  venue: <em>IEEE Int. Conf. on Consumer Electronics</em>, Jan. 2005, pp. 433&ndash;434.
+  year: 2005
+  type: conference
+  short: ICCE
+  doi: 10.1109/tce.2005.1468022
+  bibtex: |
+    @article{kim2005robustb,
+      title     = {Robust DTW-based recognition algorithm for hand-held consumer devices},
+      author    = {Chanwoo Kim and Kwang-deok Seo},
+      journal   = {IEEE Transactions on Consumer Electronics},
+      volume    = {51},
+      number    = {2},
+      pages     = {699--709},
+      year      = {2005},
+      month     = {May},
+      publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+      doi       = {10.1109/tce.2005.1468022},
+      url       = {https://doi.org/10.1109/tce.2005.1468022}
+    }
+- title: Efficient audio/video synchronization method for video mobile communication terminals (in korean)
+  authors: '[{Chanwoo Kim}], S. Park, and K. Seo'
+  venue: <em>Korea Computer Congress</em>, July 2005, pp. 355&ndash;357.
+  year: 2005
+  type: domestic
+  short: KCC
+  bibtex: |
+    @inproceedings{park2005efficient,
+      title     = {Efficient audio/video synchronization method for video mobile communication terminals (in korean)},
+      author    = {Chanwoo Kim and S. Park and K. Seo},
+      booktitle = {Korea Computer Congress},
+      pages     = {355--357},
+      year      = {2005}
+    }
+- title: Implementation of intonational quality assessment system
+  authors: '[{Chanwoo Kim}] and W. Sung'
+  venue: <em>INTERSPEECH-2002</em>, Sept. 2002, pp. 1225&ndash;1228.
+  year: 2002
+  type: conference
+  short: INTERSPEECH
+  kiise: true
+  doi: 10.21437/icslp.2002-250
+  bibtex: |
+    @inproceedings{kim2002implementation,
+      title     = {Implementation of an intonational quality assessment system},
+      author    = {Kim, Chanwoo and Sung, Wonyong},
+      booktitle = {7th International Conference on Spoken Language Processing (ICSLP 2002)},
+      pages     = {1225--1228},
+      year      = {2002},
+      month     = {Sept},
+      publisher = {ISCA},
+      doi       = {10.21437/icslp.2002-250},
+      url       = {https://doi.org/10.21437/icslp.2002-250}
+    }
+- title: Vowel pronunciation accuracy checking system based on phoneme segmentation and formants extraction
+  authors: '[{Chanwoo Kim}] and W. Sung'
+  venue: <em>Int. Conf. Speech Processing</em>, Aug. 2001, pp. 447&ndash;452.
+  year: 2001
+  type: conference
+  short: ICSP
+  bibtex: |
+    @inproceedings{kim2001vowel,
+      title     = {Vowel pronunciation accuracy checking system based on phoneme segmentation and formants extraction},
+      author    = {Chanwoo Kim and W. Sung},
+      booktitle = {Int. Conf. Speech Processing},
+      pages     = {447--452},
+      year      = {2001}
+    }

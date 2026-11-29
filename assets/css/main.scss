@@ -144,3 +144,12 @@ body,
   a { color: #fff; }
   .page__footer-copyright { color: #cbd5e1; }
 }
+
+.slp-footer-contact {
+  font-size: 0.8em;
+  line-height: 1.8;
+  color: #cbd5e1;
+  margin: 0 0 1em;
+  strong { color: #fff; }
+  a { color: #fff !important; text-decoration: underline; }
+}

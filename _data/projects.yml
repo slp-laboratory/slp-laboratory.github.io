@@ -1,0 +1,100 @@
+# Research projects, NEWEST FIRST (by start date). The page numbers them oldest = 1 and groups by start year.
+# kind: gov = 정부과제 (government R&D), industry = 산학과제, contract = 연구용역과제
+# start / end: "YYYY-MM-DD" (keep the quotes). Ongoing/completed status is computed at build time.
+
+- title: 오디오 딥페이크 탐지 취약성 데이터 생성 파이프라인 SW
+  sponsor: 한국전자기술연구원(KETI; Korea Electronics Institute Technology Institute)
+  kind: contract
+  start: '2026-09-01'
+  end: '2026-11-30'
+  image: /assets/images/projects/spo_project_deepfake_2026.png
+- title: 노년층 인지 능력 저하 탐지를 위한 거대 언어 모델(LLM) 프롬프트 자동 최적화 기술 개발
+  sponsor: 한국 연구재단 - 핵심 연구(기본연구A)
+  kind: gov
+  start: '2026-09-01'
+  end: '2027-08-31'
+  image: /assets/images/projects/apollo.png
+- title: 청음 품질 지능형 자동 판정 고도화를 위한 AI모델 및 Agent개발
+  sponsor: (주) 에이아이웍스 (AIWORKX)
+  kind: industry
+  start: '2026-08-01'
+  end: '2026-12-31'
+  image: /assets/images/projects/rag.png
+- title: AI 기반 SoC 불량 조기 검출을 위한 모바일 게임 QA 테스트
+  sponsor: (주) 에이아이웍스 (AIWORKX)
+  kind: industry
+  start: '2026-06-01'
+  end: '2027-05-31'
+  image: /assets/images/projects/vla_vlm.png
+- title: 새로운 음성합성 기술과 화자 인식에 강인한 페이크 보이스 탐지 기술 개발 연구
+  sponsor: 대검찰청 법과학분석과
+  kind: contract
+  start: '2026-05-21'
+  end: '2026-12-04'
+  image: /assets/images/projects/spo_project_deepfake_2026.png
+- title: 발화 단계 실시간 개입 기반 Audio-LLM 음성 민감정보 보호 인프라 고도화 및 사업화
+  sponsor: 중소기업기술정보진흥원(Korea Technology and Information Promotion Agency for SMEs; TIPA) - 산학연 Collabo R&D(R&D)
+  kind: gov
+  start: '2026-04-01'
+  end: '2028-03-31'
+  image: /assets/images/projects/912_tipa.png
+- title: 영어독서플랫폼 AI 음성 및 감정 분석 API 개발
+  sponsor: (주) 아이스크림 미디어
+  kind: industry
+  start: '2026-02-01'
+  end: '2026-07-31'
+  image: /assets/images/projects/iscream.png
+- title: 극소량 파인튜닝을 통해 LLM으로부터 구현하는 범용 생성형 음성 모델
+  sponsor: 한국 연구재단 - 우수 신진 씨앗 과제
+  kind: gov
+  start: '2025-09-01'
+  end: '2026-08-31'
+  image: /assets/images/projects/ssiat.png
+- title: SDx 지능형 서비스의 최적 실행을 위한 생성형AI 지원 시스템SW 프레임워크 기술개발
+  sponsor: 정보통신기획평가원(Institute of Information & communications Technology Planning & Evaluation; IITP)
+  kind: gov
+  start: '2025-07-01'
+  end: '2028-12-31'
+  image: /assets/images/projects/etrisdx.png
+- title: AI 기반 실시간 음성 보호 및 LLM기반 민감 정보 탐지를 통해 정보 유출 방지를 위한AI 동적 교란(Adversarial Perturbation) 신호 생성 기술 개발
+  sponsor: 중소기업기술정보진흥원(Korea Technology and Information Promotion Agency for SMEs; TIPA)
+  kind: gov
+  start: '2025-05-01'
+  end: '2025-12-31'
+  image: /assets/images/projects/912_tipa.png
+- title: AI스타펠로우십지원, 사회적 가치 정렬을 내재한 체화된 온디바이스 에이전트
+  sponsor: 정보통신기획평가원(Institute of Information & communications Technology Planning & Evaluation; IITP)
+  kind: gov
+  start: '2025-04-01'
+  end: '2030-12-31'
+  image: /assets/images/projects/starfellowship.PNG
+- title: 삼성전자 DS부문 DRAM 연구개발 IT Master Plan
+  sponsor: (주) 에코아이티
+  kind: industry
+  start: '2025-01-20'
+  end: '2025-02-28'
+  image: /assets/images/projects/ey.png
+- title: GAN기반 적대적 음성 생성 메커니즘을 통한 고도화된 적대적 perturbation 생성 알고리즘 개발
+  sponsor: LINC 3.0 사업 지원과제
+  kind: gov
+  start: '2024-10-01'
+  end: '2025-01-31'
+  image: /assets/images/projects/9-1-2_DidimDol.png
+- title: 고성능 한국어 화자 식별 및 인증 시스템 개발
+  sponsor: (주) 엘솔루 (LLsoLLu)
+  kind: industry
+  start: '2024-09-02'
+  end: '2025-08-31'
+  image: /assets/images/projects/Diarization.PNG
+- title: 태스크에 무관한 자가 인지 및 학습 기반 범용 인공지능 핵심 기술 개발
+  sponsor: 정보통신기획평가원(Institute of Information & communications Technology Planning & Evaluation; IITP)
+  kind: gov
+  start: '2024-07-01'
+  end: '2025-12-31'
+  image: /assets/images/projects/agi.png
+- title: 인공지능 대학원 지원
+  sponsor: 정보통신기획평가원(Institute of Information & communications Technology Planning & Evaluation; IITP)
+  kind: gov
+  start: '2024-03-01'
+  end: '2028-12-31'
+  image: /assets/images/projects/koreaai.png
