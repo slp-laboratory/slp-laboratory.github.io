@@ -49,6 +49,8 @@ toc: true
   .cv-date.now { color: #b91c1c; }
   .cv-role { margin-top: 2px; font-size: 15px; color: #1f2937; line-height: 1.55; }
   .cv-loc { margin-top: 2px; font-size: 13px; color: #6b7280; }
+  .cv-title { color: #1d4ed8; font-weight: 700; }
+  .cv-ko { color: #b91c1c; font-weight: 600; }
   .cv-sub { margin-left: 6px; font-size: 13px; font-weight: 600; color: #6b7280; white-space: nowrap; }
 
   /* Awards / activities: date + text rows */
@@ -145,7 +147,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/korea.svg" alt="Korea University"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Korea University</span><span class="cv-date now">2024.03 &ndash; Present</span></div>
-        <div class="cv-role">Professor, Dept. of Artificial Intelligence</div>
+        <div class="cv-role"><span class="cv-title">Full Professor</span> <span class="cv-ko">(정교수)</span>, Dept. of Artificial Intelligence</div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
@@ -153,7 +155,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/hyundai-wia.svg" alt="Hyundai WIA"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Hyundai WIA</span><span class="cv-date now">2025.03 &ndash; Present</span></div>
-        <div class="cv-role">Independent Director</div>
+        <div class="cv-role"><span class="cv-title">Independent Director</span> <span class="cv-ko">(사외이사)</span></div>
         <div class="cv-loc">Changwon, Korea</div>
       </div>
     </div>
@@ -161,7 +163,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/i-scream.svg" alt="I-Scream Media"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">I-Scream Media</span><span class="cv-date">2025.03 &ndash; 2026.02</span></div>
-        <div class="cv-role">Independent Director</div>
+        <div class="cv-role"><span class="cv-title">Independent Director</span> <span class="cv-ko">(사외이사)</span></div>
         <div class="cv-loc">Seongnam, Korea</div>
       </div>
     </div>
@@ -169,8 +171,8 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/samsung.svg" alt="Samsung"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Samsung Research</span><span class="cv-date">2018.02 &ndash; 2023.12</span></div>
-        <div class="cv-role">Executive Vice President (EVP), Head of Language &amp; Voice Team <span class="cv-sub">2021.12 &ndash; 2023.12</span><br>
-        Vice President (VP), Head of Speech Processing Lab <span class="cv-sub">2018.02 &ndash; 2021.12</span></div>
+        <div class="cv-role"><span class="cv-title">Executive Vice President (EVP)</span> <span class="cv-ko">(부사장)</span>, Head of Language &amp; Voice Team <span class="cv-sub">2021.12 &ndash; 2023.12</span><br>
+        <span class="cv-title">Vice President (VP)</span> <span class="cv-ko">(상무)</span>, Head of Speech Processing Lab <span class="cv-sub">2018.02 &ndash; 2021.12</span></div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
@@ -178,7 +180,7 @@ toc: true
       <div class="cv-logo"><img class="sq" src="../assets/images/logos/google.svg" alt="Google"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Google</span><span class="cv-date">2013.02 &ndash; 2018.02</span></div>
-        <div class="cv-role">Senior Software Engineer, Google Speech</div>
+        <div class="cv-role"><span class="cv-title">Senior Software Engineer</span>, Google Speech</div>
         <div class="cv-loc">Mountain View, CA, USA</div>
       </div>
     </div>
@@ -186,7 +188,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/microsoft.svg" alt="Microsoft"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Microsoft</span><span class="cv-date">2011.01 &ndash; 2013.01</span></div>
-        <div class="cv-role">Speech Scientist, Microsoft Speech</div>
+        <div class="cv-role"><span class="cv-title">Speech Scientist</span>, Microsoft Speech</div>
         <div class="cv-loc">Redmond, WA, USA</div>
       </div>
     </div>
@@ -194,7 +196,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/lg.svg" alt="LG Electronics"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">LG Electronics</span><span class="cv-date">2003.06 &ndash; 2005.08</span></div>
-        <div class="cv-role">Senior Research Engineer</div>
+        <div class="cv-role"><span class="cv-title">Senior Research Engineer</span> <span class="cv-ko">(선임연구원)</span></div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
@@ -202,7 +204,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/sk.svg" alt="SK"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">SK Teletech</span><span class="cv-date">2003.03 &ndash; 2003.05</span></div>
-        <div class="cv-role">Research Engineer</div>
+        <div class="cv-role"><span class="cv-title">Research Engineer</span> <span class="cv-ko">(연구원)</span></div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
@@ -210,7 +212,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/edumediatek.svg" alt="EdumediaTek"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">EdumediaTek</span><span class="cv-date">2000 &ndash; 2002</span></div>
-        <div class="cv-role">Research Engineer</div>
+        <div class="cv-role"><span class="cv-title">Research Engineer</span> <span class="cv-ko">(연구원)</span></div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
