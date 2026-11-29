@@ -352,7 +352,7 @@ toc: true
       </div>
     </div>
     <div class="cv-item">
-      <div class="cv-logo mono">AAAI</div>
+      <div class="cv-logo"><img class="sq" src="../assets/images/logos/aaai.png" alt="AAAI"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">AAAI 2021</span><span class="cv-date">2021</span></div>
         <div class="cv-role">Senior Program Committee</div>
