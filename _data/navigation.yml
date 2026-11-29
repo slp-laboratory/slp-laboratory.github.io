@@ -8,6 +8,8 @@ main:
     url: /members/
   - title: "Publications"
     url: /publications/
+  - title: "Patents"
+    url: /patents/
   - title: "Projects"
     url: /projects/
   - title: "Research Area"

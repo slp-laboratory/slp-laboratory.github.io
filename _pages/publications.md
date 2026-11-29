@@ -307,7 +307,7 @@ toc: true
     <button class="active" data-filter="all">All (93)</button>
     <button data-filter="journal">Journals &amp; Book Chapter (13)</button>
     <button data-filter="conf">Conferences (80)</button>
-    <a href="#patents">Patents &darr;</a>
+    <a href="/patents/">Patents &rarr;</a>
   </div>
 
   <div class="pub-list">
@@ -1240,110 +1240,6 @@ Recognition with Entropy-Based Adversarial Training</p>
 
   </div><!-- /.pub-list -->
 
-  <div class="section-block">
-    <h1 id="patents">Patents</h1>
-    <details class="full-list">
-      <summary>US Patents Issued (23)</summary>
-        <h3 class="year-head">2022</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, D. N. Gowda, K. Kim, and K. Lee, &ldquo;System and method for recognizing user's speech,&rdquo; Patent US 11,523,310, Dec. 20, 2022.</li>
-          <li><span class="pi-author">C. Kim</span>, D. N. Gowda, A. Garg, and K. Lee, &ldquo;System and method for modifying speech recognition result,&rdquo; Patent US 11,521,619, Dec. 6, 2022.</li>
-          <li><span class="pi-author">C. Kim</span>, J. Sichen, K. Lee, D. N. Gowda, and K. Kim, &ldquo;Server that supports speech recognition of device, and operation method of the server,&rdquo; Patent US 11,514,916, Nov. 29, 2022.</li>
-          <li>R. Nongpiur, A. Misra, and <span class="pi-author">C. Kim</span>, &ldquo;Auralization for multi-microphone devices,&rdquo; Patent US 11,470,419, Oct. 11, 2022.</li>
-          <li><span class="pi-author">C. Kim</span>, R. Nongpiur, and M. Bacchiani, &ldquo;Query endpointing based on lip detection,&rdquo; Patent US 11,308,963, Apr. 19, 2022.</li>
-          <li>D. N. Gowda, K. Kim, A. Garg, and <span class="pi-author">C. Kim</span>, &ldquo;Method and device for speech recognition,&rdquo; Patent US 11,302,331, Apr. 12, 2022.</li>
-        </ul>
-        <h3 class="year-head">2019</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, R. C. Nongpiur, and T. Sainath, &ldquo;Device-specific multi-channel data compression neural network,&rdquo; Patent US 10,490,198, Nov. 26, 2019.</li>
-          <li><span class="pi-author">C. Kim</span>, R. C. Nongpiur, V. Peddinti, and M. Bacchiani, &ldquo;Speech recognition using acoustic features in conjunction with distance information,&rdquo; Patent US 10,339,929, July 2, 2019.</li>
-          <li><span class="pi-author">C. Kim</span>, R. C. Nongpiur, and M. Bacchiani, &ldquo;query endpointing based on lip detection,&rdquo; Patent US 10,332,515, June 25, 2019.</li>
-        </ul>
-        <h3 class="year-head">2018</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, R. C. Nongpiur, and A. Narayanan, &ldquo;Sound source estimation using neural networks,&rdquo; Patent US 10,063,965, Aug. 28, 2018.</li>
-          <li><span class="pi-author">C. Kim</span>, R. C. Nongpiur, and A. Misra, &ldquo;Auralization for multi-microphone devices,&rdquo; Patent US 9,992,570, June 5, 2018.</li>
-          <li><span class="pi-author">C. Kim</span>, R. C. Nongpiur, and T. Sainath, &ldquo;Device specific multi-channel data compression,&rdquo; Patent US 9,875,747, Jan. 23, 2018.</li>
-        </ul>
-        <h3 class="year-head">2016</h3>
-        <ul>
-          <li>C. Khwand and <span class="pi-author">C. Kim</span>, &ldquo;Target object angle determination using multiple cameras, United States Patents,&rdquo; Patent US 9,269,146, Feb. 23, 2016.</li>
-        </ul>
-        <h3 class="year-head">2015</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span> and C. Khwand, &ldquo;Multi-microphone Audio Source Separation Based On Combined Statistical Angle Distributions,&rdquo; Patent US 9,131,295, Sept. 8, 2015.</li>
-        </ul>
-        <h3 class="year-head">2014</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, K. Eom, J. Lee, and R. M. Stern, &ldquo;Signal separation system and method for automatically selecting threshold to separate sound sources,&rdquo; Patent US 8,718,293, May 6, 2014.</li>
-        </ul>
-        <h3 class="year-head">2011</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Formants extracting method combining spectral peak picking and roots extraction,&rdquo; Patent US 8,000,959, Aug. 16, 2011.</li>
-        </ul>
-        <h3 class="year-head">2010</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Speech distinction method,&rdquo; Patent US 7,761,294, July 20, 2010.</li>
-          <li>K. Seo and <span class="pi-author">C. Kim</span>, &ldquo;Synchronizing video/audio data of mobile communication terminal,&rdquo; Patent US 7,710,943, May 4, 2010.</li>
-        </ul>
-        <h3 class="year-head">2009</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Method of filtering speech signals to enhance quality of speech and apparatus thereof,&rdquo; Patent US 7,590,524, Sept. 15, 2009.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Baseband modem for speech recognition and mobile communication terminal using the same,&rdquo; Patent US 7,593,853, Sept. 22, 2009.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Mobile device and method for preventing undesired key depression in the same,&rdquo; Patent US 7,602,377, Oct. 13, 2009.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Speech coding apparatus with perceptual weighting and method therefor,&rdquo; Patent US 7,603,271, Oct. 13, 2009.</li>
-        </ul>
-        <h3 class="year-head">2008</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Telephone number retrieval system and method,&rdquo; Patent US 7,356,356, Apr. 8, 2008.</li>
-        </ul>
-    </details>
-    <details class="full-list">
-      <summary>US Patent Applications (7)</summary>
-        <h3 class="year-head">2012</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, C. Khawand, and J. Moon, &ldquo;Automatically optimizing capture of images of one or more subjects,&rdquo; Patent Application US 2012/0300092, Nov. 29, 2012. <a href="http://www.lens.org/lens/patent/US_2012_0300092_A1">[link]</a></li>
-        </ul>
-        <h3 class="year-head">2006</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Voice coding/decoding method and apparatus,&rdquo; Patent Application US 2006/0015330, Jan. 19, 2006. <a href="http://www.lens.org/lens/patent/US_2006_0015330_A1">[link]</a></li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Voice coding apparatus and method using PLP in mobile communications terminal,&rdquo; Patent Application US 2006/0025991, Feb 2, 2006. <a href="http://www.lens.org/lens/patent/US_2006_0025991_A1">[link]</a></li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Mobile terminal having support power pack,&rdquo; Patent Application US 2006/0111155, May 25, 2006. <a href="http://www.lens.org/lens/patent/US_2006_0111155_A1">[link]</a></li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Method for extracting feature vectors for speech recognition,&rdquo; Patent Application US 2006/0129392, June 15, 2006. <a href="http://www.lens.org/lens/patent/US_2006_0129392_A1">[link]</a></li>
-        </ul>
-        <h3 class="year-head">2005</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Apparatus and method for reducing power consumption in a mobile communication terminal,&rdquo; Patent Application US 2005/0057548, March 17, 2005. <a href="http://www.lens.org/lens/patent/US_2005_0057548_A1">[link]</a></li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Voice recognition method,&rdquo; Patent Application US 2005/0131693, June 16, 2005. <a href="http://www.lens.org/lens/patent/US_2005_0131693_A1">[link]</a></li>
-        </ul>
-    </details>
-    <details class="full-list">
-      <summary>Korea Patents Issued (14)</summary>
-        <h3 class="year-head">2007</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;A mobile terminal having a support power pack,&rdquo; Patent Korea 10-0677397, Jan. 26, 2007.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Separable mobile terminal,&rdquo; Patent Korea 10-0677347, Jan. 26, 2007.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Voice coding/decoding method, and apparatus for the same,&rdquo; Patent Korea 10-0672355, Jan. 16, 2007.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Mobile phone,&rdquo; Patent Korea 10-0677304, Jan., 2007.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;A multi-party system and method for requires reduced computational amount,&rdquo; Patent Korea 10-0733713, June 23, 2007.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Apparatus for removing noise by using hands-free mike of mobile terminal,&rdquo; Patent Korea 10-0739178, July 6, 2007.</li>
-        </ul>
-        <h3 class="year-head">2006</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Slide type mobile communication terminal applying subdisplay device,&rdquo; Patent Korea 10-0560919, March 7, 2006.</li>
-          <li><span class="pi-author">C. Kim</span> and K. Seo, &ldquo;A method and a apparatus of synchronization videosignal with audio signal for mobile phone,&rdquo; Patent Korea 10-0565333, March, 2006.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Guidance method and apparatus for telephone number,&rdquo; Patent Korea 10-0595610, June, 2006.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Key pushing prevention method for portable apparatus,&rdquo; Patent Korea 10-0595614, June 23, 2006.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;A method and a apparatus of advanced low bit rate linear prediction coding with plp coefficient for mobile phone,&rdquo; Patent Korea 10-0619893, Aug. 28, 2006.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Method and apparatus for enhancing quality of speech,&rdquo; Patent Korea 10-0640865, Oct. 25, 2006.</li>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Baseband modem and mobile terminal for voice recognition,&rdquo; Patent Korea 10-0640893, Oct. 25, 2006.</li>
-        </ul>
-        <h3 class="year-head">2005</h3>
-        <ul>
-          <li><span class="pi-author">C. Kim</span>, &ldquo;Formant frequency detecting method of voice signal,&rdquo; Patent Korea 10-0511316, Aug. 23, 2005.</li>
-        </ul>
-    </details>
-  </div>
 </div><!-- /.page-wrapper -->
 
 <script>
