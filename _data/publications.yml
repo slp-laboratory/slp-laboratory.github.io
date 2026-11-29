@@ -81,7 +81,7 @@
   venue: Proc. Empirical Methods in Natural Language Processing (EMNLP) (Findings), Oct. 2026.
   year: 2026
   type: conference
-  short: EMNLP(F)
+  short: EMNLP (Findings)
   image: /assets/images/paper/higraph.PNG
   kiise: true
   doi: 10.18653/2026.findings-emnlp.1060
@@ -101,7 +101,7 @@
   venue: Proc. Empirical Methods in Natural Language Processing (EMNLP) (Findings), Oct. 2026.
   year: 2026
   type: conference
-  short: EMNLP(F)
+  short: EMNLP (Findings)
   image: /assets/images/paper/tooldf.PNG
   kiise: true
   doi: 10.18653/2026.findings-emnlp.842

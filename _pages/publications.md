@@ -408,7 +408,7 @@ toc: true
     {%- assign venues = y.items | group_by: "short" -%}
     {%- comment -%} Count line order: journals/book chapters (by count), then conferences in the order of
         venue_order, then other conferences (by count), then venues in venue_last. {%- endcomment -%}
-    {%- assign venue_order = "EMNLP,EMNLP(F),INTERSPEECH,ICASSP,ASRU,SLT,BioCAS,IJCNN" | split: "," -%}
+    {%- assign venue_order = "EMNLP,EMNLP (Findings),INTERSPEECH,ICASSP,ASRU,SLT,BioCAS,IJCNN" | split: "," -%}
     {%- assign venue_last = "SLT (Challenge Track)" | split: "," -%}
     {%- capture vline -%}
       {%- for s in (1..y.size) reversed -%}{%- for v in venues -%}{%- assign f = v.items | first -%}
