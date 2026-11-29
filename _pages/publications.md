@@ -273,6 +273,13 @@ toc: true
   .pub-filter a { margin-left: auto; font-size: 14px; font-weight: 600; color: #1d4ed8; }
   .pub-list .hidden { display: none; }
 
+  .pub-no {
+    color: #8b0029;
+    font-weight: 800;
+    margin-right: 4px;
+    white-space: nowrap;
+  }
+
   /* ── Responsive ── */
   @media (max-width: 640px) {
     .pub-item {
@@ -298,6 +305,7 @@ toc: true
   </h1>
 
   <div class="pub-legend-container">
+    <p class="legend-line"><span class="pub-no">[J]</span> International journal, <span class="pub-no">[B]</span> book chapter, <span class="pub-no">[C]</span> international conference, <span class="pub-no">[DC]</span> domestic conference (numbered from the oldest).</p>
     <p class="legend-line">Authors with <u><strong>underlined bold text</strong></u> represent the first authors of the publication.</p>
     <p class="legend-line"><span class="kiise">한국정보과학회 우수학술대회</span> marks KIISE-recognized top-tier conferences (e.g., ICASSP, INTERSPEECH, EMNLP).</p>
     <p class="legend-line">The superscript asterisk (<span class="legend-star">*</span>) indicates the corresponding author.</p>
@@ -317,7 +325,7 @@ toc: true
     <div class="pub-item" data-type="journal">
       <img class="pub-thumb" src="../assets/images/paper/jbhi_2026_fig_2.png" alt="Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification">
       <div class="pub-info">
-        <p class="pub-title">Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification </p>
+        <p class="pub-title"><span class="pub-no">[J-12]</span> Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification </p>
         <p class="pub-authors"><span class="first-author">Chanwoo Park</span>, Iksoo Choi, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">
         IEEE Journal of Biomedical and Health Informatics (J-BHI), Nov. 2026.
@@ -329,7 +337,7 @@ toc: true
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/higraph.PNG" alt="HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment">
       <div class="pub-info">
-        <p class="pub-title">HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment</p>
+        <p class="pub-title"><span class="pub-no">[C-79]</span> HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment</p>
         <p class="pub-authors"><span class="first-author">Hyunku Kang</span>, Eunseo Choi, Ireh Kim and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. Empirical Methods in Natural Language
 Processing (EMNLP) (Findings), Oct. 2026. 
@@ -340,7 +348,7 @@ Processing (EMNLP) (Findings), Oct. 2026.
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/tooldf.PNG" alt="TOOLDF: Tool-Integrated Reasoning for Mixed-Authenticity Audio Deepfake Detection">
       <div class="pub-info">
-        <p class="pub-title">TOOLDF: Tool-Integrated Reasoning for Mixed-Authenticity Audio Deepfake Detection</p>
+        <p class="pub-title"><span class="pub-no">[C-78]</span> TOOLDF: Tool-Integrated Reasoning for Mixed-Authenticity Audio Deepfake Detection</p>
         <p class="pub-authors"><span class="first-author">Taewoo Kim</span>, Younghan Lee, Namin Park and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. Empirical Methods in Natural Language
 Processing (EMNLP) (Findings), Oct. 2026. 
@@ -351,7 +359,7 @@ Processing (EMNLP) (Findings), Oct. 2026.
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/delta2gamma.PNG" alt="Delta2Gamma: Band-Wise Adaptive Contrastive Learning of EEG Rhythms for Alzheimer's Disease Detection">
       <div class="pub-info">
-        <p class="pub-title">Delta2Gamma: Band-Wise Adaptive Contrastive Learning of EEG Rhythms for Alzheimer's Disease Detection</p>
+        <p class="pub-title"><span class="pub-no">[C-77]</span> Delta2Gamma: Band-Wise Adaptive Contrastive Learning of EEG Rhythms for Alzheimer's Disease Detection</p>
         <p class="pub-authors"><span class="first-author">Chanwoo Park</span> and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE Biomedical Circuits And Systems (BioCAS), Oct. 2026.</p>
       </div>
@@ -360,7 +368,7 @@ Processing (EMNLP) (Findings), Oct. 2026.
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/ale.PNG" alt="Adaptive Line Enhancer-Derived ECG Separation and Weighted Reconstruction for Sleep Apnea Detection">
       <div class="pub-info">
-        <p class="pub-title">Adaptive Line Enhancer-Derived ECG Separation and Weighted Reconstruction for Sleep Apnea Detection</p>
+        <p class="pub-title"><span class="pub-no">[C-76]</span> Adaptive Line Enhancer-Derived ECG Separation and Weighted Reconstruction for Sleep Apnea Detection</p>
         <p class="pub-authors"><span class="first-author">Iksoo Choi</span>, Chanwoo Park, <span class="pi-author">Kyung-Joon Park</span><sup>*</sup> and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE Biomedical Circuits And Systems (BioCAS), Oct. 2026.</p>
       </div>
@@ -369,7 +377,7 @@ Processing (EMNLP) (Findings), Oct. 2026.
     <div class="pub-item" data-type="journal">
       <img class="pub-thumb" src="../assets/images/paper/taslp_ale.png" alt="End-to-End Sleep Sound Event Detection from Ambient Audio via Adaptive Line Enhancer Confidence Fusion">
       <div class="pub-info">
-        <p class="pub-title">End-to-End Sleep Sound Event Detection from Ambient Audio via Adaptive Line Enhancer Confidence Fusion</p>
+        <p class="pub-title"><span class="pub-no">[J-11]</span> End-to-End Sleep Sound Event Detection from Ambient Audio via Adaptive Line Enhancer Confidence Fusion</p>
         <p class="pub-authors"><span class="first-author">Chanwoo Park</span> and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">
         IEEE Trans. On Audio, Speech and Language Processing (TASLP), Sept. 2026.
@@ -381,7 +389,7 @@ Processing (EMNLP) (Findings), Oct. 2026.
     <div class="pub-item" data-type="journal">
       <img class="pub-thumb" src="../assets/images/paper/pharmaceutics_overview.png" alt="Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab-Treated Non-Small-Cell Lung Cancer: A Model-Based Analysis">
       <div class="pub-info">
-        <p class="pub-title">
+        <p class="pub-title"><span class="pub-no">[J-10]</span> 
 Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab-Treated Non-Small-Cell Lung Cancer: A Model-Based Analysis
 </p>
         <p class="pub-authors"><span class="first-author">Heungjo Kim</span>, Sungjae Lee, Hongjae Lee, Ji Won Lim, Tahir Sher, Chanwoo Kim, Junejeong Choi, Sun Min Lim, and <span class="pi-author">Min Jung Chang</span><sup>*</sup></p>
@@ -394,7 +402,7 @@ Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/sleep.PNG" alt="Sleep Sound Event Detection Powered by Learnable Multi-Resolution Adaptive Line Enhancer">
       <div class="pub-info">
-        <p class="pub-title">Sleep Sound Event Detection Powered by Learnable Multi-Resolution Adaptive Line Enhancer</p>
+        <p class="pub-title"><span class="pub-no">[C-75]</span> Sleep Sound Event Detection Powered by Learnable Multi-Resolution Adaptive Line Enhancer</p>
         <p class="pub-authors"><span class="first-author">Chanwoo Park</span> and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. INTERSPEECH, 
         <span style="color: blue;"> (The Long Paper Track)</span>, Sept. 2026
@@ -406,7 +414,7 @@ Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/siser.PNG" alt="SISER : Speaker Invariant Speech Emotion Recognition with Entropy-Based Adversarial Training">
       <div class="pub-info">
-        <p class="pub-title">SISER : Speaker Invariant Speech Emotion
+        <p class="pub-title"><span class="pub-no">[C-74]</span> SISER : Speaker Invariant Speech Emotion
 Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-authors"><span class="first-author">Eunseo Choi</span>, Hyunku Kang, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. INTERSPEECH, Sept. 2026.
@@ -418,7 +426,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/tvamsp.PNG" alt="Beyond Short Segments : Expanding Speaker Embeddings with Vector Archives">
       <div class="pub-info">
-        <p class="pub-title">Beyond Short Segments : Expanding Speaker Embeddings with Vector Archives</p>
+        <p class="pub-title"><span class="pub-no">[C-73]</span> Beyond Short Segments : Expanding Speaker Embeddings with Vector Archives</p>
         <p class="pub-authors"><span class="first-author">Hyunku Kang</span>, <span class="first-author">Minkyu Cho</span>, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. INTERSPEECH, Sept. 2026.
         <span class="kiise">한국정보과학회 우수학술대회</span>
@@ -429,7 +437,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/minhee.PNG" alt="From Masking to Merging: Rethinking SpecAugment for Efficient Audio Spectrogram Transformer">
       <div class="pub-info">
-        <p class="pub-title">From Masking to Merging: Rethinking SpecAugment for Efficient Audio Spectrogram Transformer</p>
+        <p class="pub-title"><span class="pub-no">[C-72]</span> From Masking to Merging: Rethinking SpecAugment for Efficient Audio Spectrogram Transformer</p>
         <p class="pub-authors"><span class="first-author">Minhee Park</span>, Hyowon Ahn, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. INTERSPEECH, Sept. 2026.
         <span class="kiise">한국정보과학회 우수학술대회</span>
@@ -440,7 +448,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <img class="pub-thumb" src="../assets/images/paper/lmmse_overview.png" alt="LMMSE: A Clinically Inspired Framework for Cognitive Evaluation of Large Language Models">
       <div class="pub-info">
-        <p class="pub-title"> LMMSE: A Clinically Inspired Framework for Cognitive Evaluation of Large Language Models</p>
+        <p class="pub-title"><span class="pub-no">[J-9]</span>  LMMSE: A Clinically Inspired Framework for Cognitive Evaluation of Large Language Models</p>
         <p class="pub-authors"><span class="first-author">Chanwoo Park</span> and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">
         Information Sciences, July 2026
@@ -452,7 +460,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/sungmook.PNG" alt="Efficient Punctuation Restoration via Weighted Lookahead Scoring Method for Streaming ASR Systems">
       <div class="pub-info">
-        <p class="pub-title">Efficient Punctuation Restoration via Weighted Lookahead Scoring Method for Streaming ASR Systems</p>
+        <p class="pub-title"><span class="pub-no">[C-71]</span> Efficient Punctuation Restoration via Weighted Lookahead Scoring Method for Streaming ASR Systems</p>
         <p class="pub-authors"><span class="first-author">Sungmook Woo</span>, Hyunku Kang, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. International Joint Conference on Neural Networks (IJCNN), June, 2026.</p>
       </div>
@@ -461,7 +469,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/doc-llm.PNG" alt="Enhancing Document-Level Machine Translation via filtered synthetic corpora and two-stage LLM adaptation">
       <div class="pub-info">
-        <p class="pub-title">Enhancing Document-Level Machine Translation via filtered synthetic corpora and two-stage LLM adaptation</p>
+        <p class="pub-title"><span class="pub-no">[C-70]</span> Enhancing Document-Level Machine Translation via filtered synthetic corpora and two-stage LLM adaptation</p>
         <p class="pub-authors"><span class="first-author">Ireh Kim</span>, Tesia Sker, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), May, 2026.
         <span class="kiise">한국정보과학회 우수학술대회</span>
@@ -474,7 +482,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/controllable-energy.PNG" alt="Controllable Singing Voice Synthesis using Phoneme-Level Energy Sequence">
       <div class="pub-info">
-        <p class="pub-title">Controllable Singing Voice Synthesis using Phoneme-Level Energy Sequence</p>
+        <p class="pub-title"><span class="pub-no">[C-69]</span> Controllable Singing Voice Synthesis using Phoneme-Level Energy Sequence</p>
         <p class="pub-authors"><span class="first-author">Yerin Ryu</span>, Inseop Shin, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Dec. 2025.</p>
       </div>
@@ -483,7 +491,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <img class="pub-thumb" src="../assets/images/paper/novelcot.PNG" alt="A Novel Chain-of-Thought Reasoning Approach for Alzheimer’s Disease Detection Using Large Language and Vision-Language Models">
       <div class="pub-info">
-        <p class="pub-title">A Novel Chain-of-Thought Reasoning Approach for Alzheimer’s Disease Detection Using Large Language and Vision-Language Models</p>
+        <p class="pub-title"><span class="pub-no">[J-8]</span> A Novel Chain-of-Thought Reasoning Approach for Alzheimer’s Disease Detection Using Large Language and Vision-Language Models</p>
         <p class="pub-authors"><span class="first-author">Chanwoo Park</span> and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">
         IEEE Trans. Neural Systems and Rehabilitation Engineering (TNSRE), Nov. 2025.
@@ -495,7 +503,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/resoningbasedcot.PNG" alt="Reasoning-Based Approach with Chain-of-Thought for Alzheimer’s Detection Using Speech and Large Language Models">
       <div class="pub-info">
-        <p class="pub-title">Reasoning-Based Approach with Chain-of-Thought for Alzheimer’s Detection Using Speech and Large Language Models</p>
+        <p class="pub-title"><span class="pub-no">[C-68]</span> Reasoning-Based Approach with Chain-of-Thought for Alzheimer’s Detection Using Speech and Large Language Models</p>
         <p class="pub-authors"><span class="first-author">Chanwoo Park</span>, Anna Seo Gyoung Choi, Sunghye Cho and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. INTERSPEECH, 2025.
         <span class="kiise">한국정보과학회 우수학술대회</span>
@@ -506,7 +514,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/wavumamba.PNG" alt="Wave-U-Mamba: An End-To-End Framework For High-Quality And Efficient Speech Super Resolution">
       <div class="pub-info">
-        <p class="pub-title">Wave-U-Mamba: An End-To-End Framework For High-Quality And Efficient Speech Super Resolution</p>
+        <p class="pub-title"><span class="pub-no">[C-67]</span> Wave-U-Mamba: An End-To-End Framework For High-Quality And Efficient Speech Super Resolution</p>
         <p class="pub-authors"><span class="first-author">Yongjoon Lee<sup>*</sup></span> and 
             <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2025.
@@ -520,7 +528,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/melt-tts.PNG" alt="Mels-Tts: Multi-Emotion Multi-Lingual Multi-Speaker Text-To-Speech System Via Disentangled Style Tokens">
       <div class="pub-info">
-        <p class="pub-title">Mels-Tts: Multi-Emotion Multi-Lingual Multi-Speaker Text-To-Speech System Via Disentangled Style Tokens</p>
+        <p class="pub-title"><span class="pub-no">[C-66]</span> Mels-Tts: Multi-Emotion Multi-Lingual Multi-Speaker Text-To-Speech System Via Disentangled Style Tokens</p>
         <p class="pub-authors"><span class="first-author">Heejin Choi</span>, Jae-Sung Bae, Joun Yeop Lee, Seongkyu Mun, Jihwan Lee, Hoon-Young Cho, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2024.
         <span class="kiise">한국정보과학회 우수학술대회</span>
@@ -531,7 +539,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/latent-filling.PNG" alt="Latent Filling: Latent Space Data Augmentation for Zero-Shot Speech Synthesis">
       <div class="pub-info">
-        <p class="pub-title">Latent Filling: Latent Space Data Augmentation for Zero-Shot Speech Synthesis</p>
+        <p class="pub-title"><span class="pub-no">[C-65]</span> Latent Filling: Latent Space Data Augmentation for Zero-Shot Speech Synthesis</p>
         <p class="pub-authors"><span class="first-author">Jae-Sung Bae</span>, Joun Yeop Lee, Ji-Hyun Lee, Seongkyu Mun, Taehwa Kang, Hoon-Young Cho, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2024.
         <span class="kiise">한국정보과학회 우수학술대회</span>
@@ -542,7 +550,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label">TMLR</span></div>
       <div class="pub-info">
-        <p class="pub-title">Physics informed distillation for diffusion models</p>
+        <p class="pub-title"><span class="pub-no">[J-7]</span> Physics informed distillation for diffusion models</p>
         <p class="pub-authors"><span class="first-author">J. T. J. Tee</span>, K. Zhang, H. S. Yoon, D. N. Gowda, <span class="pi-author">C. Kim</span>, and C. D. Yoo</p>
         <p class="pub-venue"><em>Transactions on Machine Learning Research</em>, 2024. <a href="https://openreview.net/forum?id=rOvaUsF996">[link]</a></p>
       </div>
@@ -551,7 +559,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Data driven grapheme-to-phoneme representations for a lexicon-free text-to-speech</p>
+        <p class="pub-title"><span class="pub-no">[C-64]</span> Data driven grapheme-to-phoneme representations for a lexicon-free text-to-speech</p>
         <p class="pub-authors"><span class="first-author">A. Garg</span>, J. Kim, S. Khyalia, <span class="pi-author">C. Kim</span>, and D. Gowda</p>
         <p class="pub-venue"><em>ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2024, pp. 11091&ndash;11095. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -560,7 +568,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Adamer-ctc: Connectionist temporal classification with adaptive maximum entropy regularization for automatic speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-63]</span> Adamer-ctc: Connectionist temporal classification with adaptive maximum entropy regularization for automatic speech recognition</p>
         <p class="pub-authors"><span class="first-author">S. Eom</span>, E. Yoon, H. S. Yoon, <span class="pi-author">C. Kim</span>, M. Hasegawa-Johnson, and C. D. Yoo</p>
         <p class="pub-venue"><em>ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2024, pp. 12707&ndash;12711. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -571,7 +579,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/tica.PNG" alt="Hierarchical Timbre-Cadence Speaker Encoder for Zero-shot Speech Synthesis">
       <div class="pub-info">
-        <p class="pub-title">Hierarchical Timbre-Cadence Speaker Encoder for Zero-shot Speech Synthesis</p>
+        <p class="pub-title"><span class="pub-no">[C-62]</span> Hierarchical Timbre-Cadence Speaker Encoder for Zero-shot Speech Synthesis</p>
         <p class="pub-authors"><span class="first-author">Joun Yeop Lee</span>, Jae-Sung Bae, Seongkyu Mun, Jihwan Lee, Ji-Hyun Lee, Hoon-Young Cho, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. INTERSPEECH, 2023.
         <span class="kiise">한국정보과학회 우수학술대회</span>
@@ -582,7 +590,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/ssl-accent.PNG" alt="Self-Supervised Accent Learning for Under-Resourced Accents Using Native Language Data">
       <div class="pub-info">
-        <p class="pub-title">Self-Supervised Accent Learning for Under-Resourced Accents Using Native Language Data</p>
+        <p class="pub-title"><span class="pub-no">[C-61]</span> Self-Supervised Accent Learning for Under-Resourced Accents Using Native Language Data</p>
         <p class="pub-authors"><span class="first-author">Mehul Kumar</span>, Jiyeon Kim, Dhananjaya Gowda, Abhinav Garg, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2023.
         <span class="kiise">한국정보과학회 우수학술대회</span>
@@ -593,7 +601,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Mitigating the exposure bias in sentence-level grapheme-to-phoneme (g2p) transduction</p>
+        <p class="pub-title"><span class="pub-no">[C-60]</span> Mitigating the exposure bias in sentence-level grapheme-to-phoneme (g2p) transduction</p>
         <p class="pub-authors"><span class="first-author">E. Yoon</span>, H. S. Yoon, D. Gowda, S. Eom, D. Kim, J. Harvill, H. Gao, M. Hasegawa-Johnson, <span class="pi-author">C. Kim</span>, and C. D. Yoo</p>
         <p class="pub-venue"><em>Proc. Interspeech 2023</em>, 2023 (accepted). <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -602,7 +610,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Counterfactual two-stage debiasing for video corpus moment retrieval</p>
+        <p class="pub-title"><span class="pub-no">[C-59]</span> Counterfactual two-stage debiasing for video corpus moment retrieval</p>
         <p class="pub-authors"><span class="first-author">S. Yoon</span>, J. W. Hong, S. Eom, H. S. Yoon, E. Yoon, D. Kim, J. Kim, <span class="pi-author">C. Kim</span>, and C. D. Yoo</p>
         <p class="pub-venue"><em>ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2023, pp. 1&ndash;5. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -613,7 +621,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/conformer.PNG" alt="Conformer-Based on-Device Streaming Speech Recognition with KD Compression and Two-Pass Architecture">
       <div class="pub-info">
-        <p class="pub-title">Conformer-Based on-Device Streaming Speech Recognition with KD Compression and Two-Pass Architecture</p>
+        <p class="pub-title"><span class="pub-no">[C-58]</span> Conformer-Based on-Device Streaming Speech Recognition with KD Compression and Two-Pass Architecture</p>
         <p class="pub-authors"><span class="first-author">Jinhwan Park</span>, Sichen Jin, Junmo Park, Sungsoo Kim, Dhairya Sandhyana, Changheon Lee, Myoungji Han, Jungin Lee, Seokyeong Jung, Changwoo Han, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE Spoken Language Technology Workshop (SLT), 2022.</p>
       </div>
@@ -622,7 +630,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/macro.PNG" alt="Macro-Block Dropout for Improved Regularization in Training End-to-End Speech Recognition Models">
       <div class="pub-info">
-        <p class="pub-title">Macro-Block Dropout for Improved Regularization in Training End-to-End Speech Recognition Models</p>
+        <p class="pub-title"><span class="pub-no">[C-57]</span> Macro-Block Dropout for Improved Regularization in Training End-to-End Speech Recognition Models</p>
         <p class="pub-authors"><span class="first-author pi-author">Chanwoo Kim</span>, Sathish Indurti, Jinhwan Park, and Wonyong Sung</p>
         <p class="pub-venue">Proc. IEEE Spoken Language Technology Workshop (SLT), 2022.</p>
       </div>
@@ -631,7 +639,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Cross-Modal Decision Regularization for Simultaneous Speech Translation</p>
+        <p class="pub-title"><span class="pub-no">[C-56]</span> Cross-Modal Decision Regularization for Simultaneous Speech Translation</p>
         <p class="pub-authors"><span class="first-author">M. A. Zaidi</span>, B. Lee, S. Kim, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2022</em>, 2022, pp. 116&ndash;120. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -640,7 +648,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Prototypical speaker-interference loss for target voice separation using non-parallel audio samples</p>
+        <p class="pub-title"><span class="pub-no">[C-55]</span> Prototypical speaker-interference loss for target voice separation using non-parallel audio samples</p>
         <p class="pub-authors"><span class="first-author">S. Mun</span>, D. Gowda, J. Lee, C. Han, D. Lee, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2022</em>, 2022, pp. 276&ndash;280. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -651,7 +659,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Semi-supervised transfer learning for language expansion of end-to-end speech recognition models to low-resource languages</p>
+        <p class="pub-title"><span class="pub-no">[C-54]</span> Semi-supervised transfer learning for language expansion of end-to-end speech recognition models to low-resource languages</p>
         <p class="pub-authors"><span class="first-author">J. Kim</span>, M. Kumar, D. Gowda, A. Garg, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 984&ndash;988.</p>
       </div>
@@ -660,7 +668,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">A comparison of streaming models and data augmentation methods for robust speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-53]</span> A comparison of streaming models and data augmentation methods for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author">J. Kim</span>, M. Kumar, D. Gowda, A. Garg, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 989&ndash;995.</p>
       </div>
@@ -669,7 +677,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Hitnet: Byte-to-bpe hierarchical transcription network for end-to-end speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-52]</span> Hitnet: Byte-to-bpe hierarchical transcription network for end-to-end speech recognition</p>
         <p class="pub-authors"><span class="first-author">D. Gowda</span>, A. Garg, J. Kim, M. Kumar, S. Singh, A. Gupta, A. Kumar, N. Dawalatabad, A. Maghan, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 395&ndash;402.</p>
       </div>
@@ -678,7 +686,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Two-pass end-to-end asr model compression</p>
+        <p class="pub-title"><span class="pub-no">[C-51]</span> Two-pass end-to-end asr model compression</p>
         <p class="pub-authors"><span class="first-author">N. Dawalatabad</span>, T. Vatsal, A. Gupta, S. Kim, S. Singh, D. Gowda, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 403&ndash;410.</p>
       </div>
@@ -687,7 +695,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Comparative study of different tokenization strategies for streaming end-to-end asr</p>
+        <p class="pub-title"><span class="pub-no">[C-50]</span> Comparative study of different tokenization strategies for streaming end-to-end asr</p>
         <p class="pub-authors"><span class="first-author">S. Singh</span>, A. Gupta, A. Maghan, D. Gowda, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 388&ndash;394.</p>
       </div>
@@ -696,7 +704,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Voice to action: Spoken language understanding for memory-constrained systems</p>
+        <p class="pub-title"><span class="pub-no">[C-49]</span> Voice to action: Spoken language understanding for memory-constrained systems</p>
         <p class="pub-authors"><span class="first-author">A. Gupta</span>, A. Jayasimha, A. Maghan, S. Singh, D. Gowda, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 473&ndash;479.</p>
       </div>
@@ -705,7 +713,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Streaming end-to-end speech recognition with jointly trained neural feature enhancement</p>
+        <p class="pub-title"><span class="pub-no">[C-48]</span> Streaming end-to-end speech recognition with jointly trained neural feature enhancement</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, A. Garg, D. Gowda, S. Mun, and C. Han</p>
         <p class="pub-venue"><em>ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2021, pp. 6773&ndash;6777. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -714,7 +722,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Neural utterance confidence measure for rnn-transducers and two pass models</p>
+        <p class="pub-title"><span class="pub-no">[C-47]</span> Neural utterance confidence measure for rnn-transducers and two pass models</p>
         <p class="pub-authors"><span class="first-author">A. Gupta</span>, A. Kumar, D. Gowda, K. Kim, S. Singh, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2021, pp. 6398&ndash;6402. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -723,7 +731,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Task aware multi-task learning for speech to text tasks</p>
+        <p class="pub-title"><span class="pub-no">[C-46]</span> Task aware multi-task learning for speech to text tasks</p>
         <p class="pub-authors"><span class="first-author">S. Indurthi</span>, M. A. Zaidi, N. Kumar Lakumarapu, B. Lee, H. Han, S. Ahn, S. Kim, <span class="pi-author">C. Kim</span>, and I. Hwang</p>
         <p class="pub-venue"><em>ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2021, pp. 7723&ndash;7727. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -732,7 +740,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">SLT</span></div>
       <div class="pub-info">
-        <p class="pub-title">Convolution-based attention model with positional encoding for streaming speech recognition on embedded devices</p>
+        <p class="pub-title"><span class="pub-no">[C-45]</span> Convolution-based attention model with positional encoding for streaming speech recognition on embedded devices</p>
         <p class="pub-authors"><span class="first-author">J. Park</span>, <span class="pi-author">C. Kim</span>, and W. Sung</p>
         <p class="pub-venue"><em>2021 IEEE Spoken Language Technology Workshop (SLT)</em>, 2021, pp. 30&ndash;37.</p>
       </div>
@@ -743,7 +751,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">Asilomar</span></div>
       <div class="pub-info">
-        <p class="pub-title">A review of on-device fully neural end-to-end automatic speech recognition algorithms</p>
+        <p class="pub-title"><span class="pub-no">[C-44]</span> A review of on-device fully neural end-to-end automatic speech recognition algorithms</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, D. Gowda, D. Lee, J. Kim, A. Kumar, S. Kim, A. Garg, and C. Han</p>
         <p class="pub-venue"><em>2020 54th Asilomar Conference on Signals, Systems, and Computers</em>, Nov. 2020.</p>
       </div>
@@ -752,7 +760,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Streaming On-Device End-to-End ASR System for Privacy-Sensitive Voice-Typing</p>
+        <p class="pub-title"><span class="pub-no">[C-43]</span> Streaming On-Device End-to-End ASR System for Privacy-Sensitive Voice-Typing</p>
         <p class="pub-authors"><span class="first-author">A. Garg</span>, G. P. Vadisetti, D. Gowda, S. Jin, A. Jayasimha, Y. Han, J. Kim, J. Park, K. Kim, S. Kim, Y. yoon Lee, K. Min, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2020</em>, 2020, pp. 3371&ndash;3375. <a href="http://dx.doi.org/10.21437/Interspeech.2020-3172">[link]</a> <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -761,7 +769,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Hierarchical Multi-Stage Word-to-Grapheme Named Entity Corrector for Automatic Speech Recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-42]</span> Hierarchical Multi-Stage Word-to-Grapheme Named Entity Corrector for Automatic Speech Recognition</p>
         <p class="pub-authors"><span class="first-author">A. Garg</span>, A. Gupta, D. Gowda, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2020</em>, 2020, pp. 1793&ndash;1797. <a href="http://dx.doi.org/10.21437/Interspeech.2020-3174">[link]</a> <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -770,7 +778,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Utterance confidence measure for end-to-end speech recognition with applications to distributed speech recognition scenarios</p>
+        <p class="pub-title"><span class="pub-no">[C-41]</span> Utterance confidence measure for end-to-end speech recognition with applications to distributed speech recognition scenarios</p>
         <p class="pub-authors"><span class="first-author">A. Kumar</span>, S. Singh, D. Gowda, A. Garg, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>INTERSPEECH-2020</em>, Oct. 2020. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -779,7 +787,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Utterance Invariant Training for Hybrid Two-Pass End-to-End Speech Recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-40]</span> Utterance Invariant Training for Hybrid Two-Pass End-to-End Speech Recognition</p>
         <p class="pub-authors"><span class="first-author">D. Gowda</span>, A. Kumar, K. Kim, H. Yang, A. Garg, S. Singh, J. Kim, M. Kumar, S. Jin, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2020</em>, 2020, pp. 2827&ndash;2831. <a href="http://dx.doi.org/10.21437/Interspeech.2020-3230">[link]</a> <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -788,7 +796,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Small energy masking for improved neural network training for end-to-end speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-39]</span> Small energy masking for improved neural network training for end-to-end speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Kim, and S. Indurthi</p>
         <p class="pub-venue"><em>2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, May 2020, pp. 7684&ndash;7688. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -797,7 +805,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">End-end speech-to-text translation with modality agnostic meta-learning</p>
+        <p class="pub-title"><span class="pub-no">[C-38]</span> End-end speech-to-text translation with modality agnostic meta-learning</p>
         <p class="pub-authors"><span class="first-author">S. Indurthi</span>, H. Han, N. K. Lakumarapu, B. Lee, I. Chung, S. Kim, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, May 2020, pp. 7904&ndash;7908. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -808,7 +816,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Power-law nonlinearity with maximally uniform distribution criterion for improved neural network training in automatic speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-37]</span> Power-law nonlinearity with maximally uniform distribution criterion for improved neural network training in automatic speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, M. Kumar, K. Kim, and D. Gowda</p>
         <p class="pub-venue"><em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 988&ndash;995.</p>
       </div>
@@ -817,7 +825,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">End-to-end training of a large vocabulary end-to-end speech recognition system</p>
+        <p class="pub-title"><span class="pub-no">[C-36]</span> End-to-end training of a large vocabulary end-to-end speech recognition system</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, S. Kim, K. Kim, M. Kumar, J. Kim, K. Lee, C. Han, A. Garg, E. Kim, M. Shin, S. Singh, L. Heck, and D. Gowda</p>
         <p class="pub-venue"><em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 562&ndash;569.</p>
       </div>
@@ -826,7 +834,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Improved multi-stage training of online attention-based encoder-decoder models</p>
+        <p class="pub-title"><span class="pub-no">[C-35]</span> Improved multi-stage training of online attention-based encoder-decoder models</p>
         <p class="pub-authors"><span class="first-author">A. Garg</span>, D. Gowda, A. Kumar, K. Kim, M. Kumar, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 70&ndash;77.</p>
       </div>
@@ -835,7 +843,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Attention based on-device streaming speech recognition with large speech corpus</p>
+        <p class="pub-title"><span class="pub-no">[C-34]</span> Attention based on-device streaming speech recognition with large speech corpus</p>
         <p class="pub-authors"><span class="first-author">K. Kim</span>, K. Lee, D. Gowda, J. Park, S. Kim, S. Jin, Y.-Y. Lee, J. Yeo, D. Kim, S. Jung, J. Lee, M. Han, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 956&ndash;963.</p>
       </div>
@@ -844,7 +852,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Improved vocal tract length perturbation for a state-of-the-art end-to-end speech recognition system</p>
+        <p class="pub-title"><span class="pub-no">[C-33]</span> Improved vocal tract length perturbation for a state-of-the-art end-to-end speech recognition system</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, M. Shin, A. Garg, and D. Gowda</p>
         <p class="pub-venue"><em>INTERSPEECH-2019</em>, Graz, Austria, Sept. 2019, pp. 739&ndash;743. <a href="http://dx.doi.org/10.21437/Interspeech.2019-3227">[link]</a> <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -853,7 +861,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Multi-task multi-resolution char-to-bpe cross-attention decoder for end-to-end speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-32]</span> Multi-task multi-resolution char-to-bpe cross-attention decoder for end-to-end speech recognition</p>
         <p class="pub-authors"><span class="first-author">D. Gowda</span>, A. Garg, K. Kim, M. Kumar, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>INTERSPEECH-2019</em>, Graz, Austria, Sept. 2019, pp. 2783&ndash;2787. <a href="http://dx.doi.org/10.21437/Interspeech.2019-3216">[link]</a> <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -862,7 +870,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Robust recognition of reverberant and noisy speech using coherence-based processing</p>
+        <p class="pub-title"><span class="pub-no">[C-31]</span> Robust recognition of reverberant and noisy speech using coherence-based processing</p>
         <p class="pub-authors"><span class="first-author">A. Menon</span>, <span class="pi-author">C. Kim</span>, and R. M. Stern</p>
         <p class="pub-venue"><em>ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, May 2019, pp. 6775&ndash;6779. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -873,7 +881,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Efficient implementation of the room simulator for training deep neural network acoustic models</p>
+        <p class="pub-title"><span class="pub-no">[C-30]</span> Efficient implementation of the room simulator for training deep neural network acoustic models</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, E. Variani, A. Narayanan, and M. Bacchiani</p>
         <p class="pub-venue"><em>INTERSPEECH-2018</em>, Sept 2018, pp. 3028&ndash;3032. <a href="http://dx.doi.org/10.21437/Interspeech.2018-2566">[link]</a> <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -882,7 +890,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ISNN</span></div>
       <div class="pub-info">
-        <p class="pub-title">A comparative study of spatial speech separation techniques to improve speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-29]</span> A comparative study of spatial speech separation techniques to improve speech recognition</p>
         <p class="pub-authors"><span class="first-author">X. Zhou</span>, C. Kwan, B. Ayhan, <span class="pi-author">C. Kim</span>, K. Kumar, and R. Stern</p>
         <p class="pub-venue"><em>International Symposium on Neural Networks</em>, June 2018, pp. 494&ndash;502.</p>
       </div>
@@ -891,7 +899,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Spectral distortion model for training phase-sensitive deep-neural networks for far-field speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-28]</span> Spectral distortion model for training phase-sensitive deep-neural networks for far-field speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, T. Sainath, A. Narayanan, A. Misra, R. Nongpiur, and M. Bacchiani</p>
         <p class="pub-venue"><em>2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, April 2018, pp. 5729&ndash;5733. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -900,7 +908,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Sound source separation using phase difference and reliable mask selection selection</p>
+        <p class="pub-title"><span class="pub-no">[C-27]</span> Sound source separation using phase difference and reliable mask selection selection</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, A. Menon, M. Bacchiani, and R. Stern</p>
         <p class="pub-venue"><em>2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, April 2018, pp. 5559&ndash;5563. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -911,7 +919,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label">TASLP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Multichannel signal processing with deep neural networks for automatic speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[J-6]</span> Multichannel signal processing with deep neural networks for automatic speech recognition</p>
         <p class="pub-authors"><span class="first-author">T. Sainath</span>, R. J. Weiss, K. W. Wilson, B. Li, A. Narayanan, E. Variani, M. Bacchiani, I. Shafran, A. Senior, K. Chin, A. Misra, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>IEEE/ACM Trans. Audio, Speech, Lang. Process.</em>, Feb. 2017.</p>
       </div>
@@ -920,7 +928,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label small">Book Chapter</span></div>
       <div class="pub-info">
-        <p class="pub-title">Raw Multichannel Processing Using Deep Neural Networks</p>
+        <p class="pub-title"><span class="pub-no">[B-1]</span> Raw Multichannel Processing Using Deep Neural Networks</p>
         <p class="pub-authors"><span class="first-author">T. Sainath</span>, R. J. Weiss, K. W. Wilson, B. Li, A. Narayanan, E. Variani, M. Bacchiani, I. Shafran, A. Senior, K. Chin, A. Misra, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>New Era for Robust Speech Recognition: Exploiting Deep Learning</em>, S. Watanabe, M. Delcroix, F. Metze, and J. R. Hershey, Eds. Springer, Oct. 2017.</p>
       </div>
@@ -929,7 +937,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Binaural processing for robust recognition of degraded speech</p>
+        <p class="pub-title"><span class="pub-no">[C-26]</span> Binaural processing for robust recognition of degraded speech</p>
         <p class="pub-authors"><span class="first-author">A. Menon</span>, <span class="pi-author">C. Kim</span>, U. Kurokawa, and R. M. Stern</p>
         <p class="pub-venue"><em>2017 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec 2017, pp. 24&ndash;31.</p>
       </div>
@@ -938,7 +946,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Generation of simulated utterances in virtual rooms to train deep-neural networks for far-field speech recognition in Google Home</p>
+        <p class="pub-title"><span class="pub-no">[C-25]</span> Generation of simulated utterances in virtual rooms to train deep-neural networks for far-field speech recognition in Google Home</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, A. Misra, K.K. Chin, T. Hughes, A. Narayanan, T. Sainath, and M. Bacchiani</p>
         <p class="pub-venue"><em>INTERSPEECH-2017</em>, Aug. 2017, pp. 379&ndash;383. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -947,7 +955,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Acoustic modeling for Google Home</p>
+        <p class="pub-title"><span class="pub-no">[C-24]</span> Acoustic modeling for Google Home</p>
         <p class="pub-authors"><span class="first-author">B. Li</span>, T. Sainath, A. Narayanan, J. Caroselli, M. Bacchiani, A. Misra, I. Shafran, H. Sak, G. Pundak, K. Chin, K-C Sim, R. Weiss, K. Wilson, E. Variani, <span class="pi-author">C. Kim</span>, O. Siohan, M. Weintraub, E. McDermott, R. Rose, and M. Shannon</p>
         <p class="pub-venue"><em>INTERSPEECH-2017</em>, Aug. 2017, pp. 399&ndash;403. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -956,7 +964,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Robust Speech Recognition Based on Binaural Auditory Processing</p>
+        <p class="pub-title"><span class="pub-no">[C-23]</span> Robust Speech Recognition Based on Binaural Auditory Processing</p>
         <p class="pub-authors"><span class="first-author">A. Menon</span>, <span class="pi-author">C. Kim</span>, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2017</em>, Aug. 2017, pp. 3872&ndash;3876. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -967,7 +975,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label">TASLP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Power-normalized cepstral coefficients (PNCC) for robust speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[J-5]</span> Power-normalized cepstral coefficients (PNCC) for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE/ACM Trans. Audio, Speech, Lang. Process.</em>, pp. 1315&ndash;1329, July 2016, <span class="award">(IEEE Signal Processing Society (SPS) Best Paper Award - 2019)</span>.</p>
       </div>
@@ -976,7 +984,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label small">IEEE SPL</span></div>
       <div class="pub-info">
-        <p class="pub-title">A Subband-Based Stationary-Component Suppression Method Using Harmonics and Power Ratio for Reverberant Speech Recognition</p>
+        <p class="pub-title"><span class="pub-no">[J-4]</span> A Subband-Based Stationary-Component Suppression Method Using Harmonics and Power Ratio for Reverberant Speech Recognition</p>
         <p class="pub-authors"><span class="first-author">B. Cho</span>, H. Kwon, J-W. Cho, <span class="pi-author">C. Kim</span>, R. M. Stern, and H. Park</p>
         <p class="pub-venue"><em>IEEE Signal Process. Lett.</em>, pp. 780&ndash;784, June 2016.</p>
       </div>
@@ -985,7 +993,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICA</span></div>
       <div class="pub-info">
-        <p class="pub-title">Binaural technology and automatic speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-22]</span> Binaural technology and automatic speech recognition</p>
         <p class="pub-authors"><span class="first-author">R. M. Stern</span>, <span class="pi-author">C. Kim</span>, A. R. Moghimi, and A. Menon</p>
         <p class="pub-venue"><em>International Congress on Acoustics, ICA1016-633</em>, Buenos Aires, Argentina, Sept. 2016, pp. 1&ndash;10. <a href="http://www.ica2016.org.ar/ica2016proceedings/ica2016/ICA2016-0633.pdf">[link]</a></p>
       </div>
@@ -996,7 +1004,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Sound source separation algorithm using phase difference and angle distribution modeling near the target</p>
+        <p class="pub-title"><span class="pub-no">[C-21]</span> Sound source separation algorithm using phase difference and angle distribution modeling near the target</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and K. Chin</p>
         <p class="pub-venue"><em>INTERSPEECH-2015</em>, Sept. 2015, pp. 751&ndash;755. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1007,7 +1015,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Robust speech recognition using temporal masking and thresholding algorithm</p>
+        <p class="pub-title"><span class="pub-no">[C-20]</span> Robust speech recognition using temporal masking and thresholding algorithm</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Chin, M. Bacchiani, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2014</em>, Sept. 2014, pp. 2734&ndash;2738. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1016,7 +1024,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Robust speech recognition in reverberant environments using subband-based steady-state monaural and binaural suppression</p>
+        <p class="pub-title"><span class="pub-no">[C-19]</span> Robust speech recognition in reverberant environments using subband-based steady-state monaural and binaural suppression</p>
         <p class="pub-authors"><span class="first-author">H. Park</span>, M. Maciejewski, <span class="pi-author">C. Kim</span>, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2014</em>, Sept. 2014, pp. 2715&ndash;2718. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1027,7 +1035,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Two-microphone source separation algorithm based on statistical modeling of angle distributions</p>
+        <p class="pub-title"><span class="pub-no">[C-18]</span> Two-microphone source separation algorithm based on statistical modeling of angle distributions</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, C. Khawand, and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, March 2012, pp. 4629&ndash;4632. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1036,7 +1044,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Power-normalized cepstral coefficients (PNCC) for robust speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-17]</span> Power-normalized cepstral coefficients (PNCC) for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, March 2012, pp. 4101&ndash;4104, <span class="award">(17th Samsung Humantech Thesis Bronze Prize)</span>. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1047,7 +1055,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Delta-spectral cepstral coefficients for robust speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-16]</span> Delta-spectral cepstral coefficients for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author">K. Kumar</span>, <span class="pi-author">C. Kim</span>, and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, May 2011, pp. 4784&ndash;4787. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1056,7 +1064,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Binaural sound source separation motivated by auditory processing</p>
+        <p class="pub-title"><span class="pub-no">[C-15]</span> Binaural sound source separation motivated by auditory processing</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Kumar, and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, May 2011, pp. 5072&ndash;5075. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1067,7 +1075,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Feature extraction for robust speech recognition based on maximizing the sharpness of the power distribution and on power flooring</p>
+        <p class="pub-title"><span class="pub-no">[C-14]</span> Feature extraction for robust speech recognition based on maximizing the sharpness of the power distribution and on power flooring</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, March 2010, pp. 4574&ndash;4577. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1076,7 +1084,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Nonlinear enhancement of onset for robust speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-13]</span> Nonlinear enhancement of onset for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2010</em>, Sept. 2010, pp. 2058&ndash;2061. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1085,7 +1093,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Automatic selection of thresholds for signal separation algorithms based on interaural delay</p>
+        <p class="pub-title"><span class="pub-no">[C-12]</span> Automatic selection of thresholds for signal separation algorithms based on interaural delay</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Eom, J. Lee, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2010</em>, Sept. 2010, pp. 729&ndash;732. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1096,7 +1104,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Robust speech recognition using small power boosting algorithm</p>
+        <p class="pub-title"><span class="pub-no">[C-11]</span> Robust speech recognition using small power boosting algorithm</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Kumar and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2009, pp. 243&ndash;248, <span class="award">(16th Samsung Humantech Thesis Honour Prize)</span>.</p>
       </div>
@@ -1105,7 +1113,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
       <div class="pub-info">
-        <p class="pub-title">Power function-based power distribution normalization algorithm for robust speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-10]</span> Power function-based power distribution normalization algorithm for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2009, pp. 188&ndash;193.</p>
       </div>
@@ -1114,7 +1122,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Feature extraction for robust speech recognition using a power-law nonlinearity and power-bias subtraction</p>
+        <p class="pub-title"><span class="pub-no">[C-9]</span> Feature extraction for robust speech recognition using a power-law nonlinearity and power-bias subtraction</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2009</em>, Sept. 2009, pp. 28&ndash;31. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1123,7 +1131,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Signal separation for robust speech recognition based on phase difference information obtained in the frequency domain</p>
+        <p class="pub-title"><span class="pub-no">[C-8]</span> Signal separation for robust speech recognition based on phase difference information obtained in the frequency domain</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Kumar, B. Raj, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2009</em>, Sept. 2009, pp. 2495&ndash;2498. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1134,7 +1142,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Robust signal-to-noise ratio estimation based on waveform amplitude distribution analysis</p>
+        <p class="pub-title"><span class="pub-no">[C-7]</span> Robust signal-to-noise ratio estimation based on waveform amplitude distribution analysis</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2008</em>, Sept. 2008, pp. 2598&ndash;2601. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1143,7 +1151,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">HSCMA</span></div>
       <div class="pub-info">
-        <p class="pub-title">Binaural and multiple-microphone signal processing motivated by auditory perception</p>
+        <p class="pub-title"><span class="pub-no">[C-6]</span> Binaural and multiple-microphone signal processing motivated by auditory perception</p>
         <p class="pub-authors"><span class="first-author">R. M. Stern</span>, E. Gouvea, <span class="pi-author">C. Kim</span>, K. Kumar, and H.-M. Park</p>
         <p class="pub-venue"><em>Hands-Free Speech Communication and Microphone Arrays (HSCMA)</em>, May. 2008, pp. 98&ndash;103.</p>
       </div>
@@ -1154,7 +1162,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label">EURASIP</span></div>
       <div class="pub-info">
-        <p class="pub-title">A robust formant extraction algorithm combining spectral peak-picking and roots polishing</p>
+        <p class="pub-title"><span class="pub-no">[J-3]</span> A robust formant extraction algorithm combining spectral peak-picking and roots polishing</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Seo, and W. Sung</p>
         <p class="pub-venue"><em>Eurasip Journ. on Applied Signal Processing</em>, vol. 2006, pp. Article ID 67960, 16 pages, 2006.</p>
       </div>
@@ -1163,7 +1171,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label">IEICE</span></div>
       <div class="pub-info">
-        <p class="pub-title">Efficient media synchronization method for video telephony system</p>
+        <p class="pub-title"><span class="pub-no">[J-2]</span> Efficient media synchronization method for video telephony system</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Seo, and W. Sung</p>
         <p class="pub-venue"><em>IEICE Trans. Information and Systems</em>, vol. E89-D, no. 6, pp. 1901&ndash;1905, June 2006.</p>
       </div>
@@ -1172,7 +1180,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Physiologically-motivated synchrony-based processing for robust automatic speech recognition</p>
+        <p class="pub-title"><span class="pub-no">[C-5]</span> Physiologically-motivated synchrony-based processing for robust automatic speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, Y.-H. Chiu, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2006</em>, Sept. 2006, pp. 1975&ndash;1978. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1181,7 +1189,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICCE</span></div>
       <div class="pub-info">
-        <p class="pub-title">Efficient audio/video synchronization method for video telephony system in consumer cellular phones</p>
+        <p class="pub-title"><span class="pub-no">[C-4]</span> Efficient audio/video synchronization method for video telephony system in consumer cellular phones</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Seo, W. Sung, and S. Jung</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Consumer Electronics</em>, Jan. 2006, pp. 137&ndash;138.</p>
       </div>
@@ -1192,7 +1200,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label small">IEEE T-CE</span></div>
       <div class="pub-info">
-        <p class="pub-title">Robust DTW-based recognition algorithm for hand-held consumer devices</p>
+        <p class="pub-title"><span class="pub-no">[J-1]</span> Robust DTW-based recognition algorithm for hand-held consumer devices</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and K. Seo</p>
         <p class="pub-venue"><em>IEEE Trans. Consumer Electronics</em>, vol. 51, no. 2, pp. 699&ndash;709, May 2005.</p>
       </div>
@@ -1201,7 +1209,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICCE</span></div>
       <div class="pub-info">
-        <p class="pub-title">Robust dtw-based recognition algorithm for hand-held consumer device</p>
+        <p class="pub-title"><span class="pub-no">[C-3]</span> Robust dtw-based recognition algorithm for hand-held consumer device</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and K. Seo</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Consumer Electronics</em>, Jan. 2005, pp. 433&ndash;434.</p>
       </div>
@@ -1210,7 +1218,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">KCC</span></div>
       <div class="pub-info">
-        <p class="pub-title">Efficient audio/video synchronization method for video mobile communication terminals (in korean)</p>
+        <p class="pub-title"><span class="pub-no">[DC-1]</span> Efficient audio/video synchronization method for video mobile communication terminals (in korean)</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> S. Park and K. Seo</p>
         <p class="pub-venue"><em>Korea Computer Congress</em>, July 2005, pp. 355&ndash;357.</p>
       </div>
@@ -1221,7 +1229,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
       <div class="pub-info">
-        <p class="pub-title">Implementation of intonational quality assessment system</p>
+        <p class="pub-title"><span class="pub-no">[C-2]</span> Implementation of intonational quality assessment system</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and W. Sung</p>
         <p class="pub-venue"><em>INTERSPEECH-2002</em>, Sept. 2002, pp. 1225&ndash;1228. <span class="kiise">한국정보과학회 우수학술대회</span></p>
       </div>
@@ -1232,7 +1240,7 @@ Recognition with Entropy-Based Adversarial Training</p>
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICSP</span></div>
       <div class="pub-info">
-        <p class="pub-title">Vowel pronunciation accuracy checking system based on phoneme segmentation and formants extraction</p>
+        <p class="pub-title"><span class="pub-no">[C-1]</span> Vowel pronunciation accuracy checking system based on phoneme segmentation and formants extraction</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and W. Sung</p>
         <p class="pub-venue"><em>Int. Conf. Speech Processing</em>, Aug. 2001, pp. 447&ndash;452.</p>
       </div>
