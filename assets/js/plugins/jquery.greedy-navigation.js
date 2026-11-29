@@ -96,6 +96,9 @@ $(function() {
   $(window).resize(function() {
     check();
   });
+  // Re-measure once web fonts / images are loaded (link widths change after the font swap)
+  $(window).on('load', function() { measureLinks(); check(); });
+  if (window.document.fonts) document.fonts.ready.then(function() { measureLinks(); check(); });
 
   $btn.on('click', function() {
     $hlinks.toggleClass('hidden');
