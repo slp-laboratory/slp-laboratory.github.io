@@ -3,6 +3,7 @@
 #
 # Fields:
 #   title    : paper title
+#   title_ko : (optional) Korean title, shown under the title (domestic papers)
 #   authors  : [Name] = first author (bold+underline), {Name} = Prof. Chanwoo Kim (blue),
 #              * = corresponding author, <b>Name</b> = other highlighted author
 #   venue    : venue text (HTML allowed, e.g. <em>...</em>)
@@ -57,6 +58,7 @@
       year      = {2026}
     }
 - title: Exploring Latent Intents in Unclassified Public Complaints and the Potential for Refining the Classification System
+  title_ko: '공공 민원 미분류 영역에서의 잠재 의도 발견 및 분류체계 보완 가능성 탐색'
   authors: '[Daan Eom], Yanghun Ham and {Chanwoo Kim}*'
   venue: Proc. Korean Institute of Industrial Engineers (KIIE) Fall Conference, Dec. 2026 (in Korean).
   year: 2026
@@ -94,6 +96,7 @@
       url       = {https://doi.org/10.1109/jbhi.2026.3756002}
     }
 - title: 'PreHypo: Financial Document Question Answering with Two Types of Hypothetical Questions and a Preconstructed Chunk Graph'
+  title_ko: 'PreHypo: 두 유형의 가상질문과 사전에 구성한 청크 그래프를 활용한 금융 문서 질의응답'
   authors: '[Yeun Woo Sung], Giyong Kim and {Chanwoo Kim}*'
   venue: Proc. Annual Conference of KIPS (ACK 2026), Vol. 33, No. 2, Nov. 2026, pp. 919&ndash;922 (in Korean).
   year: 2026
@@ -112,6 +115,7 @@
       year      = {2026}
     }
 - title: 'Selective Update of Derived Q&A after Source Revision: Evaluating LLM Judges by Change Type'
+  title_ko: '원문 개정 후 파생 Q&A 선택적 갱신 판정: 변경 유형별 LLM 평가'
   authors: '[Sumin Baek], Yanghun Ham and {Chanwoo Kim}*'
   venue: Proc. Korean Institute of Information Technology (KIIT) Fall Conference, Nov. 2026 (in Korean).
   year: 2026
