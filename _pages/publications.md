@@ -280,6 +280,14 @@ toc: true
     white-space: nowrap;
   }
 
+  .year-n { font-size: 0.7em; font-weight: 700; color: #5b6472; }
+  .year-count {
+    font-size: 14px;
+    color: #374151;
+    margin: 4px 0 6px 17px;
+  }
+  .year-count + .pub-item { border-top: none; padding-top: 0; }
+
   /* ── Responsive ── */
   @media (max-width: 640px) {
     .pub-item {
@@ -320,7 +328,8 @@ toc: true
 
   <div class="pub-list">
 
-    <h2 class="year-head recent" data-year="2026">2026</h2>
+    <h2 class="year-head recent" data-year="2026">2026 <span class="year-n">(14 Papers)</span></h2>
+    <p class="year-count">INTERSPEECH: 4, EMNLP(F): 2, BioCAS: 2, J-BHI: 1, TASLP: 1, Pharmaceutics: 1, Information Sciences: 1, IJCNN: 1, ICASSP: 1</p>
 
     <div class="pub-item" data-type="journal">
       <img class="pub-thumb" src="../assets/images/paper/jbhi_2026_fig_2.png" alt="Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification">
@@ -477,7 +486,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2025">2025</h2>
+    <h2 class="year-head recent" data-year="2025">2025 <span class="year-n">(4 Papers)</span></h2>
+    <p class="year-count">ASRU: 1, TNSRE: 1, INTERSPEECH: 1, ICASSP: 1</p>
 
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/controllable-energy.PNG" alt="Controllable Singing Voice Synthesis using Phoneme-Level Energy Sequence">
@@ -523,7 +533,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2024">2024</h2>
+    <h2 class="year-head recent" data-year="2024">2024 <span class="year-n">(5 Papers)</span></h2>
+    <p class="year-count">ICASSP: 4, TMLR: 1</p>
 
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/melt-tts.PNG" alt="Mels-Tts: Multi-Emotion Multi-Lingual Multi-Speaker Text-To-Speech System Via Disentangled Style Tokens">
@@ -574,7 +585,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2023">2023</h2>
+    <h2 class="year-head recent" data-year="2023">2023 <span class="year-n">(4 Papers)</span></h2>
+    <p class="year-count">INTERSPEECH: 2, ICASSP: 2</p>
 
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/tica.PNG" alt="Hierarchical Timbre-Cadence Speaker Encoder for Zero-shot Speech Synthesis">
@@ -616,7 +628,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2022">2022</h2>
+    <h2 class="year-head recent" data-year="2022">2022 <span class="year-n">(4 Papers)</span></h2>
+    <p class="year-count">SLT: 2, INTERSPEECH: 2</p>
 
     <div class="pub-item" data-type="conf">
       <img class="pub-thumb" src="../assets/images/paper/conformer.PNG" alt="Conformer-Based on-Device Streaming Speech Recognition with KD Compression and Two-Pass Architecture">
@@ -654,7 +667,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2021">2021</h2>
+    <h2 class="year-head recent" data-year="2021">2021 <span class="year-n">(10 Papers)</span></h2>
+    <p class="year-count">ASRU: 6, ICASSP: 3, SLT: 1</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
@@ -746,7 +760,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2020">2020</h2>
+    <h2 class="year-head recent" data-year="2020">2020 <span class="year-n">(7 Papers)</span></h2>
+    <p class="year-count">INTERSPEECH: 4, ICASSP: 2, Asilomar: 1</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">Asilomar</span></div>
@@ -811,7 +826,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2019">2019</h2>
+    <h2 class="year-head recent" data-year="2019">2019 <span class="year-n">(7 Papers)</span></h2>
+    <p class="year-count">ASRU: 4, INTERSPEECH: 2, ICASSP: 1</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
@@ -876,7 +892,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2018">2018</h2>
+    <h2 class="year-head recent" data-year="2018">2018 <span class="year-n">(4 Papers)</span></h2>
+    <p class="year-count">ICASSP: 2, INTERSPEECH: 1, ISNN: 1</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
@@ -914,7 +931,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2017">2017</h2>
+    <h2 class="year-head recent" data-year="2017">2017 <span class="year-n">(6 Papers)</span></h2>
+    <p class="year-count">INTERSPEECH: 3, TASLP: 1, Book Chapter: 1, ASRU: 1</p>
 
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label">TASLP</span></div>
@@ -970,7 +988,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2016">2016</h2>
+    <h2 class="year-head recent" data-year="2016">2016 <span class="year-n">(3 Papers)</span></h2>
+    <p class="year-count">TASLP: 1, IEEE SPL: 1, ICA: 1</p>
 
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label">TASLP</span></div>
@@ -999,7 +1018,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2015">2015</h2>
+    <h2 class="year-head recent" data-year="2015">2015 <span class="year-n">(1 Paper)</span></h2>
+    <p class="year-count">INTERSPEECH: 1</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
@@ -1010,7 +1030,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2014">2014</h2>
+    <h2 class="year-head recent" data-year="2014">2014 <span class="year-n">(2 Papers)</span></h2>
+    <p class="year-count">INTERSPEECH: 2</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
@@ -1030,7 +1051,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2012">2012</h2>
+    <h2 class="year-head recent" data-year="2012">2012 <span class="year-n">(2 Papers)</span></h2>
+    <p class="year-count">ICASSP: 2</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
@@ -1050,7 +1072,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2011">2011</h2>
+    <h2 class="year-head recent" data-year="2011">2011 <span class="year-n">(2 Papers)</span></h2>
+    <p class="year-count">ICASSP: 2</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
@@ -1070,7 +1093,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2010">2010</h2>
+    <h2 class="year-head recent" data-year="2010">2010 <span class="year-n">(3 Papers)</span></h2>
+    <p class="year-count">INTERSPEECH: 2, ICASSP: 1</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICASSP</span></div>
@@ -1099,7 +1123,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2009">2009</h2>
+    <h2 class="year-head recent" data-year="2009">2009 <span class="year-n">(4 Papers)</span></h2>
+    <p class="year-count">ASRU: 2, INTERSPEECH: 2</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ASRU</span></div>
@@ -1137,7 +1162,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2008">2008</h2>
+    <h2 class="year-head recent" data-year="2008">2008 <span class="year-n">(2 Papers)</span></h2>
+    <p class="year-count">INTERSPEECH: 1, HSCMA: 1</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
@@ -1157,7 +1183,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2006">2006</h2>
+    <h2 class="year-head recent" data-year="2006">2006 <span class="year-n">(4 Papers)</span></h2>
+    <p class="year-count">EURASIP: 1, IEICE: 1, INTERSPEECH: 1, ICCE: 1</p>
 
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label">EURASIP</span></div>
@@ -1195,7 +1222,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2005">2005</h2>
+    <h2 class="year-head recent" data-year="2005">2005 <span class="year-n">(3 Papers)</span></h2>
+    <p class="year-count">IEEE T-CE: 1, ICCE: 1, KCC: 1</p>
 
     <div class="pub-item" data-type="journal">
       <div class="pub-thumb pub-thumb-ph journal"><span class="ph-label small">IEEE T-CE</span></div>
@@ -1224,7 +1252,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2002">2002</h2>
+    <h2 class="year-head recent" data-year="2002">2002 <span class="year-n">(1 Paper)</span></h2>
+    <p class="year-count">INTERSPEECH: 1</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label small">INTERSPEECH</span></div>
@@ -1235,7 +1264,8 @@ Recognition with Entropy-Based Adversarial Training</p>
       </div>
     </div>
 
-    <h2 class="year-head recent" data-year="2001">2001</h2>
+    <h2 class="year-head recent" data-year="2001">2001 <span class="year-n">(1 Paper)</span></h2>
+    <p class="year-count">ICSP: 1</p>
 
     <div class="pub-item" data-type="conf">
       <div class="pub-thumb pub-thumb-ph conf"><span class="ph-label">ICSP</span></div>
@@ -1267,6 +1297,8 @@ Recognition with Entropy-Based Adversarial Training</p>
           el = el.nextElementSibling;
         }
         h.classList.toggle('hidden', !any);
+        var c = h.nextElementSibling;
+        if (c && c.classList.contains('year-count')) c.classList.toggle('hidden', !any);
       });
     }
     btns.forEach(function (b) {

@@ -22,6 +22,8 @@ title: "Patents"
     .pat-badge { flex: none; padding: 6px 12px; }
   }
   .pat-no-id { color: #8b0029; font-weight: 800; margin-right: 4px; white-space: nowrap; }
+  .year-n { font-size: 0.7em; font-weight: 700; color: #5b6472; }
+  .year-count { font-size: 14px; color: #374151; margin: 4px 0 6px 17px; }
 </style>
 
 <div class="pat-wrap">
@@ -31,7 +33,8 @@ title: "Patents"
     <span>US Patent Applications: 7</span>
   </div>
 
-    <h2 class="year-head">2022</h2>
+    <h2 class="year-head">2022 <span class="year-n">(6 Patents)</span></h2>
+    <p class="year-count">US: 6</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -81,7 +84,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2019</h2>
+    <h2 class="year-head">2019 <span class="year-n">(3 Patents)</span></h2>
+    <p class="year-count">US: 3</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -107,7 +111,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2018</h2>
+    <h2 class="year-head">2018 <span class="year-n">(3 Patents)</span></h2>
+    <p class="year-count">US: 3</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -133,7 +138,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2016</h2>
+    <h2 class="year-head">2016 <span class="year-n">(1 Patent)</span></h2>
+    <p class="year-count">US: 1</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -143,7 +149,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2015</h2>
+    <h2 class="year-head">2015 <span class="year-n">(1 Patent)</span></h2>
+    <p class="year-count">US: 1</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -153,7 +160,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2014</h2>
+    <h2 class="year-head">2014 <span class="year-n">(1 Patent)</span></h2>
+    <p class="year-count">US: 1</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -163,7 +171,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2012</h2>
+    <h2 class="year-head">2012 <span class="year-n">(1 Patent)</span></h2>
+    <p class="year-count">US-App: 1</p>
     <div class="pat-item">
       <span class="pat-badge app">US Application</span>
       <div class="pat-info">
@@ -173,7 +182,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2011</h2>
+    <h2 class="year-head">2011 <span class="year-n">(1 Patent)</span></h2>
+    <p class="year-count">US: 1</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -183,7 +193,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2010</h2>
+    <h2 class="year-head">2010 <span class="year-n">(2 Patents)</span></h2>
+    <p class="year-count">US: 2</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -201,7 +212,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2009</h2>
+    <h2 class="year-head">2009 <span class="year-n">(4 Patents)</span></h2>
+    <p class="year-count">US: 4</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -235,7 +247,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2008</h2>
+    <h2 class="year-head">2008 <span class="year-n">(1 Patent)</span></h2>
+    <p class="year-count">US: 1</p>
     <div class="pat-item">
       <span class="pat-badge us">US Patent</span>
       <div class="pat-info">
@@ -245,7 +258,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2007</h2>
+    <h2 class="year-head">2007 <span class="year-n">(6 Patents)</span></h2>
+    <p class="year-count">KR: 6</p>
     <div class="pat-item">
       <span class="pat-badge kr">KR Patent</span>
       <div class="pat-info">
@@ -295,7 +309,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2006</h2>
+    <h2 class="year-head">2006 <span class="year-n">(11 Patents)</span></h2>
+    <p class="year-count">KR: 7, US-App: 4</p>
     <div class="pat-item">
       <span class="pat-badge app">US Application</span>
       <div class="pat-info">
@@ -385,7 +400,8 @@ title: "Patents"
       </div>
     </div>
 
-    <h2 class="year-head">2005</h2>
+    <h2 class="year-head">2005 <span class="year-n">(3 Patents)</span></h2>
+    <p class="year-count">KR: 1, US-App: 2</p>
     <div class="pat-item">
       <span class="pat-badge app">US Application</span>
       <div class="pat-info">
