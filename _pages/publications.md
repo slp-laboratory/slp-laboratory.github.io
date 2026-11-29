@@ -331,7 +331,7 @@ toc: true
   }
   .pub-filter a.bib-all { margin-left: auto; }
   .pub-filter a.bib-all + a { margin-left: 12px; }
-  .pub-venue .jcr { color: #dc2626; font-style: normal; }
+  .pub-venue .jcr { color: #dc2626; font-weight: 700; font-style: normal; }
   .pub-doi {
     font-family: Menlo, Consolas, monospace;
     font-size: 14px;
