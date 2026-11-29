@@ -49,6 +49,7 @@ toc: true
   .cv-date.now { color: #b91c1c; }
   .cv-role { margin-top: 2px; font-size: 15px; color: #1f2937; line-height: 1.55; }
   .cv-loc { margin-top: 2px; font-size: 13px; color: #6b7280; }
+  .cv-sub { margin-left: 6px; font-size: 13px; font-weight: 600; color: #6b7280; white-space: nowrap; }
 
   /* Awards / activities: date + text rows */
   .tl { margin: 0; padding: 0; list-style: none; }
@@ -168,7 +169,8 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/samsung.svg" alt="Samsung"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Samsung Research</span><span class="cv-date">2018.02 &ndash; 2023.12</span></div>
-        <div class="cv-role">Executive Vice President (EVP)<br>Head of Language &amp; Voice Team</div>
+        <div class="cv-role">Executive Vice President (EVP), Head of Language &amp; Voice Team <span class="cv-sub">2021.12 &ndash; 2023.12</span><br>
+        Vice President (VP), Head of Speech Processing Lab <span class="cv-sub">2018.02 &ndash; 2021.12</span></div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
