@@ -21,8 +21,6 @@ main:
     url: /projects/
   - title: "Research Area"
     url: /research_area/
-  - title: "Seminar"
-    url: /seminar/
   - title: "Join Us"
     url: /contact/
   - title: "For Lab Members"
