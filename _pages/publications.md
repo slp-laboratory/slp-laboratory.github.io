@@ -125,8 +125,13 @@ toc: true
 
     /* Adjust fine spacing for the corresponding author's superscript asterisk */
     .pub-authors sup {
-      margin-left: 2px;
-      font-weight: normal;
+      margin-left: 1px;
+      font-size: 1.25em;
+      font-weight: 700;
+      line-height: 0;
+      vertical-align: -0.1em;
+      position: relative;
+      top: -0.05em;
     }
 
 
