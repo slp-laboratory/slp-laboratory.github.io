@@ -56,6 +56,21 @@
       month     = {dec},
       year      = {2026}
     }
+- title: Exploring Latent Intents in Unclassified Public Complaints and the Potential for Refining the Classification System
+  authors: '[Daan Eom], Yanghun Ham and {Chanwoo Kim}*'
+  venue: Proc. Korean Institute of Industrial Engineers (KIIE) Fall Conference, Dec. 2026 (in Korean).
+  year: 2026
+  type: domestic
+  short: KIIE
+  image: /assets/images/paper/kiie2026_latent_intent.png
+  bibtex: |
+    @inproceedings{eom2026exploring,
+      title     = {Exploring Latent Intents in Unclassified Public Complaints and the Potential for Refining the Classification System (in Korean)},
+      author    = {Eom, Daan and Ham, Yanghun and Kim, Chanwoo},
+      booktitle = {Proc. Korean Institute of Industrial Engineers (KIIE) Fall Conference},
+      month     = {dec},
+      year      = {2026}
+    }
 - title: Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification
   authors: '[Chanwoo Park], Iksoo Choi, and {Chanwoo Kim}*'
   venue: IEEE Journal of Biomedical and Health Informatics (J-BHI), Nov. 2026.
@@ -108,21 +123,6 @@
       title     = {Selective Update of Derived Q\&A after Source Revision: Evaluating LLM Judges by Change Type (in Korean)},
       author    = {Baek, Sumin and Ham, Yanghun and Kim, Chanwoo},
       booktitle = {Proc. Korean Institute of Information Technology (KIIT) Fall Conference},
-      month     = {nov},
-      year      = {2026}
-    }
-- title: Exploring Latent Intents in Unclassified Public Complaints and the Potential for Refining the Classification System
-  authors: '[Daan Eom], Yanghun Ham and {Chanwoo Kim}*'
-  venue: Proc. Korean Institute of Industrial Engineers (KIIE) Fall Conference, Nov. 2026 (in Korean).
-  year: 2026
-  type: domestic
-  short: KIIE
-  image: /assets/images/paper/kiie2026_latent_intent.png
-  bibtex: |
-    @inproceedings{eom2026exploring,
-      title     = {Exploring Latent Intents in Unclassified Public Complaints and the Potential for Refining the Classification System (in Korean)},
-      author    = {Eom, Daan and Ham, Yanghun and Kim, Chanwoo},
-      booktitle = {Proc. Korean Institute of Industrial Engineers (KIIE) Fall Conference},
       month     = {nov},
       year      = {2026}
     }
