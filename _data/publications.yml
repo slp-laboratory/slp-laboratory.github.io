@@ -25,6 +25,7 @@
   year: 2026
   type: conference
   short: SLT
+  image: /assets/images/paper/slt2026_dissecting.png
   award: Ranked 2nd, BeTraC 2026 Heavyweight Track
   url: https://github.com/slp-lab-research/BeTraC-challenge-2026/tree/main/Heavyweight-track
   url_label: Code
