@@ -51,6 +51,8 @@ toc: true
   .cv-loc { margin-top: 2px; font-size: 13px; color: #6b7280; }
   .cv-title { color: #1d4ed8; font-weight: 700; }
   .cv-ko { color: #1d4ed8; font-weight: 600; }
+  .first-au { color: #b91c1c; font-weight: 700; }
+  .cv-note { margin-top: 4px; font-size: 13.5px; color: #6b7280; line-height: 1.55; }
   .cv-sub { margin-left: 6px; font-size: 13px; font-weight: 600; color: #6b7280; white-space: nowrap; }
 
   /* Awards / activities: date + text rows */
@@ -62,7 +64,7 @@ toc: true
   .tl .d { flex: 0 0 150px; font-weight: 700; color: #0b2545; white-space: nowrap; }
   .tl .t { flex: 1; }
   .tl .t em { color: #4b5563; }
-  .tl a.art, .cv-role a.art {
+  .tl a.art, .cv-role a.art, .cv-note a.art {
     display: inline-block; margin-left: 6px; padding: 0 8px; border-radius: 4px; font-size: 13px; font-weight: 700;
     color: #1d4ed8 !important; background: #eff6ff; border: 1px solid #bfdbfe; text-decoration: none !important;
   }
@@ -274,28 +276,29 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/samsung.svg" alt="Samsung"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Samsung Electronics</span><span class="cv-date">2021.12</span></div>
-        <div class="cv-role">Youngest Executive Vice President (EVP) among the 68 newly promoted EVPs in 2021, for contributions to on-device end-to-end speech recognition</div>
+        <div class="cv-role">Youngest Executive Vice President (EVP) among the 68 newly promoted EVPs in 2021, for contributions to on-device end-to-end speech recognition<br><span class="cv-ko">2021년 삼성전자 신임 부사장 68명 중 최연소 부사장 승진</span></div>
       </div>
     </div>
     <div class="cv-item">
       <div class="cv-logo"><img src="../assets/images/logos/ieee.svg" alt="IEEE"></div>
       <div class="cv-body">
-        <div class="cv-head"><span class="cv-org">IEEE Signal Processing Society Best Paper Award</span><span class="cv-date">2019</span></div>
-        <div class="cv-role">1st author</div>
+        <div class="cv-head"><span class="cv-org">2019 IEEE Signal Processing Society Best Paper Award</span><span class="cv-date">2019</span></div>
+        <div class="cv-role"><span class="first-au">1st author</span> &ndash; Chanwoo Kim and Richard M. Stern, <em>&ldquo;Power-Normalized Cepstral Coefficients (PNCC) for Robust Speech Recognition,&rdquo;</em> IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 24, no. 7, July 2016.</div>
+        <div class="cv-note">The Best Paper Award (formerly known as the Senior Award) &ldquo;honors the author(s) of a paper of exceptional merit dealing with a subject related to the Society&rsquo;s technical scope, and appearing in one of the Society&rsquo;s transactions.&rdquo; <a class="art" href="https://signalprocessingsociety.org/sites/default/files/uploads/community_involvement/awards/Best_Paper.pdf">Official List</a></div>
       </div>
     </div>
     <div class="cv-item">
       <div class="cv-logo"><img src="../assets/images/logos/samsung.svg" alt="Samsung"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">17th Samsung Humantech Thesis Prize, Bronze Prize</span><span class="cv-date">2011.02</span></div>
-        <div class="cv-role">1st author &ndash; <em>&ldquo;Power-Normalized Cepstral Coefficients for Robust Speech Recognition&rdquo;</em></div>
+        <div class="cv-role"><span class="first-au">1st author</span> &ndash; <em>&ldquo;Power-Normalized Cepstral Coefficients for Robust Speech Recognition&rdquo;</em></div>
       </div>
     </div>
     <div class="cv-item">
       <div class="cv-logo"><img src="../assets/images/logos/samsung.svg" alt="Samsung"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">16th Samsung Humantech Thesis Prize, Honour Prize</span><span class="cv-date">2010.02</span></div>
-        <div class="cv-role">1st author &ndash; <em>&ldquo;Small Power Boosting and Spectral Subtraction for Robust Speech Recognition&rdquo;</em></div>
+        <div class="cv-role"><span class="first-au">1st author</span> &ndash; <em>&ldquo;Small Power Boosting and Spectral Subtraction for Robust Speech Recognition&rdquo;</em></div>
       </div>
     </div>
     <div class="cv-item">
