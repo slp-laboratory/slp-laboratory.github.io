@@ -96,6 +96,36 @@
       month     = {nov},
       year      = {2026}
     }
+- title: 'Selective Update of Derived Q&A after Source Revision: Evaluating LLM Judges by Change Type'
+  authors: '[Sumin Baek], Yanghun Ham and {Chanwoo Kim}*'
+  venue: Proc. Korean Institute of Information Technology (KIIT) Fall Conference, Nov. 2026 (in Korean).
+  year: 2026
+  type: domestic
+  short: KIIT
+  image: /assets/images/paper/kiit2026_selective_update.png
+  bibtex: |
+    @inproceedings{baek2026selective,
+      title     = {Selective Update of Derived Q\&A after Source Revision: Evaluating LLM Judges by Change Type (in Korean)},
+      author    = {Baek, Sumin and Ham, Yanghun and Kim, Chanwoo},
+      booktitle = {Proc. Korean Institute of Information Technology (KIIT) Fall Conference},
+      month     = {nov},
+      year      = {2026}
+    }
+- title: Exploring Latent Intents in Unclassified Public Complaints and the Potential for Refining the Classification System
+  authors: '[Daan Eom], Yanghun Ham and {Chanwoo Kim}*'
+  venue: Proc. Korean Institute of Industrial Engineers (KIIE) Fall Conference, Nov. 2026 (in Korean).
+  year: 2026
+  type: domestic
+  short: KIIE
+  image: /assets/images/paper/kiie2026_latent_intent.png
+  bibtex: |
+    @inproceedings{eom2026exploring,
+      title     = {Exploring Latent Intents in Unclassified Public Complaints and the Potential for Refining the Classification System (in Korean)},
+      author    = {Eom, Daan and Ham, Yanghun and Kim, Chanwoo},
+      booktitle = {Proc. Korean Institute of Industrial Engineers (KIIE) Fall Conference},
+      month     = {nov},
+      year      = {2026}
+    }
 - title: 'HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment'
   authors: '[Hyunku Kang], Eunseo Choi, Ireh Kim and {Chanwoo Kim}*'
   venue: Proc. Empirical Methods in Natural Language Processing (EMNLP) (Findings), Oct. 2026.
