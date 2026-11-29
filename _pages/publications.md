@@ -522,7 +522,7 @@ Processing (EMNLP) (Findings), Oct. 2026.
         <p class="pub-title"><span class="pub-no j">[J-10]</span> 
 Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab-Treated Non-Small-Cell Lung Cancer: A Model-Based Analysis
 </p>
-        <p class="pub-authors"><span class="first-author">Heungjo Kim</span>, Sungjae Lee, Hongjae Lee, Ji Won Lim, Tahir Sher, Chanwoo Kim, Junejeong Choi, Sun Min Lim, and <span class="pi-author">Min Jung Chang</span><sup>*</sup></p>
+        <p class="pub-authors"><span class="first-author">Heungjo Kim</span>, Sungjae Lee, Hongjae Lee, Ji Won Lim, Tahir Sher, <span class="pi-author">Chanwoo Kim</span>, Junejeong Choi, Sun Min Lim, and <strong style="color: #111;">Min Jung Chang</strong><sup>*</sup></p>
         <p class="pub-venue">  Pharmaceutics,   Sept. 2026.
         <span style="color: red;">(JIF Top 9.4 % in the JCR category of "Pharmacology & Pharmacy")</span>
         </p>
