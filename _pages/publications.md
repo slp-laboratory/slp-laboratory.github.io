@@ -251,6 +251,7 @@ toc: true
   }
   .ph-label.small { font-size: 20px; }
   .pub-venue .award { color: #b91c1c; font-weight: 600; font-style: normal; }
+  .pub-venue .note { color: #1f2937; font-weight: 400; font-style: normal; }
   .pub-venue .kiise { font-style: normal; }
   .pub-filter {
     display: flex;
@@ -437,7 +438,7 @@ toc: true
       <div class="pub-info">
         <p class="pub-title"><span class="pub-no {{ cls }}">[{{ code }}-{{ num }}]</span> {{ p.title }}</p>
         <p class="pub-authors">{{ authors }}</p>
-        <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award">({{ p.award }})</span>{% endif %}{% if p.jcr %} <span class="jcr">(JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}")</span>{% endif %}{% if p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}</p>
+        <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award">({{ p.award }})</span>{% endif %}{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}{% if p.jcr %} <span class="jcr">(JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}")</span>{% endif %}{% if p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}</p>
         <p class="pub-links">{% if p.doi %}<a class="pub-link" href="https://doi.org/{{ p.doi }}">Paper Link</a> <a class="pub-doi" href="https://doi.org/{{ p.doi }}">DOI: {{ p.doi }}</a> {% elsif p.url %}<a class="pub-link" href="{{ p.url }}">{{ p.url_label | default: "Paper Link" }}</a> {% endif %}{% if p.bibtex %}<button class="pub-bib-btn" type="button">BibTeX</button>{% endif %}</p>
         {% if p.bibtex %}<pre class="pub-bib" hidden>{{ p.bibtex | strip | xml_escape }}</pre>{% endif %}
       </div>
