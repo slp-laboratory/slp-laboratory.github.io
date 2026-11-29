@@ -121,7 +121,8 @@ body,
     background: $slp-crimson;
     height: 3px;
   }
-  .site-logo img { max-height: 2.6rem; }
+  .site-logo img { max-height: 2.8rem; }
+  @media (min-width: 768px) { .site-logo img { max-height: 3.6rem; } }
 }
 
 /* Dropdown submenu (navigation.yml: children) */
