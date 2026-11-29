@@ -6,9 +6,6 @@ toc: true
 #  nav: "docs"
 ---
 
-<!-- style default font-size 18 -->
-
-
 <style>
   .professor-card { max-width: 1100px; margin: 0 auto; padding: 20px 8px 60px; color: #1f2937; }
   .professor-card > img {
@@ -22,102 +19,230 @@ toc: true
   .professor-card .info h1 { margin: 0 0 6px; color: #0b2545; font-size: 30px; font-weight: 800; border: none; }
   .professor-card .info p { margin: 8px 0 0; font-size: 15px; line-height: 1.8; }
   .professor-card h2 {
-    clear: both; margin: 40px 0 14px; padding: 2px 0 2px 12px;
+    clear: both; margin: 44px 0 16px; padding: 2px 0 2px 12px;
     font-size: 22px; color: #0b2545; border-left: 5px solid #8b0029; border-bottom: none;
   }
-  .professor-card ul { margin: 0; padding-left: 0; list-style: none; }
-  .professor-card ul li {
-    position: relative; padding: 8px 0 8px 22px; border-bottom: 1px dashed #e5e7eb;
+  .professor-card h3 { margin: 22px 0 8px; font-size: 16px; color: #374151; }
+
+  /* Education / work: logo + text rows */
+  .cv-list { display: flex; flex-direction: column; gap: 12px; }
+  .cv-item {
+    display: flex; gap: 18px; align-items: center; padding: 14px 18px;
+    background: #fff; border: 1px solid #e5e7eb; border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(11,37,69,0.04);
+  }
+  .cv-logo {
+    flex: 0 0 72px; width: 72px; height: 52px; border-radius: 8px; background: #fff;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .cv-logo img { width: 72px; height: 44px; object-fit: contain; }
+  .cv-logo img.sq { width: 40px; height: 40px; }
+  .cv-logo.mono {
+    background: #eef2f7; color: #0b2545; border: 1px solid #dbe5f1; font: 800 15px/1 Arial, sans-serif; letter-spacing: .04em;
+  }
+  .cv-body { flex: 1; min-width: 0; }
+  .cv-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+  .cv-org { font-size: 17px; font-weight: 800; color: #0b2545; }
+  .cv-date { font-size: 14px; font-weight: 700; color: #4b5563; white-space: nowrap; }
+  .cv-date.now { color: #b91c1c; }
+  .cv-role { margin-top: 2px; font-size: 15px; color: #1f2937; line-height: 1.55; }
+  .cv-loc { margin-top: 2px; font-size: 13px; color: #6b7280; }
+
+  /* Awards / activities: date + text rows */
+  .tl { margin: 0; padding: 0; list-style: none; }
+  .tl li {
+    display: flex; gap: 18px; padding: 10px 4px; border-bottom: 1px dashed #e5e7eb;
     font-size: 15px; line-height: 1.6;
   }
-  .professor-card ul li:before {
-    content: ""; position: absolute; left: 4px; top: 16px; width: 8px; height: 8px;
-    border-radius: 50%; background: #1d4ed8;
+  .tl .d { flex: 0 0 150px; font-weight: 700; color: #0b2545; white-space: nowrap; }
+  .tl .t { flex: 1; }
+  .tl .t em { color: #4b5563; }
+  .tl a.art {
+    display: inline-block; margin-left: 6px; padding: 0 8px; border-radius: 4px; font-size: 13px; font-weight: 700;
+    color: #1d4ed8 !important; background: #eff6ff; border: 1px solid #bfdbfe; text-decoration: none !important;
   }
-  .professor-card ul li strong { color: #0b2545; }
-  .professor-card ul + ul { margin-top: 14px; }
+
   .semester {
     display: inline-block; margin: 18px 0 6px; padding: 2px 12px; border-radius: 999px;
     font-size: 14px; font-weight: 700; color: #fff; background: #0b2545;
   }
+  .courses { margin: 0; padding: 0; list-style: none; }
+  .courses li { padding: 6px 4px; border-bottom: 1px dashed #e5e7eb; font-size: 15px; }
+  .courses li b { display: inline-block; min-width: 64px; color: #8b0029; }
+
   @media (max-width: 640px) {
     .professor-card > img { float: none; display: block; margin: 0 auto 18px; }
+    .cv-item { gap: 12px; padding: 12px; }
+    .cv-logo { flex-basis: 52px; width: 52px; height: 40px; }
+    .cv-logo img { width: 52px; height: 36px; }
+    .tl li { flex-direction: column; gap: 2px; }
+    .tl .d { flex: none; }
   }
 </style>
 
 
 <div class="professor-card">
-  <img src="../assets/images/professor.jpg" alt="Prof. Chan-Woo Kim">
+  <img src="../assets/images/professor.jpg" alt="Prof. Chanwoo Kim">
   <div class="info">
     <h1>Prof. Chanwoo Kim</h1>
-    <!-- <p><strong>Professor</strong><br> -->
     <strong>Dept. of Artificial Intelligence, Korea University</strong><br><br>
-    <p><strong>Address:</strong> 145 Anam-ro, Woo-Jung Information Center #207B, Seongbuk-gu, Seoul, Korea, 02841<br>
-    <strong>Office:</strong> Woo-Jung Information Center #207B (우정정보관 207B호)  <br>
+    <p><strong>Address:</strong> Woo-Jung Information Center #207B, 145 Anam-ro, Seongbuk-gu, Seoul 02841, Korea<br>
+    <strong>Office:</strong> Woo-Jung Information Center #207B (우정정보관 207B호)<br>
     <strong>Email:</strong> chanwcom@korea.ac.kr<br>
-    <strong>More Info: </strong><a href="https://chanwcom.github.io/">More Information about Professor</a></p>
+    <strong>More Info:</strong> <a href="https://chanwcom.github.io/">More Information about Professor</a></p>
   </div>
   <div style="clear: both;"></div>
+
   <h2>Education</h2>
-  <ul>
-    <li>Ph.D - Language Technologies Institute, School of Computer Science, Carnegie Mellon University (PA), US, 2010</li>
-    <li>M.S - School of Electrical Engineering and Computer Science, Seoul National University, KR, 2001</li>
-    <li>B.S - School of Electrical Engineering, Seoul National University, KR, 1998</li>
-    <li>Seoul Science High School, KR, 1994</li>
+  <div class="cv-list">
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/cmu.svg" alt="Carnegie Mellon University"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Carnegie Mellon University</span><span class="cv-date">2010</span></div>
+        <div class="cv-role">Ph.D., Language Technologies Institute, School of Computer Science</div>
+        <div class="cv-loc">Pittsburgh, PA, USA</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/snu.svg" alt="Seoul National University"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Seoul National University</span><span class="cv-date">2001</span></div>
+        <div class="cv-role">M.S., School of Electrical Engineering and Computer Science</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/snu.svg" alt="Seoul National University"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Seoul National University</span><span class="cv-date">1998</span></div>
+        <div class="cv-role">B.S., School of Electrical Engineering</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo mono">SSHS</div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Seoul Science High School</span><span class="cv-date">1994</span></div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Work Experience</h2>
+  <div class="cv-list">
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/korea.svg" alt="Korea University"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Korea University</span><span class="cv-date now">2024.03 &ndash; Present</span></div>
+        <div class="cv-role">Professor, Dept. of Artificial Intelligence</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/hyundai-wia.svg" alt="Hyundai WIA"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Hyundai WIA</span><span class="cv-date now">2025.03 &ndash; Present</span></div>
+        <div class="cv-role">Independent Director</div>
+        <div class="cv-loc">Changwon, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo mono">i-S</div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">I-Scream Media</span><span class="cv-date">2025.03 &ndash; 2026.02</span></div>
+        <div class="cv-role">Independent Director</div>
+        <div class="cv-loc">Seongnam, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/samsung.svg" alt="Samsung"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Samsung Research</span><span class="cv-date">2018.02 &ndash; 2023.12</span></div>
+        <div class="cv-role">Executive Vice President (EVP)<br>Head of Language &amp; Voice Team</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img class="sq" src="../assets/images/logos/google.svg" alt="Google"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Google</span><span class="cv-date">2013.02 &ndash; 2018.02</span></div>
+        <div class="cv-role">Senior Software Engineer, Google Speech</div>
+        <div class="cv-loc">Mountain View, CA, USA</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/microsoft.svg" alt="Microsoft"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Microsoft</span><span class="cv-date">2011.01 &ndash; 2013.01</span></div>
+        <div class="cv-role">Speech Scientist, Microsoft Speech</div>
+        <div class="cv-loc">Redmond, WA, USA</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/lg.svg" alt="LG Electronics"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">LG Electronics</span><span class="cv-date">2003.06 &ndash; 2005.08</span></div>
+        <div class="cv-role">Senior Research Engineer</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/sk.svg" alt="SK"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">SK Teletech</span><span class="cv-date">2003.03 &ndash; 2003.05</span></div>
+        <div class="cv-role">Research Engineer</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo mono">EMT</div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">EdumediaTek</span><span class="cv-date">2000 &ndash; 2002</span></div>
+        <div class="cv-role">Research Engineer</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Awards &amp; Honors</h2>
+  <ul class="tl">
+    <li><span class="d">2025.02</span><span class="t">IEEE Signal Processing Society Newsletter, Member Highlight <a class="art" href="https://signalprocessingsociety.org/newsletter/2025/02/member-highlight-dr-chanwoo-kim">Article</a></span></li>
+    <li><span class="d">2024.03</span><span class="t">IEEE Spectrum profile article on Dr. Chanwoo Kim's engineering career <a class="art" href="https://spectrum.ieee.org/chanwoo-kim-profile">Article</a></span></li>
+    <li><span class="d">2021.12</span><span class="t">Youngest Executive Vice President (EVP) among the 68 newly promoted EVPs at Samsung Electronics in 2021, for contributions to on-device end-to-end speech recognition</span></li>
+    <li><span class="d">2019</span><span class="t">IEEE Signal Processing Society Best Paper Award (1st author)</span></li>
+    <li><span class="d">2011.02</span><span class="t">17th Samsung Humantech Thesis Prize, Bronze Prize (1st author) &ndash; <em>&ldquo;Power-Normalized Cepstral Coefficients for Robust Speech Recognition&rdquo;</em></span></li>
+    <li><span class="d">2010.02</span><span class="t">16th Samsung Humantech Thesis Prize, Honour Prize (1st author) &ndash; <em>&ldquo;Small Power Boosting and Spectral Subtraction for Robust Speech Recognition&rdquo;</em></span></li>
+    <li><span class="d">2005.07</span><span class="t">Scholarship for studying abroad (2005&ndash;2006), Korea Institute of Energy Evaluation and Planning</span></li>
+    <li><span class="d">2005.01</span><span class="t">Research fellowship for Ph.D. study (2005&ndash;2010), Carnegie Mellon University</span></li>
+    <li><span class="d">1998.02</span><span class="t">Graduated <em>cum laude</em>, Seoul National University</span></li>
   </ul>
-  <h2>Work Experiences</h2>
-  <ul>
-    <li><strong>2025/03-now</strong> : Independent Director, Hyundai WIA, Changwon, Gyeongsangnam-do, Korea</li>
-    <li><strong>2024/03-now</strong> : Professor, Dept. of Artificial Intelligence, Korea University, Seoul, Korea</li>
-    <li><strong>2025/03-2026/02</strong> : Independent Director, I-Scream Media, Seongnam, Gyeonggi-do, Korea</li>
-    <li><strong>2018/02-2023/12</strong> : Executive Vice President (EVP), Samsung Research, Seoul, Korea</li>
-    <li><strong>2018/02-2023/12</strong> : Head of Language &amp; Voice Team, Samsung Research, Seoul, Korea</li>
-    <li><strong>2013/02-2018/02</strong> : Senior Software Engineer, Google Speech, Mountain View, CA, USA</li>
-    <li><strong>2011/01-2013/01</strong> : Speech Scientist, Microsoft Speech, Redmond, WA, USA</li>
-    <li><strong>2003/06-2005/08</strong> : Senior Research Engineer, LG Electronics, Seoul, Korea</li>
-    <li><strong>2003/03-2003/05</strong> : Research Engineer, SK Teletech, Seoul, Korea</li>
-    <li><strong>2000-2002</strong> : Research Engineer, EdumediaTek, Seoul, Korea </li>
-  </ul>
-  <h2>Awards</h2>
-  <ul>
-    <li><strong>2025/02  IEEE Signal Processing News Letter Member Highlight <a href=" https://signalprocessingsociety.org/newsletter/2025/02/member-highlight-dr-chanwoo-kim ">Link to the Article</a> </strong> </li>
-    <li><strong>2024/03  IEEE Spectrum profile article about Dr. Chanwoo Kim's engineering career <a href="https://spectrum.ieee.org/chanwoo-kim-profile">Link to the Article</a> </strong> </li>
-    <li><strong>2021/12  Youngest Executive Vice President (EVP) promoted in 2021 at Samsung Electronics among new 68 EVPs for contribution to on-device end-to-end speech recognition </strong></li>
-    <li><strong>2019 IEEE Signal Processing Society Best Paper Award (1st author)</strong></li>
-    <li><strong>2011.02 : 17th Samsung Humantech Thesis Bronze prize (1st author)</strong>, “Power-Normalized
-cepstral coefficients for robust speech recognition”.</li>
-    <li><strong>2010.02 : 16th Samsung Humantech Thesis Honour prize (1st author)</strong>, “Small power boosting
-and spectral subtraction for robust speech recognition”.</li>
-    <li><strong>2005.07 : Scholarship for studying abroad 2005 - 2006</strong>, Korea Institute of Energy Evaluation and Planning.</li>
-    <li><strong>2005.01 : Research fellowship for Ph. D. study</strong>, 2005 - 2010, Carnegie Mellon University.</li>
-    <li><strong>1998.02 : Graduate cum laude</strong>,  Seoul National University</li>
-  </ul>
+
   <h2>Professional Activities</h2>
-  <ul>
-    <li> Area Chair, INTERSPEECH 2026, Sept., 2026. </li>
-    <li> General Chair, IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Dec, 2025. </li>
-    <li> TPC Vice Chair, IEEE Int. Conf. Acoust. Speech and Signal Processing (ICASSP), Apr., 2024. </li> 
-    <li> Industry Liaison Chair, INTERSPEECH 2022, Sept. 2022 </li>
-    <li> Senior Program Committee, AAAI, 2021 </li>
-    <li> Session Chair, INTERSPEECH 2020</li>
+  <h3>Conferences</h3>
+  <ul class="tl">
+    <li><span class="d">2026.09</span><span class="t">Area Chair, INTERSPEECH 2026</span></li>
+    <li><span class="d">2025.12</span><span class="t">General Chair, IEEE Automatic Speech Recognition and Understanding Workshop (ASRU) 2025</span></li>
+    <li><span class="d">2024.04</span><span class="t">TPC Vice Chair, IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2024</span></li>
+    <li><span class="d">2022.09</span><span class="t">Industry Liaison Chair, INTERSPEECH 2022</span></li>
+    <li><span class="d">2021</span><span class="t">Senior Program Committee, AAAI 2021</span></li>
+    <li><span class="d">2020</span><span class="t">Session Chair, INTERSPEECH 2020</span></li>
   </ul>
-  <ul>
-    <li><strong>2025/1-  </strong>: Vice Chair, Acoustical Society of Korea </li>
-    <li><strong>2025/1-  </strong>: Vice Chair, IEEE Signal Processing Society Seoul Chapter </li>
-    <li><strong>2022/1-2024</strong>: Seoul AI promotion committee </li>
+  <h3>Societies &amp; Committees</h3>
+  <ul class="tl">
+    <li><span class="d">2025.01 &ndash; Present</span><span class="t">Vice Chair, Acoustical Society of Korea</span></li>
+    <li><span class="d">2025.01 &ndash; Present</span><span class="t">Vice Chair, IEEE Signal Processing Society Seoul Chapter</span></li>
+    <li><span class="d">2022.01 &ndash; 2024</span><span class="t">Member, Seoul AI Promotion Committee</span></li>
   </ul>
+
   <h2>Courses</h2>
   <div class="semester">2025 Fall</div>
-  <ul>
-    <li>XAI634 Edge Neural Network</li>
-    <li>XAI610 Advanced Speech Recognition</li>
+  <ul class="courses">
+    <li><b>XAI634</b> Edge Neural Network</li>
+    <li><b>XAI610</b> Advanced Speech Recognition</li>
   </ul>
   <div class="semester">2024 Spring</div>
-  <ul>
-    <li>XAI509 Automatic Speech Recognition</li>
-    <li>XAI604 Automatic Speech Recognition Application And Practice</li>
+  <ul class="courses">
+    <li><b>XAI509</b> Automatic Speech Recognition</li>
+    <li><b>XAI604</b> Automatic Speech Recognition Application And Practice</li>
   </ul>
-
 </div>
-
-

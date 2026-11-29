@@ -34,7 +34,7 @@ toc: true
 
 {% comment %} Generated from _data/members.yml -- edit that file to add or change members. {% endcomment %}
 {% for sec in site.data.members.sections %}
-<div class="container">
+<div class="container"{% if sec.anchor %} id="{{ sec.anchor }}"{% endif %}>
   {%- if sec.style == "cards" %}
   <h1>{{ sec.title }} <span class="count">({{ sec.members | size }})</span></h1>
   <div class="profile">

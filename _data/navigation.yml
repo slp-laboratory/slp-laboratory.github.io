@@ -2,10 +2,17 @@
 main:
   - title: "Home"
     url: /home/
-  - title: "Professor"
-    url: /professor/
   - title: "Members"
     url: /members/
+    children:
+      - title: "Professor"
+        url: /professor/
+      - title: "Graduate Students"
+        url: /members/#graduate-students
+      - title: "Research Interns"
+        url: /members/#research-interns
+      - title: "Alumni"
+        url: /members/#alumni
   - title: "Publications"
     url: /publications/
   - title: "Patents"

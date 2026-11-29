@@ -13,8 +13,15 @@
         </a>
         <ul class="visible-links">
           {%- for link in site.data.navigation.main -%}
-            <li class="masthead__menu-item">
-              <a href="{{ link.url | relative_url }}"{% if link.description %} title="{{ link.description }}"{% endif %}>{{ link.title }}</a>
+            <li class="masthead__menu-item{% if link.children %} has-sub{% endif %}">
+              <a href="{{ link.url | relative_url }}"{% if link.description %} title="{{ link.description }}"{% endif %}>{{ link.title }}{% if link.children %}<span class="sub-caret" aria-hidden="true">&#9662;</span>{% endif %}</a>
+              {%- if link.children %}
+              <ul class="sub-menu">
+                {%- for c in link.children %}
+                <li><a href="{{ c.url | relative_url }}">{{ c.title }}</a></li>
+                {%- endfor %}
+              </ul>
+              {%- endif %}
             </li>
           {%- endfor -%}
         </ul>
