@@ -36,7 +36,7 @@ toc: true
     display: flex; align-items: center; justify-content: center;
   }
   .cv-logo img { width: 72px; height: 44px; object-fit: contain; }
-  .cv-logo img.sq { width: 40px; height: 40px; }
+  .cv-logo img.sq { width: 44px; height: 44px; }
   .cv-logo.mono {
     background: #eef2f7; color: #0b2545; border: 1px solid #dbe5f1; font: 800 15px/1 Arial, sans-serif; letter-spacing: .04em;
   }
@@ -120,7 +120,7 @@ toc: true
       </div>
     </div>
     <div class="cv-item">
-      <div class="cv-logo mono">SSHS</div>
+      <div class="cv-logo"><img class="sq" src="../assets/images/logos/sshs.svg" alt="Seoul Science High School"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Seoul Science High School</span><span class="cv-date">1994</span></div>
         <div class="cv-loc">Seoul, Korea</div>
