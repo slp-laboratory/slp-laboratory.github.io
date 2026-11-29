@@ -289,26 +289,27 @@ toc: true
   .pub-no.c { background: #1d4ed8; }
   .pub-no.b { background: #7c3aed; }
   .pub-no.dc { background: #047857; }
-  .pub-links { margin: 6px 0 0; font-size: 13px; }
+  .pub-links { margin: 8px 0 0; font-size: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
   .pub-link {
     display: inline-block;
     font-weight: 700;
     color: #1d4ed8 !important;
     border: 1px solid #93c5fd;
     border-radius: 4px;
-    padding: 1px 10px;
+    padding: 3px 12px;
+    font-size: 14px;
     margin-right: 8px;
     text-decoration: none !important;
   }
   .pub-link:hover { background: #eff6ff; }
   .pub-bib-btn {
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
     color: #374151;
     background: #f3f4f6;
     border: 1px solid #d1d5db;
     border-radius: 4px;
-    padding: 1px 10px;
+    padding: 3px 12px;
     cursor: pointer;
   }
   .pub-bib-btn:hover { background: #e5e7eb; }
@@ -329,7 +330,15 @@ toc: true
   }
   .pub-filter a.bib-all { margin-left: auto; }
   .pub-filter a.bib-all + a { margin-left: 12px; }
-  .pub-doi { color: #6b7280; font-size: 12px; }
+  .pub-doi {
+    font-family: Menlo, Consolas, monospace;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937 !important;
+    margin-right: 8px;
+    text-decoration: none !important;
+  }
+  .pub-doi:hover { color: #1d4ed8 !important; text-decoration: underline !important; }
   .rank { font-size: 12px; font-weight: 700; color: #b91c1c; }
 
   .year-n { font-size: 0.7em; font-weight: 700; color: #5b6472; }
@@ -393,7 +402,7 @@ toc: true
         IEEE Journal of Biomedical and Health Informatics (J-BHI), Nov. 2026.
         <span style="color: red;">(JIF Top 6.7 % in the JCR category of "Mathematical & Computational Biology")</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/jbhi.2026.3756002">Paper</a> <span class="pub-doi">DOI: 10.1109/jbhi.2026.3756002</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/jbhi.2026.3756002">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/jbhi.2026.3756002">DOI: 10.1109/jbhi.2026.3756002</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{park2026self,
   title     = {Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification},
   author    = {Park, Chanwoo and Choi, Iksoo and Kim, Chanwoo},
@@ -415,7 +424,7 @@ toc: true
         <p class="pub-venue">Proc. Empirical Methods in Natural Language
 Processing (EMNLP) (Findings), Oct. 2026. 
         <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.18653/2026.findings-emnlp.1060">Paper</a> <span class="pub-doi">DOI: 10.18653/2026.findings-emnlp.1060</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.18653/2026.findings-emnlp.1060">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.18653/2026.findings-emnlp.1060">DOI: 10.18653/2026.findings-emnlp.1060</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kang2026higraph,
   title     = {HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment},
   author    = {Kang, Hyunku and Choi, Eunseo and Kim, Ireh and Kim, Chanwoo},
@@ -437,7 +446,7 @@ Processing (EMNLP) (Findings), Oct. 2026.
         <p class="pub-venue">Proc. Empirical Methods in Natural Language
 Processing (EMNLP) (Findings), Oct. 2026. 
         <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.18653/2026.findings-emnlp.842">Paper</a> <span class="pub-doi">DOI: 10.18653/2026.findings-emnlp.842</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.18653/2026.findings-emnlp.842">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.18653/2026.findings-emnlp.842">DOI: 10.18653/2026.findings-emnlp.842</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2026tooldf,
   title     = {ToolDF: Tool-Integrated Reasoning for Mixed-Authenticity Audio Deepfake Detection},
   author    = {Kim, Taewoo and Lee, Young Han and Park, Nam IN and Kim, Chanwoo},
@@ -492,7 +501,7 @@ Processing (EMNLP) (Findings), Oct. 2026.
         IEEE Trans. On Audio, Speech and Language Processing (TASLP), Sept. 2026.
         <span style="color: red;">(JIF Top 8.5 % in the JCR category of "Acoustics")</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/taslpro.2026.3739137">Paper</a> <span class="pub-doi">DOI: 10.1109/taslpro.2026.3739137</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/taslpro.2026.3739137">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/taslpro.2026.3739137">DOI: 10.1109/taslpro.2026.3739137</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{park2026end,
   title     = {End-to-End Sleep Sound Event Detection From Ambient Audio via Adaptive Line Enhancer Confidence Fusion},
   author    = {Park, Chanwoo and Kim, Chanwoo},
@@ -517,7 +526,7 @@ Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab
         <p class="pub-venue">  Pharmaceutics,   Sept. 2026.
         <span style="color: red;">(JIF Top 9.4 % in the JCR category of "Pharmacology & Pharmacy")</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.3390/pharmaceutics18091177">Paper</a> <span class="pub-doi">DOI: 10.3390/pharmaceutics18091177</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.3390/pharmaceutics18091177">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.3390/pharmaceutics18091177">DOI: 10.3390/pharmaceutics18091177</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{kim2026long,
   title     = {Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab-Treated Non-Small-Cell Lung Cancer: A Model-Based Analysis},
   author    = {Kim, Heungjo and Lee, Sungjae and Lee, Hongjae and Lim, Ji Woo and Sher, Tahir and Kim, Chanwoo and Choi, Junjeong and Lim, Sun Min and Chang, Min Jung},
@@ -543,7 +552,7 @@ Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab
         <span style="color: blue;"> (The Long Paper Track)</span>, Sept. 2026
         <span class="kiise">한국정보과학회 우수학술대회</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2026-130">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2026-130</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2026-130">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2026-130">DOI: 10.21437/interspeech.2026-130</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{park2026sleep,
   title     = {Sleep Sound Event Detection Powered by Learnable Multi-Resolution Adaptive Line Enhancer},
   author    = {Park, Chanwoo and Kim, Chanwoo},
@@ -567,7 +576,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. INTERSPEECH, Sept. 2026.
         <span class="kiise">한국정보과학회 우수학술대회</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2026-2186">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2026-2186</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2026-2186">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2026-2186">DOI: 10.21437/interspeech.2026-2186</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{choi2026siser,
   title     = {SISER: Speaker-Invariant Speech Emotion Recognition with Entropy-Based Adversarial Training},
   author    = {Choi, Eunseo and Kang, Hyunku and Kim, Chanwoo},
@@ -590,7 +599,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. INTERSPEECH, Sept. 2026.
         <span class="kiise">한국정보과학회 우수학술대회</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2026-3192">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2026-3192</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2026-3192">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2026-3192">DOI: 10.21437/interspeech.2026-3192</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kang2026beyond,
   title     = {Beyond Short Segments : Expanding Speaker Embeddings with Vector Archives},
   author    = {Kang, Hyunku and Cho, Minkyu and Kim, Chanwoo},
@@ -613,7 +622,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. INTERSPEECH, Sept. 2026.
         <span class="kiise">한국정보과학회 우수학술대회</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2026-3273">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2026-3273</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2026-3273">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2026-3273">DOI: 10.21437/interspeech.2026-3273</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{park2026from,
   title     = {From Masking to Merging: Rethinking SpecAugment for Efficient Audio Spectrogram Transformer},
   author    = {Park, Minhee and Ahn, Hyowon and Kim, Chanwoo},
@@ -637,7 +646,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         Information Sciences, July 2026
         <span style="color: blue;">(JIF Top 18.2% in the JCR category of "Computer Science, Information Systems")</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1016/j.ins.2026.123956">Paper</a> <span class="pub-doi">DOI: 10.1016/j.ins.2026.123956</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1016/j.ins.2026.123956">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1016/j.ins.2026.123956">DOI: 10.1016/j.ins.2026.123956</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{park2027lmmse,
   title     = {LMMSE: A clinically inspired framework for cognitive evaluation of large language models},
   author    = {Park, Chanwoo and Kim, Chanwoo},
@@ -659,7 +668,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-71]</span> Efficient Punctuation Restoration via Weighted Lookahead Scoring Method for Streaming ASR Systems</p>
         <p class="pub-authors"><span class="first-author">Sungmook Woo</span>, Hyunku Kang, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. International Joint Conference on Neural Networks (IJCNN), June, 2026.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/ijcnn69854.2026.11729481">Paper</a> <span class="pub-doi">DOI: 10.1109/ijcnn69854.2026.11729481</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/ijcnn69854.2026.11729481">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/ijcnn69854.2026.11729481">DOI: 10.1109/ijcnn69854.2026.11729481</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{woo2026efficient,
   title     = {Efficient Punctuation Restoration via Weighted Lookahead Scoring Method for Streaming ASR Systems},
   author    = {Woo, Sungmook and Kang, Hyunku and Kim, Chanwoo},
@@ -682,7 +691,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), May, 2026.
         <span class="kiise">한국정보과학회 우수학술대회</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp55912.2026.11461046">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp55912.2026.11461046</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp55912.2026.11461046">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp55912.2026.11461046">DOI: 10.1109/icassp55912.2026.11461046</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2026enhancing,
   title     = {Enhancing Document-Level Machine Translation via Filtered Synthetic Corpora and Two-Stage LLM Adaptation},
   author    = {Kim, Ireh and Sker, Tesia and Kim, Chanwoo},
@@ -706,7 +715,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-69]</span> Controllable Singing Voice Synthesis using Phoneme-Level Energy Sequence</p>
         <p class="pub-authors"><span class="first-author">Yerin Ryu</span>, Inseop Shin, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Dec. 2025.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru65441.2025.11434790">Paper</a> <span class="pub-doi">DOI: 10.1109/asru65441.2025.11434790</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru65441.2025.11434790">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru65441.2025.11434790">DOI: 10.1109/asru65441.2025.11434790</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{ryu2025controllable,
   title     = {Controllable Singing Voice Synthesis using Phoneme-Level Energy Sequence},
   author    = {Ryu, Yerin and Shin, Inseop and Kim, Chanwoo},
@@ -730,7 +739,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         IEEE Trans. Neural Systems and Rehabilitation Engineering (TNSRE), Nov. 2025.
         <span style="color: red;">(JIF Top 1.4 % in the JCR category of "Rehabilitation")</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/tnsre.2025.3624762">Paper</a> <span class="pub-doi">DOI: 10.1109/tnsre.2025.3624762</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/tnsre.2025.3624762">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/tnsre.2025.3624762">DOI: 10.1109/tnsre.2025.3624762</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{park2025novel,
   title     = {A Novel Chain-of-Thought Reasoning Approach for Alzheimer’s Disease Detection Using Large Language and Vision-Language Models},
   author    = {Park, Chanwoo and Kim, Chanwoo},
@@ -753,7 +762,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. INTERSPEECH, 2025.
         <span class="kiise">한국정보과학회 우수학술대회</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2025-1226">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2025-1226</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2025-1226">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2025-1226">DOI: 10.21437/interspeech.2025-1226</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{park2025reasoning,
   title     = {Reasoning-Based Approach with Chain-of-Thought for Alzheimer’s Detection Using Speech and Large Language Models},
   author    = {Park, Chanwoo and Choi, Anna Seo Gyeong and Cho, Sunghye and Kim, Chanwoo},
@@ -777,7 +786,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2025.
         <span class="kiise">한국정보과학회 우수학술대회</span>
     </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp49660.2025.10890511">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp49660.2025.10890511</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp49660.2025.10890511">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp49660.2025.10890511">DOI: 10.1109/icassp49660.2025.10890511</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{lee2025wave,
   title     = {Wave-U-Mamba: An End-To-End Framework For High-Quality And Efficient Speech Super Resolution},
   author    = {Lee, Yongjoon and Kim, Chanwoo},
@@ -803,7 +812,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2024.
         <span class="kiise">한국정보과학회 우수학술대회</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp48485.2024.10446852">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp48485.2024.10446852</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp48485.2024.10446852">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp48485.2024.10446852">DOI: 10.1109/icassp48485.2024.10446852</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{choi2024mels,
   title     = {Mels-Tts : Multi-Emotion Multi-Lingual Multi-Speaker Text-To-Speech System Via Disentangled Style Tokens},
   author    = {Choi, Heejin and Bae, Jae-Sung and Lee, Joun Yeop and Mun, Seongkyu and Lee, Jihwan and Cho, Hoon-Young and Kim, Chanwoo},
@@ -826,7 +835,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2024.
         <span class="kiise">한국정보과학회 우수학술대회</span>
     </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp48485.2024.10446098">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp48485.2024.10446098</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp48485.2024.10446098">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp48485.2024.10446098">DOI: 10.1109/icassp48485.2024.10446098</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{bae2024latent,
   title     = {Latent Filling: Latent Space Data Augmentation for Zero-Shot Speech Synthesis},
   author    = {Bae, Jae-Sung and Lee, Joun Yeop and Lee, Ji-Hyun and Mun, Seongkyu and Kang, Taehwa and Cho, Hoon-Young and Kim, Chanwoo},
@@ -847,7 +856,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no j">[J-7]</span> Physics informed distillation for diffusion models</p>
         <p class="pub-authors"><span class="first-author">J. T. J. Tee</span>, K. Zhang, H. S. Yoon, D. N. Gowda, <span class="pi-author">C. Kim</span>, and C. D. Yoo</p>
         <p class="pub-venue"><em>Transactions on Machine Learning Research</em>, 2024.</p>
-        <p class="pub-links"><a class="pub-link" href="https://openreview.net/forum?id=rOvaUsF996">Paper</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://openreview.net/forum?id=rOvaUsF996">Paper Link</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{tee2024physics,
   title     = {Physics informed distillation for diffusion models},
   author    = {J. T. J. Tee and K. Zhang and H. S. Yoon and D. N. Gowda and C. Kim and C. D. Yoo},
@@ -864,7 +873,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-64]</span> Data driven grapheme-to-phoneme representations for a lexicon-free text-to-speech</p>
         <p class="pub-authors"><span class="first-author">A. Garg</span>, J. Kim, S. Khyalia, <span class="pi-author">C. Kim</span>, and D. Gowda</p>
         <p class="pub-venue"><em>ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2024, pp. 11091&ndash;11095. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp48485.2024.10446275">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp48485.2024.10446275</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp48485.2024.10446275">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp48485.2024.10446275">DOI: 10.1109/icassp48485.2024.10446275</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{garg2024data,
   title     = {Data Driven Grapheme-to-Phoneme Representations for a Lexicon-Free Text-to-Speech},
   author    = {Garg, Abhinav and Kim, Jiyeon and Khyalia, Sushil and Kim, Chanwoo and Gowda, Dhananjaya},
@@ -885,7 +894,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-63]</span> Adamer-ctc: Connectionist temporal classification with adaptive maximum entropy regularization for automatic speech recognition</p>
         <p class="pub-authors"><span class="first-author">S. Eom</span>, E. Yoon, H. S. Yoon, <span class="pi-author">C. Kim</span>, M. Hasegawa-Johnson, and C. D. Yoo</p>
         <p class="pub-venue"><em>ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2024, pp. 12707&ndash;12711. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp48485.2024.10446721">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp48485.2024.10446721</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp48485.2024.10446721">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp48485.2024.10446721">DOI: 10.1109/icassp48485.2024.10446721</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{eom2024adamer,
   title     = {AdaMER-CTC: Connectionist Temporal Classification with Adaptive Maximum Entropy Regularization for Automatic Speech Recognition},
   author    = {Eom, SooHwan and Yoon, Eunseop and Yoon, Hee Suk and Kim, Chanwoo and Hasegawa-Johnson, Mark and Yoo, Chang D.},
@@ -911,7 +920,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. INTERSPEECH, 2023.
         <span class="kiise">한국정보과학회 우수학술대회</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2023-1128">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2023-1128</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2023-1128">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2023-1128">DOI: 10.21437/interspeech.2023-1128</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{lee2023hierarchical,
   title     = {Hierarchical Timbre-Cadence Speaker Encoder for Zero-shot Speech Synthesis},
   author    = {Lee, Joun Yeop and Bae, Jae-Sung and Mun, Seongkyu and Lee, Jihwan and Lee, Ji-Hyun and Cho, Hoon-Young and Kim, Chanwoo},
@@ -934,7 +943,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-venue">Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2023.
         <span class="kiise">한국정보과학회 우수학술대회</span>
         </p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp49357.2023.10096854">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp49357.2023.10096854</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp49357.2023.10096854">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp49357.2023.10096854">DOI: 10.1109/icassp49357.2023.10096854</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kumar2023self,
   title     = {Self-Supervised Accent Learning for Under-Resourced Accents Using Native Language Data},
   author    = {Kumar, Mehul and Kim, Jiyeon and Gowda, Dhananjaya and Garg, Abhinav and Kim, Chanwoo},
@@ -955,7 +964,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-60]</span> Mitigating the exposure bias in sentence-level grapheme-to-phoneme (g2p) transduction</p>
         <p class="pub-authors"><span class="first-author">E. Yoon</span>, H. S. Yoon, D. Gowda, S. Eom, D. Kim, J. Harvill, H. Gao, M. Hasegawa-Johnson, <span class="pi-author">C. Kim</span>, and C. D. Yoo</p>
         <p class="pub-venue"><em>Proc. Interspeech 2023</em>, 2023 (accepted). <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2023-2336">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2023-2336</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2023-2336">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2023-2336">DOI: 10.21437/interspeech.2023-2336</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{yoon2023mitigating,
   title     = {Mitigating the Exposure Bias in Sentence-Level Grapheme-to-Phoneme (G2P) Transduction},
   author    = {Yoon, Eunseop and Yoon, Hee Suk and Gowda, Dhananjaya and Eom, SooHwan and Kim, Daehyeok and Harvill, John and Gao, Heting and Hasegawa-Johnson, Mark and Kim, Chanwoo and Yoo, Chang D.},
@@ -976,7 +985,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-59]</span> Counterfactual two-stage debiasing for video corpus moment retrieval</p>
         <p class="pub-authors"><span class="first-author">S. Yoon</span>, J. W. Hong, S. Eom, H. S. Yoon, E. Yoon, D. Kim, J. Kim, <span class="pi-author">C. Kim</span>, and C. D. Yoo</p>
         <p class="pub-venue"><em>ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2023, pp. 1&ndash;5. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp49357.2023.10095182">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp49357.2023.10095182</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp49357.2023.10095182">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp49357.2023.10095182">DOI: 10.1109/icassp49357.2023.10095182</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{yoon2023counterfactual,
   title     = {Counterfactual Two-Stage Debiasing For Video Corpus Moment Retrieval},
   author    = {Yoon, Sunjae and Hong, Ji Woo and Eom, Soohwan and Yoon, Hee Suk and Yoon, Eunseop and Kim, Daehyeok and Kim, Junyeong and Kim, Chanwoo and Yoo, Chang D.},
@@ -1000,7 +1009,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-58]</span> Conformer-Based on-Device Streaming Speech Recognition with KD Compression and Two-Pass Architecture</p>
         <p class="pub-authors"><span class="first-author">Jinhwan Park</span>, Sichen Jin, Junmo Park, Sungsoo Kim, Dhairya Sandhyana, Changheon Lee, Myoungji Han, Jungin Lee, Seokyeong Jung, Changwoo Han, and <span class="pi-author">Chanwoo Kim</span><sup>*</sup></p>
         <p class="pub-venue">Proc. IEEE Spoken Language Technology Workshop (SLT), 2022.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/slt54892.2023.10023291">Paper</a> <span class="pub-doi">DOI: 10.1109/slt54892.2023.10023291</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/slt54892.2023.10023291">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/slt54892.2023.10023291">DOI: 10.1109/slt54892.2023.10023291</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{park2023conformer,
   title     = {Conformer-Based on-Device Streaming Speech Recognition with KD Compression and Two-Pass Architecture},
   author    = {Park, Jinhwan and Jin, Sichen and Park, Junmo and Kim, Sungsoo and Sandhyana, Dhairya and Lee, Changheon and Han, Myoungji and Lee, Jungin and Jung, Seokyeong and Han, Changwoo and Kim, Chanwoo},
@@ -1021,7 +1030,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-57]</span> Macro-Block Dropout for Improved Regularization in Training End-to-End Speech Recognition Models</p>
         <p class="pub-authors"><span class="first-author pi-author">Chanwoo Kim</span>, Sathish Indurti, Jinhwan Park, and Wonyong Sung</p>
         <p class="pub-venue">Proc. IEEE Spoken Language Technology Workshop (SLT), 2022.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/slt54892.2023.10023451">Paper</a> <span class="pub-doi">DOI: 10.1109/slt54892.2023.10023451</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/slt54892.2023.10023451">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/slt54892.2023.10023451">DOI: 10.1109/slt54892.2023.10023451</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2023macro,
   title     = {Macro-Block Dropout for Improved Regularization in Training End-to-End Speech Recognition Models},
   author    = {Kim, Chanwoo and Indurti, Sathish and Park, Jinhwan and Sung, Wonyong},
@@ -1042,7 +1051,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-56]</span> Cross-Modal Decision Regularization for Simultaneous Speech Translation</p>
         <p class="pub-authors"><span class="first-author">M. A. Zaidi</span>, B. Lee, S. Kim, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2022</em>, 2022, pp. 116&ndash;120. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2022-10617">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2022-10617</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2022-10617">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2022-10617">DOI: 10.21437/interspeech.2022-10617</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{zaidi2022cross,
   title     = {Cross-Modal Decision Regularization for Simultaneous Speech Translation},
   author    = {Zaidi, Mohd Abbas and Lee, Beomseok and Kim, Sangha and Kim, Chanwoo},
@@ -1063,7 +1072,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-55]</span> Prototypical speaker-interference loss for target voice separation using non-parallel audio samples</p>
         <p class="pub-authors"><span class="first-author">S. Mun</span>, D. Gowda, J. Lee, C. Han, D. Lee, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2022</em>, 2022, pp. 276&ndash;280. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2022-11236">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2022-11236</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2022-11236">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2022-11236">DOI: 10.21437/interspeech.2022-11236</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{mun2022prototypical,
   title     = {Prototypical speaker-interference loss for target voice separation using non-parallel audio samples},
   author    = {Mun, Seongkyu and Gowda, Dhananjaya and Lee, Jihwan and Han, Changwoo and Lee, Dokyun and Kim, Chanwoo},
@@ -1087,7 +1096,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-54]</span> Semi-supervised transfer learning for language expansion of end-to-end speech recognition models to low-resource languages</p>
         <p class="pub-authors"><span class="first-author">J. Kim</span>, M. Kumar, D. Gowda, A. Garg, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 984&ndash;988.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9688019">Paper</a> <span class="pub-doi">DOI: 10.1109/asru51503.2021.9688019</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9688019">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru51503.2021.9688019">DOI: 10.1109/asru51503.2021.9688019</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2021semi,
   title     = {Semi-Supervised Transfer Learning for Language Expansion of End-to-End Speech Recognition Models to Low-Resource Languages},
   author    = {Kim, Jiyeon and Kumar, Mehul and Gowda, Dhananjaya and Garg, Abhinav and Kim, Chanwoo},
@@ -1108,7 +1117,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-53]</span> A comparison of streaming models and data augmentation methods for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author">J. Kim</span>, M. Kumar, D. Gowda, A. Garg, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 989&ndash;995.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9688002">Paper</a> <span class="pub-doi">DOI: 10.1109/asru51503.2021.9688002</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9688002">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru51503.2021.9688002">DOI: 10.1109/asru51503.2021.9688002</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2021comparison,
   title     = {A Comparison of Streaming Models and Data Augmentation Methods for Robust Speech Recognition},
   author    = {Kim, Jiyeon and Kumar, Mehul and Gowda, Dhananjaya and Garg, Abhinav and Kim, Chanwoo},
@@ -1129,7 +1138,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-52]</span> Hitnet: Byte-to-bpe hierarchical transcription network for end-to-end speech recognition</p>
         <p class="pub-authors"><span class="first-author">D. Gowda</span>, A. Garg, J. Kim, M. Kumar, S. Singh, A. Gupta, A. Kumar, N. Dawalatabad, A. Maghan, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 395&ndash;402.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9687943">Paper</a> <span class="pub-doi">DOI: 10.1109/asru51503.2021.9687943</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9687943">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru51503.2021.9687943">DOI: 10.1109/asru51503.2021.9687943</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{gowda2021hitnet,
   title     = {HiTNet: Byte-to-BPE Hierarchical Transcription Network for End-to-End Speech Recognition},
   author    = {Gowda, Dhananjaya and Garg, Abhinav and Kim, Jiyeon and Kumar, Mehul and Singh, Sachin and Gupta, Ashutosh and Kumar, Ankur and Dawalatabad, Nauman and Maghan, Aman and Singh, Shatrughan and Kim, Chanwoo},
@@ -1150,7 +1159,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-51]</span> Two-pass end-to-end asr model compression</p>
         <p class="pub-authors"><span class="first-author">N. Dawalatabad</span>, T. Vatsal, A. Gupta, S. Kim, S. Singh, D. Gowda, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 403&ndash;410.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9688121">Paper</a> <span class="pub-doi">DOI: 10.1109/asru51503.2021.9688121</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9688121">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru51503.2021.9688121">DOI: 10.1109/asru51503.2021.9688121</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{dawalatabad2021two,
   title     = {Two-Pass End-to-End ASR Model Compression},
   author    = {Dawalatabad, Nauman and Vatsal, Tushar and Gupta, Ashutosh and Kim, Sungsoo and Singh, Shatrughan and Gowda, Dhananjaya and Kim, Chanwoo},
@@ -1171,7 +1180,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-50]</span> Comparative study of different tokenization strategies for streaming end-to-end asr</p>
         <p class="pub-authors"><span class="first-author">S. Singh</span>, A. Gupta, A. Maghan, D. Gowda, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 388&ndash;394.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9687921">Paper</a> <span class="pub-doi">DOI: 10.1109/asru51503.2021.9687921</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9687921">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru51503.2021.9687921">DOI: 10.1109/asru51503.2021.9687921</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{singh2021comparative,
   title     = {Comparative Study of Different Tokenization Strategies for Streaming End-to-End ASR},
   author    = {Singh, Sachin and Gupta, Ashutosh and Maghan, Aman and Gowda, Dhananjaya and Singh, Shatrughan and Kim, Chanwoo},
@@ -1192,7 +1201,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-49]</span> Voice to action: Spoken language understanding for memory-constrained systems</p>
         <p class="pub-authors"><span class="first-author">A. Gupta</span>, A. Jayasimha, A. Maghan, S. Singh, D. Gowda, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2021 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, 2021, pp. 473&ndash;479.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9688150">Paper</a> <span class="pub-doi">DOI: 10.1109/asru51503.2021.9688150</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru51503.2021.9688150">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru51503.2021.9688150">DOI: 10.1109/asru51503.2021.9688150</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{gupta2021voice,
   title     = {Voice to Action: Spoken Language Understanding for Memory-Constrained Systems},
   author    = {Gupta, Ashutosh and Jayasimha, Aditya and Maghan, Aman and Singh, Shatrughan and Gowda, Dhananjaya and Kim, Chanwoo},
@@ -1213,7 +1222,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-48]</span> Streaming end-to-end speech recognition with jointly trained neural feature enhancement</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, A. Garg, D. Gowda, S. Mun, and C. Han</p>
         <p class="pub-venue"><em>ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2021, pp. 6773&ndash;6777. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp39728.2021.9414117">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp39728.2021.9414117</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp39728.2021.9414117">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp39728.2021.9414117">DOI: 10.1109/icassp39728.2021.9414117</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2021streaming,
   title     = {Streaming End-to-End Speech Recognition with Jointly Trained Neural Feature Enhancement},
   author    = {Kim, Chanwoo and Garg, Abhinav and Gowda, Dhananjaya and Mun, Seongkyu and Han, Changwoo},
@@ -1234,7 +1243,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-47]</span> Neural utterance confidence measure for rnn-transducers and two pass models</p>
         <p class="pub-authors"><span class="first-author">A. Gupta</span>, A. Kumar, D. Gowda, K. Kim, S. Singh, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2021, pp. 6398&ndash;6402. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp39728.2021.9414467">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp39728.2021.9414467</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp39728.2021.9414467">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp39728.2021.9414467">DOI: 10.1109/icassp39728.2021.9414467</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{gupta2021neural,
   title     = {Neural Utterance Confidence Measure for RNN-Transducers and Two Pass Models},
   author    = {Gupta, Ashutosh and Kumar, Ankur and Gowda, Dhananjaya and Kim, Kwangyoun and Singh, Sachin and Singh, Shatrughan and Kim, Chanwoo},
@@ -1255,7 +1264,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-46]</span> Task aware multi-task learning for speech to text tasks</p>
         <p class="pub-authors"><span class="first-author">S. Indurthi</span>, M. A. Zaidi, N. Kumar Lakumarapu, B. Lee, H. Han, S. Ahn, S. Kim, <span class="pi-author">C. Kim</span>, and I. Hwang</p>
         <p class="pub-venue"><em>ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2021, pp. 7723&ndash;7727. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp39728.2021.9414703">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp39728.2021.9414703</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp39728.2021.9414703">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp39728.2021.9414703">DOI: 10.1109/icassp39728.2021.9414703</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{indurthi2021task,
   title     = {Task Aware Multi-Task Learning for Speech to Text Tasks},
   author    = {Indurthi, Sathish and Zaidi, Mohd Abbas and Kumar Lakumarapu, Nikhil and Lee, Beomseok and Han, Hyojung and Ahn, Seokchan and Kim, Sangha and Kim, Chanwoo and Hwang, Inchul},
@@ -1276,7 +1285,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-45]</span> Convolution-based attention model with positional encoding for streaming speech recognition on embedded devices</p>
         <p class="pub-authors"><span class="first-author">J. Park</span>, <span class="pi-author">C. Kim</span>, and W. Sung</p>
         <p class="pub-venue"><em>2021 IEEE Spoken Language Technology Workshop (SLT)</em>, 2021, pp. 30&ndash;37.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/slt48900.2021.9383583">Paper</a> <span class="pub-doi">DOI: 10.1109/slt48900.2021.9383583</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/slt48900.2021.9383583">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/slt48900.2021.9383583">DOI: 10.1109/slt48900.2021.9383583</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{park2021convolution,
   title     = {Convolution-Based Attention Model With Positional Encoding For Streaming Speech Recognition On Embedded Devices},
   author    = {Park, Jinhwan and Kim, Chanwoo and Sung, Wonyong},
@@ -1300,7 +1309,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-44]</span> A review of on-device fully neural end-to-end automatic speech recognition algorithms</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, D. Gowda, D. Lee, J. Kim, A. Kumar, S. Kim, A. Garg, and C. Han</p>
         <p class="pub-venue"><em>2020 54th Asilomar Conference on Signals, Systems, and Computers</em>, Nov. 2020.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/ieeeconf51394.2020.9443456">Paper</a> <span class="pub-doi">DOI: 10.1109/ieeeconf51394.2020.9443456</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/ieeeconf51394.2020.9443456">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/ieeeconf51394.2020.9443456">DOI: 10.1109/ieeeconf51394.2020.9443456</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2020review,
   title     = {A Review of On-Device Fully Neural End-to-End Automatic Speech Recognition Algorithms},
   author    = {Kim, Chanwoo and Gowda, Dhananjaya and Lee, Dongsoo and Kim, Jiyeon and Kumar, Ankur and Kim, Sungsoo and Garg, Abhinav and Han, Changwoo},
@@ -1321,7 +1330,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-43]</span> Streaming On-Device End-to-End ASR System for Privacy-Sensitive Voice-Typing</p>
         <p class="pub-authors"><span class="first-author">A. Garg</span>, G. P. Vadisetti, D. Gowda, S. Jin, A. Jayasimha, Y. Han, J. Kim, J. Park, K. Kim, S. Kim, Y. yoon Lee, K. Min, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2020</em>, 2020, pp. 3371&ndash;3375. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2020-3172">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2020-3172</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2020-3172">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2020-3172">DOI: 10.21437/interspeech.2020-3172</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{garg2020streaming,
   title     = {Streaming On-Device End-to-End ASR System for Privacy-Sensitive Voice-Typing},
   author    = {Garg, Abhinav and Vadisetti, Gowtham P. and Gowda, Dhananjaya and Jin, Sichen and Jayasimha, Aditya and Han, Youngho and Kim, Jiyeon and Park, Junmo and Kim, Kwangyoun and Kim, Sooyeon and Lee, Young-yoon and Min, Kyungbo and Kim, Chanwoo},
@@ -1342,7 +1351,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-42]</span> Hierarchical Multi-Stage Word-to-Grapheme Named Entity Corrector for Automatic Speech Recognition</p>
         <p class="pub-authors"><span class="first-author">A. Garg</span>, A. Gupta, D. Gowda, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2020</em>, 2020, pp. 1793&ndash;1797. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2020-3174">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2020-3174</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2020-3174">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2020-3174">DOI: 10.21437/interspeech.2020-3174</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{garg2020hierarchical,
   title     = {Hierarchical Multi-Stage Word-to-Grapheme Named Entity Corrector for Automatic Speech Recognition},
   author    = {Garg, Abhinav and Gupta, Ashutosh and Gowda, Dhananjaya and Singh, Shatrughan and Kim, Chanwoo},
@@ -1363,7 +1372,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-41]</span> Utterance confidence measure for end-to-end speech recognition with applications to distributed speech recognition scenarios</p>
         <p class="pub-authors"><span class="first-author">A. Kumar</span>, S. Singh, D. Gowda, A. Garg, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>INTERSPEECH-2020</em>, Oct. 2020. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2020-3216">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2020-3216</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2020-3216">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2020-3216">DOI: 10.21437/interspeech.2020-3216</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kumar2020utterance,
   title     = {Utterance Confidence Measure for End-to-End Speech Recognition with Applications to Distributed Speech Recognition Scenarios},
   author    = {Kumar, Ankur and Singh, Sachin and Gowda, Dhananjaya and Garg, Abhinav and Singh, Shatrughan and Kim, Chanwoo},
@@ -1384,7 +1393,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-40]</span> Utterance Invariant Training for Hybrid Two-Pass End-to-End Speech Recognition</p>
         <p class="pub-authors"><span class="first-author">D. Gowda</span>, A. Kumar, K. Kim, H. Yang, A. Garg, S. Singh, J. Kim, M. Kumar, S. Jin, S. Singh, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>Proc. Interspeech 2020</em>, 2020, pp. 2827&ndash;2831. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2020-3230">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2020-3230</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2020-3230">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2020-3230">DOI: 10.21437/interspeech.2020-3230</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{gowda2020utterance,
   title     = {Utterance Invariant Training for Hybrid Two-Pass End-to-End Speech Recognition},
   author    = {Gowda, Dhananjaya and Kumar, Ankur and Kim, Kwangyoun and Yang, Hejung and Garg, Abhinav and Singh, Sachin and Kim, Jiyeon and Kumar, Mehul and Jin, Sichen and Singh, Shatrughan and Kim, Chanwoo},
@@ -1405,7 +1414,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-39]</span> Small energy masking for improved neural network training for end-to-end speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Kim, and S. Indurthi</p>
         <p class="pub-venue"><em>2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, May 2020, pp. 7684&ndash;7688. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp40776.2020.9054382">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp40776.2020.9054382</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp40776.2020.9054382">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp40776.2020.9054382">DOI: 10.1109/icassp40776.2020.9054382</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2020small,
   title     = {Small Energy Masking for Improved Neural Network Training for End-To-End Speech Recognition},
   author    = {Kim, Chanwoo and Kim, Kwangyoun and Reddy Indurthi, Sathish},
@@ -1426,7 +1435,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-38]</span> End-end speech-to-text translation with modality agnostic meta-learning</p>
         <p class="pub-authors"><span class="first-author">S. Indurthi</span>, H. Han, N. K. Lakumarapu, B. Lee, I. Chung, S. Kim, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, May 2020, pp. 7904&ndash;7908. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp40776.2020.9054759">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp40776.2020.9054759</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp40776.2020.9054759">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp40776.2020.9054759">DOI: 10.1109/icassp40776.2020.9054759</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{indurthi2020end,
   title     = {End-end Speech-to-Text Translation with Modality Agnostic Meta-Learning},
   author    = {Indurthi, Sathish and Han, Houjeung and Lakumarapu, Nikhil Kumar and Lee, Beomseok and Chung, Insoo and Kim, Sangha and Kim, Chanwoo},
@@ -1450,7 +1459,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-37]</span> Power-law nonlinearity with maximally uniform distribution criterion for improved neural network training in automatic speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, M. Kumar, K. Kim, and D. Gowda</p>
         <p class="pub-venue"><em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 988&ndash;995.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru46091.2019.9003973">Paper</a> <span class="pub-doi">DOI: 10.1109/asru46091.2019.9003973</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru46091.2019.9003973">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru46091.2019.9003973">DOI: 10.1109/asru46091.2019.9003973</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2019power,
   title     = {Power-Law Nonlinearity with Maximally Uniform Distribution Criterion for Improved Neural Network Training in Automatic Speech Recognition},
   author    = {Kim, Chanwoo and Kumar, Mehul and Kim, Kwangyoun and Gowda, Dhananjaya},
@@ -1471,7 +1480,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-36]</span> End-to-end training of a large vocabulary end-to-end speech recognition system</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, S. Kim, K. Kim, M. Kumar, J. Kim, K. Lee, C. Han, A. Garg, E. Kim, M. Shin, S. Singh, L. Heck, and D. Gowda</p>
         <p class="pub-venue"><em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 562&ndash;569.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru46091.2019.9003976">Paper</a> <span class="pub-doi">DOI: 10.1109/asru46091.2019.9003976</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru46091.2019.9003976">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru46091.2019.9003976">DOI: 10.1109/asru46091.2019.9003976</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2019end,
   title     = {End-to-End Training of a Large Vocabulary End-to-End Speech Recognition System},
   author    = {Kim, Chanwoo and Kim, Sungsoo and Kim, Kwangyoun and Kumar, Mehul and Kim, Jiyeon and Lee, Kyungmin and Han, Changwoo and Garg, Abhinav and Kim, Eunhyang and Shin, Minkyoo and Singh, Shatrughan and Heck, Larry and Gowda, Dhananjaya},
@@ -1492,7 +1501,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-35]</span> Improved multi-stage training of online attention-based encoder-decoder models</p>
         <p class="pub-authors"><span class="first-author">A. Garg</span>, D. Gowda, A. Kumar, K. Kim, M. Kumar, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 70&ndash;77.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru46091.2019.9003936">Paper</a> <span class="pub-doi">DOI: 10.1109/asru46091.2019.9003936</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru46091.2019.9003936">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru46091.2019.9003936">DOI: 10.1109/asru46091.2019.9003936</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{garg2019improved,
   title     = {Improved Multi-Stage Training of Online Attention-Based Encoder-Decoder Models},
   author    = {Garg, Abhinav and Gowda, Dhananjaya and Kumar, Ankur and Kim, Kwangyoun and Kumar, Mehul and Kim, Chanwoo},
@@ -1513,7 +1522,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-34]</span> Attention based on-device streaming speech recognition with large speech corpus</p>
         <p class="pub-authors"><span class="first-author">K. Kim</span>, K. Lee, D. Gowda, J. Park, S. Kim, S. Jin, Y.-Y. Lee, J. Yeo, D. Kim, S. Jung, J. Lee, M. Han, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2019, pp. 956&ndash;963.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru46091.2019.9004027">Paper</a> <span class="pub-doi">DOI: 10.1109/asru46091.2019.9004027</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru46091.2019.9004027">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru46091.2019.9004027">DOI: 10.1109/asru46091.2019.9004027</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2019attention,
   title     = {Attention Based On-Device Streaming Speech Recognition with Large Speech Corpus},
   author    = {Kim, Kwangyoun and Lee, Kyungmin and Gowda, Dhananjaya and Park, Junmo and Kim, Sungsoo and Jin, Sichen and Lee, Young-Yoon and Yeo, Jinsu and Kim, Daehyun and Jung, Seokyeong and Lee, Jungin and Han, Myoungji and Kim, Chanwoo},
@@ -1534,7 +1543,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-33]</span> Improved vocal tract length perturbation for a state-of-the-art end-to-end speech recognition system</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, M. Shin, A. Garg, and D. Gowda</p>
         <p class="pub-venue"><em>INTERSPEECH-2019</em>, Graz, Austria, Sept. 2019, pp. 739&ndash;743. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2019-3227">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2019-3227</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2019-3227">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2019-3227">DOI: 10.21437/interspeech.2019-3227</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2019improved,
   title     = {Improved Vocal Tract Length Perturbation for a State-of-the-Art End-to-End Speech Recognition System},
   author    = {Kim, Chanwoo and Shin, Minkyu and Garg, Abhinav and Gowda, Dhananjaya},
@@ -1555,7 +1564,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-32]</span> Multi-task multi-resolution char-to-bpe cross-attention decoder for end-to-end speech recognition</p>
         <p class="pub-authors"><span class="first-author">D. Gowda</span>, A. Garg, K. Kim, M. Kumar, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>INTERSPEECH-2019</em>, Graz, Austria, Sept. 2019, pp. 2783&ndash;2787. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2019-3216">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2019-3216</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2019-3216">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2019-3216">DOI: 10.21437/interspeech.2019-3216</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{gowda2019multi,
   title     = {Multi-Task Multi-Resolution Char-to-BPE Cross-Attention Decoder for End-to-End Speech Recognition},
   author    = {Gowda, Dhananjaya and Garg, Abhinav and Kim, Kwangyoun and Kumar, Mehul and Kim, Chanwoo},
@@ -1576,7 +1585,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-31]</span> Robust recognition of reverberant and noisy speech using coherence-based processing</p>
         <p class="pub-authors"><span class="first-author">A. Menon</span>, <span class="pi-author">C. Kim</span>, and R. M. Stern</p>
         <p class="pub-venue"><em>ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, May 2019, pp. 6775&ndash;6779. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2019.8682581">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp.2019.8682581</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2019.8682581">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp.2019.8682581">DOI: 10.1109/icassp.2019.8682581</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{menon2019robust,
   title     = {Robust Recognition of Reverberant and Noisy Speech Using Coherence-based Processing},
   author    = {Menon, Anjali and Kim, Chanwoo and Stern, Richard M.},
@@ -1600,7 +1609,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-30]</span> Efficient implementation of the room simulator for training deep neural network acoustic models</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, E. Variani, A. Narayanan, and M. Bacchiani</p>
         <p class="pub-venue"><em>INTERSPEECH-2018</em>, Sept 2018, pp. 3028&ndash;3032. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2018-2566">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2018-2566</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2018-2566">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2018-2566">DOI: 10.21437/interspeech.2018-2566</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2018efficient,
   title     = {Efficient Implementation of the Room Simulator for Training Deep Neural Network Acoustic Models},
   author    = {Kim, Chanwoo and Variani, Ehsan and Narayanan, Arun and Bacchiani, Michiel},
@@ -1621,7 +1630,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-29]</span> A comparative study of spatial speech separation techniques to improve speech recognition</p>
         <p class="pub-authors"><span class="first-author">X. Zhou</span>, C. Kwan, B. Ayhan, <span class="pi-author">C. Kim</span>, K. Kumar, and R. Stern</p>
         <p class="pub-venue"><em>International Symposium on Neural Networks</em>, June 2018, pp. 494&ndash;502.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1007/978-3-319-92537-0_57">Paper</a> <span class="pub-doi">DOI: 10.1007/978-3-319-92537-0_57</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1007/978-3-319-92537-0_57">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1007/978-3-319-92537-0_57">DOI: 10.1007/978-3-319-92537-0_57</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inbook{zhou2018comparative,
   title     = {A Comparative Study of Spatial Speech Separation Techniques to Improve Speech Recognition},
   author    = {Zhou, Xinhui and Kwan, Chiman and Ayhan, Bulent and Kim, Chanwoo and Kumar, K. and Stern, Richard},
@@ -1641,7 +1650,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-28]</span> Spectral distortion model for training phase-sensitive deep-neural networks for far-field speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, T. Sainath, A. Narayanan, A. Misra, R. Nongpiur, and M. Bacchiani</p>
         <p class="pub-venue"><em>2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, April 2018, pp. 5729&ndash;5733. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2018.8462223">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp.2018.8462223</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2018.8462223">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp.2018.8462223">DOI: 10.1109/icassp.2018.8462223</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2018spectral,
   title     = {Spectral Distortion Model for Training Phase-Sensitive Deep-Neural Networks for Far-Field Speech Recognition},
   author    = {Kim, Chanwoo and Sainath, Tara and Narayanan, Arun and Misra, Ananya and Nongpiur, Rajeev and Bacchiani, Michiel},
@@ -1662,7 +1671,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-27]</span> Sound source separation using phase difference and reliable mask selection selection</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, A. Menon, M. Bacchiani, and R. Stern</p>
         <p class="pub-venue"><em>2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, April 2018, pp. 5559&ndash;5563. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2018.8462269">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp.2018.8462269</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2018.8462269">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp.2018.8462269">DOI: 10.1109/icassp.2018.8462269</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2018sound,
   title     = {Sound Source Separation Using Phase Difference and Reliable Mask Selection Selection},
   author    = {Kim, Chanwoo and Menon, Anjali and Bacchiani, Michiel and Stern, Richard},
@@ -1686,7 +1695,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no j">[J-6]</span> Multichannel signal processing with deep neural networks for automatic speech recognition</p>
         <p class="pub-authors"><span class="first-author">T. Sainath</span>, R. J. Weiss, K. W. Wilson, B. Li, A. Narayanan, E. Variani, M. Bacchiani, I. Shafran, A. Senior, K. Chin, A. Misra, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>IEEE/ACM Trans. Audio, Speech, Lang. Process.</em>, Feb. 2017.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/taslp.2017.2672401">Paper</a> <span class="pub-doi">DOI: 10.1109/taslp.2017.2672401</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/taslp.2017.2672401">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/taslp.2017.2672401">DOI: 10.1109/taslp.2017.2672401</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{sainath2017multichannel,
   title     = {Multichannel Signal Processing With Deep Neural Networks for Automatic Speech Recognition},
   author    = {Sainath, Tara N. and Weiss, Ron J. and Wilson, Kevin W. and Li, Bo and Narayanan, Arun and Variani, Ehsan and Bacchiani, Michiel and Shafran, Izhak and Senior, Andrew and Chin, Kean and Misra, Ananya and Kim, Chanwoo},
@@ -1709,7 +1718,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no b">[B-1]</span> Raw Multichannel Processing Using Deep Neural Networks</p>
         <p class="pub-authors"><span class="first-author">T. Sainath</span>, R. J. Weiss, K. W. Wilson, B. Li, A. Narayanan, E. Variani, M. Bacchiani, I. Shafran, A. Senior, K. Chin, A. Misra, and <span class="pi-author">C. Kim</span></p>
         <p class="pub-venue"><em>New Era for Robust Speech Recognition: Exploiting Deep Learning</em>, S. Watanabe, M. Delcroix, F. Metze, and J. R. Hershey, Eds. Springer, Oct. 2017.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1007/978-3-319-64680-0_5">Paper</a> <span class="pub-doi">DOI: 10.1007/978-3-319-64680-0_5</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1007/978-3-319-64680-0_5">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1007/978-3-319-64680-0_5">DOI: 10.1007/978-3-319-64680-0_5</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@incollection{sainath2017raw,
   title     = {Raw Multichannel Processing Using Deep Neural Networks},
   author    = {Sainath, Tara N. and Weiss, Ron J. and Wilson, Kevin W. and Narayanan, Arun and Bacchiani, Michiel and Li, Bo and Variani, Ehsan and Shafran, Izhak and Senior, Andrew and Chin, Kean and Misra, Ananya and Kim, Chanwoo},
@@ -1729,7 +1738,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-26]</span> Binaural processing for robust recognition of degraded speech</p>
         <p class="pub-authors"><span class="first-author">A. Menon</span>, <span class="pi-author">C. Kim</span>, U. Kurokawa, and R. M. Stern</p>
         <p class="pub-venue"><em>2017 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec 2017, pp. 24&ndash;31.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru.2017.8268912">Paper</a> <span class="pub-doi">DOI: 10.1109/asru.2017.8268912</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru.2017.8268912">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru.2017.8268912">DOI: 10.1109/asru.2017.8268912</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{menon2017binaural,
   title     = {Binaural processing for robust recognition of degraded speech},
   author    = {Menon, Anjali and Kim, Chanwoo and Kurokawa, Umpei and Stern, Richard M.},
@@ -1750,7 +1759,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-25]</span> Generation of simulated utterances in virtual rooms to train deep-neural networks for far-field speech recognition in Google Home</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, A. Misra, K.K. Chin, T. Hughes, A. Narayanan, T. Sainath, and M. Bacchiani</p>
         <p class="pub-venue"><em>INTERSPEECH-2017</em>, Aug. 2017, pp. 379&ndash;383. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2017-1510">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2017-1510</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2017-1510">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2017-1510">DOI: 10.21437/interspeech.2017-1510</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2017generation,
   title     = {Generation of Large-Scale Simulated Utterances in Virtual Rooms to Train Deep-Neural Networks for Far-Field Speech Recognition in Google Home},
   author    = {Kim, Chanwoo and Misra, Ananya and Chin, Kean and Hughes, Thad and Narayanan, Arun and Sainath, Tara N. and Bacchiani, Michiel},
@@ -1771,7 +1780,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-24]</span> Acoustic modeling for Google Home</p>
         <p class="pub-authors"><span class="first-author">B. Li</span>, T. Sainath, A. Narayanan, J. Caroselli, M. Bacchiani, A. Misra, I. Shafran, H. Sak, G. Pundak, K. Chin, K-C Sim, R. Weiss, K. Wilson, E. Variani, <span class="pi-author">C. Kim</span>, O. Siohan, M. Weintraub, E. McDermott, R. Rose, and M. Shannon</p>
         <p class="pub-venue"><em>INTERSPEECH-2017</em>, Aug. 2017, pp. 399&ndash;403. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2017-234">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2017-234</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2017-234">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2017-234">DOI: 10.21437/interspeech.2017-234</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{li2017acoustic,
   title     = {Acoustic Modeling for Google Home},
   author    = {Li, Bo and Sainath, Tara N. and Narayanan, Arun and Caroselli, Joe and Bacchiani, Michiel and Misra, Ananya and Shafran, Izhak and Sak, Haşim and Pundak, Golan and Chin, Kean and Sim, Khe Chai and Weiss, Ron J. and Wilson, Kevin W. and Variani, Ehsan and Kim, Chanwoo and Siohan, Olivier and Weintraub, Mitchel and McDermott, Erik and Rose, Richard and Shannon, Matt},
@@ -1792,7 +1801,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-23]</span> Robust Speech Recognition Based on Binaural Auditory Processing</p>
         <p class="pub-authors"><span class="first-author">A. Menon</span>, <span class="pi-author">C. Kim</span>, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2017</em>, Aug. 2017, pp. 3872&ndash;3876. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2017-1665">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2017-1665</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2017-1665">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2017-1665">DOI: 10.21437/interspeech.2017-1665</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{menon2017robust,
   title     = {Robust Speech Recognition Based on Binaural Auditory Processing},
   author    = {Menon, Anjali and Kim, Chanwoo and Stern, Richard M.},
@@ -1816,7 +1825,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no j">[J-5]</span> Power-normalized cepstral coefficients (PNCC) for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE/ACM Trans. Audio, Speech, Lang. Process.</em>, pp. 1315&ndash;1329, July 2016, <span class="award">(IEEE Signal Processing Society (SPS) Best Paper Award - 2019)</span>.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/taslp.2016.2545928">Paper</a> <span class="pub-doi">DOI: 10.1109/taslp.2016.2545928</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/taslp.2016.2545928">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/taslp.2016.2545928">DOI: 10.1109/taslp.2016.2545928</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{kim2016power,
   title     = {Power-Normalized Cepstral Coefficients (PNCC) for Robust Speech Recognition},
   author    = {Kim, Chanwoo and Stern, Richard M.},
@@ -1839,7 +1848,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no j">[J-4]</span> A Subband-Based Stationary-Component Suppression Method Using Harmonics and Power Ratio for Reverberant Speech Recognition</p>
         <p class="pub-authors"><span class="first-author">B. Cho</span>, H. Kwon, J-W. Cho, <span class="pi-author">C. Kim</span>, R. M. Stern, and H. Park</p>
         <p class="pub-venue"><em>IEEE Signal Process. Lett.</em>, pp. 780&ndash;784, June 2016.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/lsp.2016.2554888">Paper</a> <span class="pub-doi">DOI: 10.1109/lsp.2016.2554888</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/lsp.2016.2554888">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/lsp.2016.2554888">DOI: 10.1109/lsp.2016.2554888</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{cho2016subband,
   title     = {A Subband-Based Stationary-Component Suppression Method Using Harmonics and Power Ratio for Reverberant Speech Recognition},
   author    = {Cho, Byung Joon and Kwon, Haeyong and Cho, Ji-Won and Kim, Chanwoo and Stern, Richard M. and Park, Hyung-Min},
@@ -1883,7 +1892,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-21]</span> Sound source separation algorithm using phase difference and angle distribution modeling near the target</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and K. Chin</p>
         <p class="pub-venue"><em>INTERSPEECH-2015</em>, Sept. 2015, pp. 751&ndash;755. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2015-250">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2015-250</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2015-250">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2015-250">DOI: 10.21437/interspeech.2015-250</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2015sound,
   title     = {Sound source separation algorithm using phase difference and angle distribution modeling near the target},
   author    = {Kim, Chanwoo and Chin, Kean K.},
@@ -1907,7 +1916,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-20]</span> Robust speech recognition using temporal masking and thresholding algorithm</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Chin, M. Bacchiani, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2014</em>, Sept. 2014, pp. 2734&ndash;2738. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2014-157">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2014-157</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2014-157">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2014-157">DOI: 10.21437/interspeech.2014-157</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2014robust,
   title     = {Robust speech recognition using temporal masking and thresholding algorithm},
   author    = {Kim, Chanwoo and Chin, Kean K. and Bacchiani, Michiel and Stern, Richard M.},
@@ -1928,7 +1937,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-19]</span> Robust speech recognition in reverberant environments using subband-based steady-state monaural and binaural suppression</p>
         <p class="pub-authors"><span class="first-author">H. Park</span>, M. Maciejewski, <span class="pi-author">C. Kim</span>, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2014</em>, Sept. 2014, pp. 2715&ndash;2718. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2014-153">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2014-153</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2014-153">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2014-153">DOI: 10.21437/interspeech.2014-153</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{park2014robust,
   title     = {Robust speech recognition in reverberant environments using subband-based steady-state monaural and binaural suppression},
   author    = {Park, Hyung-Min and Maciejewski, Matthew and Kim, Chanwoo and Stern, Richard M.},
@@ -1952,7 +1961,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-18]</span> Two-microphone source separation algorithm based on statistical modeling of angle distributions</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, C. Khawand, and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, March 2012, pp. 4629&ndash;4632. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2012.6288950">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp.2012.6288950</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2012.6288950">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp.2012.6288950">DOI: 10.1109/icassp.2012.6288950</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2012two,
   title     = {Two-microphone source separation algorithm based on statistical modeling of angle distributions},
   author    = {Kim, Chanwoo and Khawand, Charbel and Stern, Richard M.},
@@ -1973,7 +1982,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-17]</span> Power-normalized cepstral coefficients (PNCC) for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, March 2012, pp. 4101&ndash;4104, <span class="award">(17th Samsung Humantech Thesis Bronze Prize)</span>. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2012.6288820">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp.2012.6288820</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2012.6288820">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp.2012.6288820">DOI: 10.1109/icassp.2012.6288820</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2012power,
   title     = {Power-Normalized Cepstral Coefficients (PNCC) for robust speech recognition},
   author    = {Kim, Chanwoo and Stern, Richard M.},
@@ -1997,7 +2006,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-16]</span> Delta-spectral cepstral coefficients for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author">K. Kumar</span>, <span class="pi-author">C. Kim</span>, and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, May 2011, pp. 4784&ndash;4787. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2011.5947425">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp.2011.5947425</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2011.5947425">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp.2011.5947425">DOI: 10.1109/icassp.2011.5947425</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kumar2011delta,
   title     = {Delta-spectral cepstral coefficients for robust speech recognition},
   author    = {Kumar, Kshitiz and Kim, Chanwoo and Stern, Richard M.},
@@ -2018,7 +2027,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-15]</span> Binaural sound source separation motivated by auditory processing</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Kumar, and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, May 2011, pp. 5072&ndash;5075. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2011.5947497">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp.2011.5947497</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2011.5947497">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp.2011.5947497">DOI: 10.1109/icassp.2011.5947497</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2011binaural,
   title     = {Binaural sound source separation motivated by auditory processing},
   author    = {Kim, Chanwoo and Kumar, Kshitiz and Stern, Richard M.},
@@ -2042,7 +2051,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-14]</span> Feature extraction for robust speech recognition based on maximizing the sharpness of the power distribution and on power flooring</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)</em>, March 2010, pp. 4574&ndash;4577. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2010.5495570">Paper</a> <span class="pub-doi">DOI: 10.1109/icassp.2010.5495570</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icassp.2010.5495570">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icassp.2010.5495570">DOI: 10.1109/icassp.2010.5495570</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2010feature,
   title     = {Feature extraction for robust speech recognition based on maximizing the sharpness of the power distribution and on power flooring},
   author    = {Kim, Chanwoo and Stern, Richard M.},
@@ -2062,7 +2071,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-13]</span> Nonlinear enhancement of onset for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2010</em>, Sept. 2010, pp. 2058&ndash;2061. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2010-581">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2010-581</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2010-581">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2010-581">DOI: 10.21437/interspeech.2010-581</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2010nonlinear,
   title     = {Nonlinear enhancement of onset for robust speech recognition},
   author    = {Kim, Chanwoo and Stern, Richard M.},
@@ -2083,7 +2092,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-12]</span> Automatic selection of thresholds for signal separation algorithms based on interaural delay</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Eom, J. Lee, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2010</em>, Sept. 2010, pp. 729&ndash;732. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2010-271">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2010-271</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2010-271">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2010-271">DOI: 10.21437/interspeech.2010-271</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2010automatic,
   title     = {Automatic selection of thresholds for signal separation algorithms based on interaural delay},
   author    = {Kim, Chanwoo and Stern, Richard M. and Eom, Kiwan and Lee, Jaewon},
@@ -2107,7 +2116,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-11]</span> Robust speech recognition using small power boosting algorithm</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Kumar and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2009, pp. 243&ndash;248, <span class="award">(16th Samsung Humantech Thesis Honour Prize)</span>.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru.2009.5373230">Paper</a> <span class="pub-doi">DOI: 10.1109/asru.2009.5373230</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru.2009.5373230">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru.2009.5373230">DOI: 10.1109/asru.2009.5373230</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2009robust,
   title     = {Robust speech recognition using a Small Power Boosting algorithm},
   author    = {Kim, Chanwoo and Kumar, Kshitiz and Stern, Richard M.},
@@ -2128,7 +2137,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-10]</span> Power function-based power distribution normalization algorithm for robust speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)</em>, Dec. 2009, pp. 188&ndash;193.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru.2009.5373233">Paper</a> <span class="pub-doi">DOI: 10.1109/asru.2009.5373233</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/asru.2009.5373233">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/asru.2009.5373233">DOI: 10.1109/asru.2009.5373233</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2009power,
   title     = {Power function-based power distribution normalization algorithm for robust speech recognition},
   author    = {Kim, Chanwoo and Stern, Richard M.},
@@ -2149,7 +2158,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-9]</span> Feature extraction for robust speech recognition using a power-law nonlinearity and power-bias subtraction</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2009</em>, Sept. 2009, pp. 28&ndash;31. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2009-5">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2009-5</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2009-5">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2009-5">DOI: 10.21437/interspeech.2009-5</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2009feature,
   title     = {Feature extraction for robust speech recognition using a power-law nonlinearity and power-bias subtraction},
   author    = {Kim, Chanwoo and Stern, Richard M.},
@@ -2170,7 +2179,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-8]</span> Signal separation for robust speech recognition based on phase difference information obtained in the frequency domain</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Kumar, B. Raj, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2009</em>, Sept. 2009, pp. 2495&ndash;2498. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2009-372">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2009-372</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2009-372">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2009-372">DOI: 10.21437/interspeech.2009-372</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2009signal,
   title     = {Signal separation for robust speech recognition based on phase difference information obtained in the frequency domain},
   author    = {Kim, Chanwoo and Kumar, Kshitiz and Raj, Bhiksha and Stern, Richard M.},
@@ -2194,7 +2203,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-7]</span> Robust signal-to-noise ratio estimation based on waveform amplitude distribution analysis</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2008</em>, Sept. 2008, pp. 2598&ndash;2601. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2008-644">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2008-644</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2008-644">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2008-644">DOI: 10.21437/interspeech.2008-644</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2008robust,
   title     = {Robust signal-to-noise ratio estimation based on waveform amplitude distribution analysis},
   author    = {Kim, Chanwoo and Stern, Richard M.},
@@ -2215,7 +2224,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-6]</span> Binaural and multiple-microphone signal processing motivated by auditory perception</p>
         <p class="pub-authors"><span class="first-author">R. M. Stern</span>, E. Gouvea, <span class="pi-author">C. Kim</span>, K. Kumar, and H.-M. Park</p>
         <p class="pub-venue"><em>Hands-Free Speech Communication and Microphone Arrays (HSCMA)</em>, May. 2008, pp. 98&ndash;103.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/hscma.2008.4538697">Paper</a> <span class="pub-doi">DOI: 10.1109/hscma.2008.4538697</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/hscma.2008.4538697">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/hscma.2008.4538697">DOI: 10.1109/hscma.2008.4538697</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{stern2008binaural,
   title     = {Binaural and Multiple-Microphone Signal Processing Motivated by Auditory Perception},
   author    = {Stern, Richard M. and Gouvea, Evandro and Kim, Chanwoo and Kumar, Kshitiz and Park, Hyung-Min},
@@ -2239,7 +2248,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no j">[J-3]</span> A robust formant extraction algorithm combining spectral peak-picking and roots polishing</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Seo, and W. Sung</p>
         <p class="pub-venue"><em>Eurasip Journ. on Applied Signal Processing</em>, vol. 2006, pp. Article ID 67960, 16 pages, 2006.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1155/asp/2006/67960">Paper</a> <span class="pub-doi">DOI: 10.1155/asp/2006/67960</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1155/asp/2006/67960">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1155/asp/2006/67960">DOI: 10.1155/asp/2006/67960</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{kim2006robust,
   title     = {A Robust Formant Extraction Algorithm Combining Spectral Peak Picking and Root Polishing},
   author    = {Kim, Chanwoo and Seo, Kwang-deok and Sung, Wonyong},
@@ -2261,7 +2270,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no j">[J-2]</span> Efficient media synchronization method for video telephony system</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Seo, and W. Sung</p>
         <p class="pub-venue"><em>IEICE Trans. Information and Systems</em>, vol. E89-D, no. 6, pp. 1901&ndash;1905, June 2006.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1093/ietisy/e89-d.6.1901">Paper</a> <span class="pub-doi">DOI: 10.1093/ietisy/e89-d.6.1901</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1093/ietisy/e89-d.6.1901">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1093/ietisy/e89-d.6.1901">DOI: 10.1093/ietisy/e89-d.6.1901</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{kim2006efficient,
   title     = {Efficient Media Synchronization Method for Video Telephony System},
   author    = {KIM, C.},
@@ -2284,7 +2293,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-5]</span> Physiologically-motivated synchrony-based processing for robust automatic speech recognition</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, Y.-H. Chiu, and R. M. Stern</p>
         <p class="pub-venue"><em>INTERSPEECH-2006</em>, Sept. 2006, pp. 1975&ndash;1978. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2006-424">Paper</a> <span class="pub-doi">DOI: 10.21437/interspeech.2006-424</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/interspeech.2006-424">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/interspeech.2006-424">DOI: 10.21437/interspeech.2006-424</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2006physiologically,
   title     = {Physiologically-motivated synchrony-based processing for robust automatic speech recognition},
   author    = {Kim, Chanwoo and Chiu, Yu-Hsiang and Stern, Richard M.},
@@ -2305,7 +2314,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-4]</span> Efficient audio/video synchronization method for video telephony system in consumer cellular phones</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span>, K. Seo, W. Sung, and S. Jung</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Consumer Electronics</em>, Jan. 2006, pp. 137&ndash;138.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icce.2006.1598348">Paper</a> <span class="pub-doi">DOI: 10.1109/icce.2006.1598348</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/icce.2006.1598348">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/icce.2006.1598348">DOI: 10.1109/icce.2006.1598348</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kimefficient,
   title     = {Efficient Audio/Video Synchronization Method for Video Telephony System in Consumer Cellular Phones},
   author    = {Chanwoo Kim and Kwang-deok Seo and Wonyong Sung and Soon-heung Jung},
@@ -2327,7 +2336,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no j">[J-1]</span> Robust DTW-based recognition algorithm for hand-held consumer devices</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and K. Seo</p>
         <p class="pub-venue"><em>IEEE Trans. Consumer Electronics</em>, vol. 51, no. 2, pp. 699&ndash;709, May 2005.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/tce.2005.1468022">Paper</a> <span class="pub-doi">DOI: 10.1109/tce.2005.1468022</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/tce.2005.1468022">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/tce.2005.1468022">DOI: 10.1109/tce.2005.1468022</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{kim2005robust,
   title     = {Robust DTW-based recognition algorithm for hand-held consumer devices},
   author    = {Chanwoo Kim and Kwang-deok Seo},
@@ -2350,7 +2359,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-3]</span> Robust dtw-based recognition algorithm for hand-held consumer device</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and K. Seo</p>
         <p class="pub-venue"><em>IEEE Int. Conf. on Consumer Electronics</em>, Jan. 2005, pp. 433&ndash;434.</p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/tce.2005.1468022">Paper</a> <span class="pub-doi">DOI: 10.1109/tce.2005.1468022</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/tce.2005.1468022">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.1109/tce.2005.1468022">DOI: 10.1109/tce.2005.1468022</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@article{kim2005robustb,
   title     = {Robust DTW-based recognition algorithm for hand-held consumer devices},
   author    = {Chanwoo Kim and Kwang-deok Seo},
@@ -2393,7 +2402,7 @@ Recognition with Entropy-Based Adversarial Training</p>
         <p class="pub-title"><span class="pub-no c">[C-2]</span> Implementation of intonational quality assessment system</p>
         <p class="pub-authors"><span class="first-author pi-author">C. Kim</span> and W. Sung</p>
         <p class="pub-venue"><em>INTERSPEECH-2002</em>, Sept. 2002, pp. 1225&ndash;1228. <span class="kiise">한국정보과학회 우수학술대회</span></p>
-        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/icslp.2002-250">Paper</a> <span class="pub-doi">DOI: 10.21437/icslp.2002-250</span> <button class="pub-bib-btn" type="button">BibTeX</button></p>
+        <p class="pub-links"><a class="pub-link" href="https://doi.org/10.21437/icslp.2002-250">Paper Link</a> <a class="pub-doi" href="https://doi.org/10.21437/icslp.2002-250">DOI: 10.21437/icslp.2002-250</a> <button class="pub-bib-btn" type="button">BibTeX</button></p>
         <pre class="pub-bib" hidden>@inproceedings{kim2002implementation,
   title     = {Implementation of an intonational quality assessment system},
   author    = {Kim, Chanwoo and Sung, Wonyong},
