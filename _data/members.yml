@@ -1,0 +1,212 @@
+# Lab members. The Members page is generated from this file.
+# style: cards -> photo cards (name, name_ko, photo, email, interests)
+# style: list  -> simple text list (items)
+# easter: optional easter-egg (click the name, then type the sequence)
+
+sections:
+- title: Ph.D. & MS/Ph.D. Students
+  style: cards
+  members:
+  - name: Tahir Sher
+    name_ko: 타히르
+    photo: /assets/images/member/tahir.png
+    email: tahir2011.iiui@gmail.com
+    interests:
+    - Generative AI
+    - AI for healthcare
+    - Automatic Speech Recognition
+    easter:
+      sequence: ttttttttt
+      img: /assets/images/member/tungegg.png
+  - name: Ireh Kim
+    name_ko: 김이레
+    photo: /assets/images/member/ireh.jpg
+    email: 0KimIreh0@gmail.com
+    interests:
+    - Multimodal
+    - LLM
+    - Deep Learning
+  - name: Eunseo Choi
+    name_ko: 최은서
+    photo: /assets/images/member/Eunseo.jpg
+    email: ces4669@korea.ac.kr
+    interests:
+    - Speech Recognition
+    - Natural Language Processing
+    - Spoken Language Understanding
+  - name: Kyungseok Oh
+    name_ko: 오경석
+    photo: /assets/images/member/kyoungseok.png
+    email: lshh0000@korea.ac.kr
+    interests:
+    - Generative AI
+    - Emotional Speech Synthesis
+    - LLM
+  - name: Taewoo Kim
+    name_ko: 김태우
+    photo: /assets/images/member/TaewooKim.png
+    email: rlataewoo@gmail.com
+    interests:
+    - Generative AI
+    - Emotional Speech Synthesis
+    - LLM
+  - name: Hyunku Kang
+    name_ko: 강현구
+    photo: /assets/images/member/hyunku.jpg
+    email: kahk000@korea.ac.kr
+    interests:
+    - Speech
+    - Self Supervised Learning
+    - Generative AI
+    easter:
+      sequence: rkdfmd
+      img: /assets/images/member/rkdfmd.png
+  - name: Hayoung Lim
+    name_ko: 임하영
+    photo: /assets/images/member/buzzi2.JPG
+    email: hayoung10.lim@gmail.com
+    interests:
+    - Generative AI
+    - Emotional Speech Synthesis
+    - LLM
+  - name: Giyong Kim
+    name_ko: 김기용
+    photo: /assets/images/member/kiyong.jpg
+    email: deu03216@korea.ac.kr
+    interests:
+    - Speech Recognition
+    - Multimodal
+    - LLM
+  - name: Yerin Ryu
+    name_ko: 류예린
+    photo: /assets/images/member/Yerin.jpg
+    email: yerinryu@korea.ac.kr
+    interests:
+    - Speech Synthesis
+    - Multimodal
+    - Generative Model
+    easter:
+      sequence: rrrrrrrrrr
+      img: /assets/images/member/yerinegg.jpg
+  - name: Seongwoon Cho
+    name_ko: 조성운
+    photo: /assets/images/member/seoungwoon.jpg
+    email: swjo@korea.ac.kr
+    interests:
+    - Generative AI
+    - Emotional Speech Synthesis
+    - LLM
+  - name: Yanghun Ham
+    name_ko: 함양훈
+    photo: /assets/images/member/yang-hoon.JPG
+    email: eric9898@naver.com
+    interests:
+    - Multi-modal
+    - Spoken Language Processing
+    - LLM
+  - name: Jihan Kim
+    name_ko: 김지한
+    photo: /assets/images/member/kimjihan.jpg
+    email: jihankim@korea.ac.kr
+    interests:
+    - Generative AI
+    - Multimodal fusion
+    - AI Safety
+- title: Master Students
+  style: cards
+  members:
+  - name: Inseop Shin
+    name_ko: 신인섭
+    photo: /assets/images/member/In-sub.png
+    email: vdlstjqn@korea.ac.kr
+    interests:
+    - Speaker Diarization
+    - Voice Synthesis
+    - Multimodal
+  - name: Sker Tesia
+    name_ko: 태시아
+    photo: /assets/images/member/tesia.jpg
+    email: tesia.sker@gmail.com
+    interests:
+    - Generative Language Model
+    - Natural Language Understanding
+  - name: Minkyu Cho
+    name_ko: 조민규
+    photo: /assets/images/member/MinkyuCho.jpg
+    email: minkyucho@korea.ac.kr
+    interests:
+    - Natural language Generation
+    - Reinforcement Learning
+    - LLM
+  - name: Hyowon Ahn
+    name_ko: 안효원
+    photo: /assets/images/member/buzzi2.JPG
+    email: hw1204@korea.ac.kr
+    interests:
+    - Deep Learning
+    - Speech
+    - Language
+  - name: Dongjun Kim
+    name_ko: 김동준
+    photo: /assets/images/member/dongjun.jpg
+    email: djunkim@korea.ac.kr
+    interests:
+    - Generative AI
+    - Emotional Speech Synthesis
+    - LLM
+  - name: Nathanael Senjaya
+    photo: /assets/images/member/Nathanael_Senjaya.jpg
+    email: senjayanathanael@gmail.com
+    interests:
+    - Generative AI
+    - Emotional Speech Synthesis
+    - LLM
+  - name: Semin Kim
+    name_ko: 김세민
+    photo: /assets/images/member/semin.jpg
+    email: smin1363@naver.com
+    interests:
+    - Generative AI
+    - Emotional Speech Synthesis
+    - LLM
+- title: Research Interns
+  style: cards
+  members:
+  - name: Jeehan Ahn
+    name_ko: 안지한
+    photo: /assets/images/member/jihan.jpeg
+    email: ajhan5552@gmail.com
+    interests:
+    - Multi-modal
+    - Spoken Language Processing
+    - LLM
+  - name: Minwoo Chun
+    name_ko: 천민우
+    photo: /assets/images/member/minwoo.jpg
+    email: minwoce@gmail.com
+    interests:
+    - Generative AI
+    - Multimodal
+    - LLM
+  - name: Jayhee Kim
+    name_ko: 김재희
+    photo: /assets/images/member/jaehee.jpg
+    email: kimjayhee323@gmail.com
+    interests:
+    - Speech
+    - Multimodal
+    - LLM
+- title: Alumni
+  style: list
+  items:
+  - 박찬우 (Ph.D, 2026.08), cksdn1290@korea.ac.kr
+  - 우성묵 (MS, 2026.08), woomook0524@korea.ac.kr
+- title: Part-time thesis MS Student
+  style: list
+  items:
+  - 김세진, sejink905@naver.com
+  - 엄다안, daaan@korea.ac.kr
+  - 박해온, haeonpark@korea.ac.kr
+  - 이현주, hyunju_lee_2025@korea.ac.kr
+  - 전우근, dugeon1117@gmail.com
+  - 성연우, yw5079@korea.ac.kr
