@@ -1,6 +1,6 @@
 ---
 permalink: /private/
-title: "Lab Members Only"
+title: "For Lab Members"
 ---
 
 <style>
@@ -26,8 +26,8 @@ title: "Lab Members Only"
 </style>
 
 <div class="lab-wrap">
-  <h1>Lab Members Only</h1>
-  <p class="lab-note">Internal resources for SLP Lab members. 랩 구성원용 내부 자료입니다.</p>
+  <h1>For Lab Members</h1>
+  <p class="lab-note">Internal resources for members of the SLP Lab.</p>
 
   <div class="lab-links">
     <a class="lab-card" href="https://www.notion.so/SLP-lab-3260159c3a48806f8a82f9094f286536?source=copy_link" target="_blank" rel="noopener">
