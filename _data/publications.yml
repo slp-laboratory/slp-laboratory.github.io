@@ -22,7 +22,7 @@
 
 - title: Dissecting Metric-Aligned Reinforcement Learning for AudioLLM Clinical Note Generation
   authors: '[Jeehan Ahn], Giyong Kim and {Chanwoo Kim}*'
-  venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, 2026.
+  venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, Dec. 2026.
   year: 2026
   type: conference
   short: SLT (Challenge Track)
@@ -35,11 +35,12 @@
       title     = {Dissecting Metric-Aligned Reinforcement Learning for AudioLLM Clinical Note Generation},
       author    = {Ahn, Jeehan and Kim, Giyong and Kim, Chanwoo},
       booktitle = {Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track},
+      month     = {dec},
       year      = {2026}
     }
 - title: Faithfulness Has a Price for End-to-End Audio-Grounded Clinical Note Generation
   authors: '[Jeehan Ahn], Giyong Kim and {Chanwoo Kim}*'
-  venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, 2026.
+  venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, Dec. 2026.
   year: 2026
   type: conference
   short: SLT (Challenge Track)
@@ -52,6 +53,7 @@
       title     = {Faithfulness Has a Price for End-to-End Audio-Grounded Clinical Note Generation},
       author    = {Ahn, Jeehan and Kim, Giyong and Kim, Chanwoo},
       booktitle = {Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track},
+      month     = {dec},
       year      = {2026}
     }
 - title: Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification
