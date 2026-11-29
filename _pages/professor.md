@@ -207,7 +207,7 @@ toc: true
       </div>
     </div>
     <div class="cv-item">
-      <div class="cv-logo mono">EMT</div>
+      <div class="cv-logo"><img src="../assets/images/logos/edumediatek.svg" alt="EdumediaTek"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">EdumediaTek</span><span class="cv-date">2000 &ndash; 2002</span></div>
         <div class="cv-role">Research Engineer</div>
@@ -216,12 +216,41 @@ toc: true
     </div>
   </div>
 
-  <h2>Societies &amp; Committees</h2>
-  <ul class="tl">
-    <li><span class="d">2025.01 &ndash; Present</span><span class="t">Vice Chair, Acoustical Society of Korea</span></li>
-    <li><span class="d">2025.01 &ndash; Present</span><span class="t">Vice Chair, IEEE Signal Processing Society Seoul Chapter</span></li>
-    <li><span class="d">2022.01 &ndash; 2024</span><span class="t">Member, Seoul AI Promotion Committee</span></li>
-  </ul>
+  <h2>Societies &amp; Advisory Boards</h2>
+  <div class="cv-list">
+    <div class="cv-item">
+      <div class="cv-logo"><img class="sq" src="../assets/images/logos/gov-korea.svg" alt="Government of the Republic of Korea"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Public Prosecution Service, Republic of Korea</span><span class="cv-date now">2026.11 &ndash; 2029.11</span></div>
+        <div class="cv-role">Member, 12th Forensic Science Advisory Committee</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/ieee.svg" alt="IEEE"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">IEEE Signal Processing Society, Seoul Chapter</span><span class="cv-date now">2025.01 &ndash; Present</span></div>
+        <div class="cv-role">Vice Chair</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo mono">ASK</div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Acoustical Society of Korea</span><span class="cv-date now">2025.01 &ndash; Present</span></div>
+        <div class="cv-role">Vice Chair</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img class="sq" src="../assets/images/logos/seoul.svg" alt="Seoul Metropolitan Government"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Seoul Metropolitan Government</span><span class="cv-date">2022.01 &ndash; 2024</span></div>
+        <div class="cv-role">Member, Seoul AI Promotion Committee</div>
+        <div class="cv-loc">Seoul, Korea</div>
+      </div>
+    </div>
+  </div>
 
   <h2>Awards &amp; Honors</h2>
   <ul class="tl">
@@ -238,7 +267,7 @@ toc: true
 
   <h2>Professional Activities</h2>
   <ul class="tl">
-    <li><span class="d">2026.09</span><span class="t">Area Chair, INTERSPEECH 2026</span></li>
+    <li><span class="d">2026.09</span><span class="t">Area Chair and Session Chair, INTERSPEECH 2026</span></li>
     <li><span class="d">2025.12</span><span class="t">General Chair, IEEE Automatic Speech Recognition and Understanding Workshop (ASRU) 2025</span></li>
     <li><span class="d">2024.04</span><span class="t">TPC Vice Chair, IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2024</span></li>
     <li><span class="d">2022.09</span><span class="t">Industry Liaison Chair, INTERSPEECH 2022</span></li>
