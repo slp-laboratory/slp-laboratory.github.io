@@ -405,7 +405,24 @@ toc: true
 {% for y in years %}
     <h2 class="year-head recent" data-year="{{ y.name }}">{{ y.name }} <span class="year-n">({{ y.size }} Paper{% if y.size > 1 %}s{% endif %})</span></h2>
     {%- assign venues = y.items | group_by: "short" -%}
-    {%- capture vline -%}{%- for s in (1..y.size) reversed -%}{%- for v in venues -%}{%- if v.size == s -%}{%- assign f = v.items | first -%}, {{ v.name }}{% if f.jcr %}<span class="rank">({{ f.jcr.top }}%)</span>{% endif %}: {{ v.size }}{%- endif -%}{%- endfor -%}{%- endfor -%}{%- endcapture %}
+    {%- comment -%} Count line order: journals/book chapters (by count), then conferences in the order of
+        venue_order, then other conferences (by count), then venues in venue_last. {%- endcomment -%}
+    {%- assign venue_order = "EMNLP,EMNLP(F),INTERSPEECH,ICASSP,ASRU,SLT,BioCAS,IJCNN" | split: "," -%}
+    {%- assign venue_last = "SLT (Challenge Track)" | split: "," -%}
+    {%- capture vline -%}
+      {%- for s in (1..y.size) reversed -%}{%- for v in venues -%}{%- assign f = v.items | first -%}
+        {%- if v.size == s and f.type == "journal" or v.size == s and f.type == "book" -%}, {{ v.name }}{% if f.jcr %}<span class="rank">({{ f.jcr.top }}%)</span>{% endif %}: {{ v.size }}{%- endif -%}
+      {%- endfor -%}{%- endfor -%}
+      {%- for name in venue_order -%}{%- for v in venues -%}{%- assign f = v.items | first -%}
+        {%- if v.name == name and f.type != "journal" and f.type != "book" -%}, {{ v.name }}: {{ v.size }}{%- endif -%}
+      {%- endfor -%}{%- endfor -%}
+      {%- for s in (1..y.size) reversed -%}{%- for v in venues -%}{%- assign f = v.items | first -%}
+        {%- unless venue_order contains v.name or venue_last contains v.name or f.type == "journal" or f.type == "book" -%}{%- if v.size == s -%}, {{ v.name }}: {{ v.size }}{%- endif -%}{%- endunless -%}
+      {%- endfor -%}{%- endfor -%}
+      {%- for name in venue_last -%}{%- for v in venues -%}
+        {%- if v.name == name -%}, {{ v.name }}: {{ v.size }}{%- endif -%}
+      {%- endfor -%}{%- endfor -%}
+    {%- endcapture %}
     <p class="year-count">{{ vline | remove_first: ", " }}</p>
 {% for p in y.items %}
     {%- case p.type -%}

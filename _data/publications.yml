@@ -24,7 +24,7 @@
   venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, 2026.
   year: 2026
   type: conference
-  short: SLT
+  short: SLT (Challenge Track)
   image: /assets/images/paper/slt2026_dissecting.png
   award: Ranked 2nd, BeTraC 2026 Heavyweight Track
   url: https://github.com/slp-lab-research/BeTraC-challenge-2026/tree/main/Heavyweight-track
@@ -41,7 +41,7 @@
   venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, 2026.
   year: 2026
   type: conference
-  short: SLT
+  short: SLT (Challenge Track)
   image: /assets/images/paper/slt2026_faithfulness.png
   award: Ranked 3rd, BeTraC 2026 Lightweight Track
   url: https://github.com/slp-lab-research/BeTraC-challenge-2026/tree/main/Lightweight-track
