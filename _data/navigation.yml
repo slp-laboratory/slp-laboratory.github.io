@@ -2,7 +2,7 @@
 main:
   - title: "Home"
     url: /home/
-  - title: "Professsor"
+  - title: "Professor"
     url: /professor/
   - title: "Members"
     url: /members/
@@ -16,5 +16,5 @@ main:
     url: /private/
   - title: "Seminar"
     url: /seminar/
-  - title: "Contact"
+  - title: "Join Us"
     url: /contact/
