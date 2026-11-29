@@ -18,3 +18,5 @@ main:
     url: /seminar/
   - title: "Join Us"
     url: /contact/
+  - title: "Lab Only"
+    url: /private/
