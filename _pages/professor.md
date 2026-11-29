@@ -24,6 +24,8 @@ toc: true
   }
   .professor-card h3 { margin: 22px 0 8px; font-size: 16px; color: #374151; }
 
+  .bio p { margin: 0 0 14px; font-size: 15.5px; line-height: 1.85; color: #1f2937; text-align: justify; }
+
   /* Education / work: logo + text rows */
   .cv-list { display: flex; flex-direction: column; gap: 12px; }
   .cv-item {
@@ -92,6 +94,14 @@ toc: true
     <strong>More Info:</strong> <a href="https://chanwcom.github.io/">More Information about Professor</a></p>
   </div>
   <div style="clear: both;"></div>
+
+  <h2>Biography</h2>
+  <div class="bio">
+    <p>Chanwoo Kim is a Professor in the Department of Artificial Intelligence at Korea University, which he joined in March 2024. He has also served as an Independent Director of Hyundai WIA since March 2025.</p>
+    <p>Until December 2023, he was a corporate Executive Vice President (EVP) at Samsung Research, leading the Language and Voice Team (LVT). He joined Samsung Research in February 2018 as a corporate Vice President (VP) heading the Speech Processing Lab. At Samsung Research, he led research on end-to-end speech recognition, end-to-end text-to-speech (TTS), natural language understanding (NLU), language modeling (LM), speech enhancement, and keyword spotting, and most of these research outcomes have been commercialized in Samsung products.</p>
+    <p>From February 2013 to February 2018, he was a Senior Software Engineer on the Google Speech team, where he worked on acoustic modeling for speech recognition and on improving noise robustness using deep learning techniques. He contributed to data augmentation and acoustic modeling for Google&rsquo;s speech recognition systems, as well as to the commercialization of Google AI speakers and Google speech recognition products. Before joining Google, he was a Speech Scientist at Microsoft from January 2011 to January 2013.</p>
+    <p>Dr. Kim received his Ph.D. from the Language Technologies Institute, School of Computer Science, Carnegie Mellon University, in December 2010. His doctoral research focused on improving the robustness of automatic speech recognition systems in noisy environments. He received his B.S. and M.S. degrees in Electrical Engineering from Seoul National University in 1998 and 2001, respectively. From 2003 to 2005, he was a Senior Research Engineer at LG Electronics, where he worked primarily on embedded signal processing and protocol stacks for multimedia systems. Prior to LG Electronics, he worked as an R&amp;D engineer at EdumediaTek and SK Teletech.</p>
+  </div>
 
   <h2>Education</h2>
   <div class="cv-list">
