@@ -34,7 +34,7 @@ toc: true
     box-shadow: 0 2px 8px rgba(11,37,69,0.04);
   }
   .cv-logo {
-    flex: 0 0 72px; width: 72px; height: 52px; border-radius: 8px; background: #fff;
+    flex: 0 0 72px; width: 72px; height: 52px; border-radius: 8px; background: #fff; box-sizing: border-box;
     display: flex; align-items: center; justify-content: center;
   }
   .cv-logo img { width: 72px; height: 44px; object-fit: contain; }
@@ -60,7 +60,7 @@ toc: true
   .tl .d { flex: 0 0 150px; font-weight: 700; color: #0b2545; white-space: nowrap; }
   .tl .t { flex: 1; }
   .tl .t em { color: #4b5563; }
-  .tl a.art {
+  .tl a.art, .cv-role a.art {
     display: inline-block; margin-left: 6px; padding: 0 8px; border-radius: 4px; font-size: 13px; font-weight: 700;
     color: #1d4ed8 !important; background: #eff6ff; border: 1px solid #bfdbfe; text-decoration: none !important;
   }
@@ -253,27 +253,117 @@ toc: true
   </div>
 
   <h2>Awards &amp; Honors</h2>
-  <ul class="tl">
-    <li><span class="d">2025.02</span><span class="t">IEEE Signal Processing Society Newsletter, Member Highlight <a class="art" href="https://signalprocessingsociety.org/newsletter/2025/02/member-highlight-dr-chanwoo-kim">Article</a></span></li>
-    <li><span class="d">2024.03</span><span class="t">IEEE Spectrum profile article on Dr. Chanwoo Kim's engineering career <a class="art" href="https://spectrum.ieee.org/chanwoo-kim-profile">Article</a></span></li>
-    <li><span class="d">2021.12</span><span class="t">Youngest Executive Vice President (EVP) among the 68 newly promoted EVPs at Samsung Electronics in 2021, for contributions to on-device end-to-end speech recognition</span></li>
-    <li><span class="d">2019</span><span class="t">IEEE Signal Processing Society Best Paper Award (1st author)</span></li>
-    <li><span class="d">2011.02</span><span class="t">17th Samsung Humantech Thesis Prize, Bronze Prize (1st author) &ndash; <em>&ldquo;Power-Normalized Cepstral Coefficients for Robust Speech Recognition&rdquo;</em></span></li>
-    <li><span class="d">2010.02</span><span class="t">16th Samsung Humantech Thesis Prize, Honour Prize (1st author) &ndash; <em>&ldquo;Small Power Boosting and Spectral Subtraction for Robust Speech Recognition&rdquo;</em></span></li>
-    <li><span class="d">2005.07</span><span class="t">Scholarship for studying abroad (2005&ndash;2006), Korea Institute of Energy Evaluation and Planning</span></li>
-    <li><span class="d">2005.01</span><span class="t">Research fellowship for Ph.D. study (2005&ndash;2010), Carnegie Mellon University</span></li>
-    <li><span class="d">1998.02</span><span class="t">Graduated <em>cum laude</em>, Seoul National University</span></li>
-  </ul>
+  <div class="cv-list">
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/ieee.svg" alt="IEEE"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">IEEE Signal Processing Society Newsletter</span><span class="cv-date">2025.02</span></div>
+        <div class="cv-role">Member Highlight <a class="art" href="https://signalprocessingsociety.org/newsletter/2025/02/member-highlight-dr-chanwoo-kim">Article</a></div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/ieee.svg" alt="IEEE"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">IEEE Spectrum</span><span class="cv-date">2024.03</span></div>
+        <div class="cv-role">Profile article on Dr. Chanwoo Kim&rsquo;s engineering career <a class="art" href="https://spectrum.ieee.org/chanwoo-kim-profile">Article</a></div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/samsung.svg" alt="Samsung"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Samsung Electronics</span><span class="cv-date">2021.12</span></div>
+        <div class="cv-role">Youngest Executive Vice President (EVP) among the 68 newly promoted EVPs in 2021, for contributions to on-device end-to-end speech recognition</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/ieee.svg" alt="IEEE"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">IEEE Signal Processing Society Best Paper Award</span><span class="cv-date">2019</span></div>
+        <div class="cv-role">1st author</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/samsung.svg" alt="Samsung"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">17th Samsung Humantech Thesis Prize, Bronze Prize</span><span class="cv-date">2011.02</span></div>
+        <div class="cv-role">1st author &ndash; <em>&ldquo;Power-Normalized Cepstral Coefficients for Robust Speech Recognition&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/samsung.svg" alt="Samsung"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">16th Samsung Humantech Thesis Prize, Honour Prize</span><span class="cv-date">2010.02</span></div>
+        <div class="cv-role">1st author &ndash; <em>&ldquo;Small Power Boosting and Spectral Subtraction for Robust Speech Recognition&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img class="sq" src="../assets/images/logos/gov-korea.svg" alt="Government of the Republic of Korea"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Korea Institute of Energy Evaluation and Planning</span><span class="cv-date">2005.07</span></div>
+        <div class="cv-role">Scholarship for studying abroad (2005&ndash;2006)</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/cmu.svg" alt="Carnegie Mellon University"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Carnegie Mellon University</span><span class="cv-date">2005.01</span></div>
+        <div class="cv-role">Research fellowship for Ph.D. study (2005&ndash;2010)</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/snu.svg" alt="Seoul National University"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">Seoul National University</span><span class="cv-date">1998.02</span></div>
+        <div class="cv-role">Graduated <em>cum laude</em></div>
+      </div>
+    </div>
+  </div>
 
   <h2>Professional Activities</h2>
-  <ul class="tl">
-    <li><span class="d">2026.09</span><span class="t">Area Chair and Session Chair, INTERSPEECH 2026</span></li>
-    <li><span class="d">2025.12</span><span class="t">General Chair, IEEE Automatic Speech Recognition and Understanding Workshop (ASRU) 2025</span></li>
-    <li><span class="d">2024.04</span><span class="t">TPC Vice Chair, IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2024</span></li>
-    <li><span class="d">2022.09</span><span class="t">Industry Liaison Chair, INTERSPEECH 2022</span></li>
-    <li><span class="d">2021</span><span class="t">Senior Program Committee, AAAI 2021</span></li>
-    <li><span class="d">2020</span><span class="t">Session Chair, INTERSPEECH 2020</span></li>
-  </ul>
+  <div class="cv-list">
+    <div class="cv-item">
+      <div class="cv-logo mono">ISCA</div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">INTERSPEECH 2026</span><span class="cv-date">2026.09</span></div>
+        <div class="cv-role">Area Chair and Session Chair</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/ieee.svg" alt="IEEE"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">IEEE ASRU 2025</span><span class="cv-date">2025.12</span></div>
+        <div class="cv-role">General Chair, IEEE Automatic Speech Recognition and Understanding Workshop</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo"><img src="../assets/images/logos/ieee.svg" alt="IEEE"></div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">IEEE ICASSP 2024</span><span class="cv-date">2024.04</span></div>
+        <div class="cv-role">TPC Vice Chair, IEEE International Conference on Acoustics, Speech and Signal Processing</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo mono">ISCA</div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">INTERSPEECH 2022</span><span class="cv-date">2022.09</span></div>
+        <div class="cv-role">Industry Liaison Chair</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo mono">AAAI</div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">AAAI 2021</span><span class="cv-date">2021</span></div>
+        <div class="cv-role">Senior Program Committee</div>
+      </div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-logo mono">ISCA</div>
+      <div class="cv-body">
+        <div class="cv-head"><span class="cv-org">INTERSPEECH 2020</span><span class="cv-date">2020</span></div>
+        <div class="cv-role">Session Chair</div>
+      </div>
+    </div>
+  </div>
 
   <h2>Courses</h2>
   <div class="semester">2025 Fall</div>
