@@ -50,7 +50,7 @@ toc: true
   .cv-role { margin-top: 2px; font-size: 15px; color: #1f2937; line-height: 1.55; }
   .cv-loc { margin-top: 2px; font-size: 13px; color: #6b7280; }
   .cv-title { color: #1d4ed8; font-weight: 700; }
-  .cv-ko { color: #b91c1c; font-weight: 600; }
+  .cv-ko { color: #1d4ed8; font-weight: 600; }
   .cv-sub { margin-left: 6px; font-size: 13px; font-weight: 600; color: #6b7280; white-space: nowrap; }
 
   /* Awards / activities: date + text rows */
@@ -196,7 +196,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/lg.svg" alt="LG Electronics"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">LG Electronics</span><span class="cv-date">2003.06 &ndash; 2005.08</span></div>
-        <div class="cv-role"><span class="cv-title">Senior Research Engineer</span> <span class="cv-ko">(선임연구원)</span></div>
+        <div class="cv-role"><span class="cv-title">Senior Research Engineer</span></div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
@@ -204,7 +204,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/sk.svg" alt="SK"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">SK Teletech</span><span class="cv-date">2003.03 &ndash; 2003.05</span></div>
-        <div class="cv-role"><span class="cv-title">Research Engineer</span> <span class="cv-ko">(연구원)</span></div>
+        <div class="cv-role"><span class="cv-title">Research Engineer</span></div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
@@ -212,7 +212,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/edumediatek.svg" alt="EdumediaTek"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">EdumediaTek</span><span class="cv-date">2000 &ndash; 2002</span></div>
-        <div class="cv-role"><span class="cv-title">Research Engineer</span> <span class="cv-ko">(연구원)</span></div>
+        <div class="cv-role"><span class="cv-title">Research Engineer</span></div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
@@ -237,7 +237,7 @@ toc: true
       </div>
     </div>
     <div class="cv-item">
-      <div class="cv-logo mono">ASK</div>
+      <div class="cv-logo"><img class="sq" src="../assets/images/logos/ask.png" alt="Acoustical Society of Korea"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Acoustical Society of Korea</span><span class="cv-date now">2025.01 &ndash; Present</span></div>
         <div class="cv-role">Vice Chair</div>
@@ -324,7 +324,7 @@ toc: true
   <h2>Professional Activities</h2>
   <div class="cv-list">
     <div class="cv-item">
-      <div class="cv-logo mono">ISCA</div>
+      <div class="cv-logo"><img src="../assets/images/logos/isca.png" alt="ISCA"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">INTERSPEECH 2026</span><span class="cv-date">2026.09</span></div>
         <div class="cv-role">Area Chair and Session Chair</div>
@@ -345,7 +345,7 @@ toc: true
       </div>
     </div>
     <div class="cv-item">
-      <div class="cv-logo mono">ISCA</div>
+      <div class="cv-logo"><img src="../assets/images/logos/isca.png" alt="ISCA"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">INTERSPEECH 2022</span><span class="cv-date">2022.09</span></div>
         <div class="cv-role">Industry Liaison Chair</div>
@@ -359,7 +359,7 @@ toc: true
       </div>
     </div>
     <div class="cv-item">
-      <div class="cv-logo mono">ISCA</div>
+      <div class="cv-logo"><img src="../assets/images/logos/isca.png" alt="ISCA"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">INTERSPEECH 2020</span><span class="cv-date">2020</span></div>
         <div class="cv-role">Session Chair</div>
