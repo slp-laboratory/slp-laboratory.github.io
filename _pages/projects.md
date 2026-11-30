@@ -18,14 +18,14 @@ title: "Projects"
     color: #555;
   }
   .proj-legend p { margin: 4px 0; }
-  .proj-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .proj-filter { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
   .proj-filter button {
     border: 1px solid #c7d7ea;
     background: #fff;
     color: #0b2545;
     border-radius: 999px;
-    padding: 6px 14px;
-    font-size: 14px;
+    padding: 9px 20px;
+    font-size: 16.5px;
     font-weight: 600;
     cursor: pointer;
   }

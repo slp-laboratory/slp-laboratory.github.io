@@ -271,13 +271,13 @@ toc: true
     background: #fff;
     color: #0b2545;
     border-radius: 999px;
-    padding: 6px 14px;
-    font-size: 14px;
+    padding: 9px 20px;
+    font-size: 16.5px;
     font-weight: 600;
     cursor: pointer;
   }
   .pub-filter button.active { background: #0b2545; color: #fff; border-color: #0b2545; }
-  .pub-filter a { margin-left: auto; font-size: 14px; font-weight: 600; color: #1d4ed8; }
+  .pub-filter a { margin-left: auto; font-size: 15.5px; font-weight: 600; color: #1d4ed8; }
   .pub-list .hidden { display: none; }
 
   .pub-no {
