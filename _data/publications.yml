@@ -80,7 +80,7 @@
   year: 2026
   type: domestic
   short: KIIE
-  image: /assets/images/paper/kiie2026_llm_profile.png
+  image: /assets/images/paper/kiie2026_llm_profile_chart.png
   bibtex: |
     @inproceedings{lee2026analysis,
       title     = {Analysis of Factors Preventing LLM-Based Natural Language Long-Term Profiles from Improving Sequential Recommendation Performance (in Korean)},
