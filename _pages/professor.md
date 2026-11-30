@@ -261,15 +261,15 @@ toc: true
     <div class="cv-item">
       <div class="cv-logo"><img src="../assets/images/logos/ieee.svg" alt="IEEE"></div>
       <div class="cv-body">
-        <div class="cv-head"><span class="cv-org">IEEE Signal Processing Society Newsletter</span><span class="cv-date">2025.02</span></div>
-        <div class="cv-role">Member Highlight <a class="art" href="https://signalprocessingsociety.org/newsletter/2025/02/member-highlight-dr-chanwoo-kim">Article</a></div>
+        <div class="cv-head"><span class="cv-org">Featured in IEEE Signal Processing Society Newsletter</span><span class="cv-date">2025.02</span></div>
+        <div class="cv-role"><span class="cv-title">Member Highlight profile of Dr. Chanwoo Kim</span> <a class="art" href="https://signalprocessingsociety.org/newsletter/2025/02/member-highlight-dr-chanwoo-kim">Article</a></div>
       </div>
     </div>
     <div class="cv-item">
       <div class="cv-logo"><img src="../assets/images/logos/ieee.svg" alt="IEEE"></div>
       <div class="cv-body">
-        <div class="cv-head"><span class="cv-org">IEEE Spectrum</span><span class="cv-date">2024.03</span></div>
-        <div class="cv-role">Profile article on Dr. Chanwoo Kim&rsquo;s engineering career <a class="art" href="https://spectrum.ieee.org/chanwoo-kim-profile">Article</a></div>
+        <div class="cv-head"><span class="cv-org">Featured in IEEE Spectrum</span><span class="cv-date">2024.03</span></div>
+        <div class="cv-role"><span class="cv-title">Profile article on Dr. Chanwoo Kim&rsquo;s engineering career</span> <a class="art" href="https://spectrum.ieee.org/chanwoo-kim-profile">Article</a></div>
       </div>
     </div>
     <div class="cv-item">
