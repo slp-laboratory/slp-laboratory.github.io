@@ -588,7 +588,7 @@
       url       = {https://doi.org/10.1109/icassp48485.2024.10446098}
     }
 - title: Physics informed distillation for diffusion models
-  authors: '[J. T. J. Tee], K. Zhang, H. S. Yoon, D. N. Gowda, {Chanwoo Kim}, and C. D. Yoo'
+  authors: '[J. T. J. Tee], K. Zhang, H. S. Yoon, D. N. Gowda, {Chanwoo Kim}, and C. D. Yoo*'
   venue: <em>Transactions on Machine Learning Research</em>, 2024.
   year: 2024
   type: journal
