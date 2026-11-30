@@ -463,6 +463,22 @@
       month     = {nov},
       year      = {2025}
     }
+- title: 'CTC and Transducer Revisited: Gradients from Estimated Targets (GET)'
+  title_ko: 'CTC와 Transducer의 재해석: 추정된 타겟으로부터의 그래디언트'
+  authors: '[{Chanwoo Kim}]* and Chaeyoung Park'
+  venue: Proc. Joint Fall Conference of the Acoustical Society of Korea (ASK) and the Korean Society for Music Perception and Cognition (KSMPC), Nov. 2025 (in Korean).
+  year: 2025
+  type: domestic
+  short: ASK
+  image: /assets/images/paper/ask2025_ctc_get.png
+  bibtex: |
+    @inproceedings{kim2025ctcget,
+      title     = {CTC and Transducer Revisited: Gradients from Estimated Targets (GET) (in Korean)},
+      author    = {Kim, Chanwoo and Park, Chaeyoung},
+      booktitle = {Proc. Joint Fall Conference of the Acoustical Society of Korea (ASK) and the Korean Society for Music Perception and Cognition (KSMPC)},
+      month     = {nov},
+      year      = {2025}
+    }
 - title: A Novel Chain-of-Thought Reasoning Approach for Alzheimer’s Disease Detection Using Large Language and Vision-Language Models
   authors: '[Chanwoo Park] and {Chanwoo Kim}*'
   venue: IEEE Trans. Neural Systems and Rehabilitation Engineering (TNSRE), Nov. 2025.
