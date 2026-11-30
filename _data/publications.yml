@@ -153,6 +153,7 @@
   year: 2026
   type: domestic
   short: KAIC
+  image: /assets/images/paper/kaic2026_fin_verifier.png
   bibtex: |
     @inproceedings{park2026performance,
       title     = {Performance of Small Open-Weight Models and the Adverse Effect of Verification Agents in Financial Table Arithmetic Reasoning (in Korean)},
