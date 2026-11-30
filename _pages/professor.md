@@ -157,7 +157,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/hyundai-wia.svg" alt="Hyundai WIA"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Hyundai WIA</span><span class="cv-date now">2025.03 &ndash; Present</span></div>
-        <div class="cv-role"><span class="cv-title">Independent Director</span> <span class="cv-ko">(사외이사)</span></div>
+        <div class="cv-role"><span class="cv-title">Independent Director</span> <span class="cv-ko">(독립이사)</span></div>
         <div class="cv-loc">Changwon, Korea</div>
       </div>
     </div>
@@ -165,7 +165,7 @@ toc: true
       <div class="cv-logo"><img src="../assets/images/logos/i-scream.svg" alt="I-Scream Media"></div>
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">I-Scream Media</span><span class="cv-date">2025.03 &ndash; 2026.02</span></div>
-        <div class="cv-role"><span class="cv-title">Independent Director</span> <span class="cv-ko">(사외이사)</span></div>
+        <div class="cv-role"><span class="cv-title">Independent Director</span> <span class="cv-ko">(독립이사)</span></div>
         <div class="cv-loc">Seongnam, Korea</div>
       </div>
     </div>
@@ -174,7 +174,7 @@ toc: true
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">Samsung Research</span><span class="cv-date">2018.02 &ndash; 2023.12</span></div>
         <div class="cv-role"><span class="cv-title">Executive Vice President (EVP)</span> <span class="cv-ko">(부사장)</span>, Head of Language &amp; Voice Team <span class="cv-sub">2021.12 &ndash; 2023.12</span><br>
-        <span class="cv-title">Vice President (VP)</span> <span class="cv-ko">(상무)</span>, Head of Speech Processing Lab <span class="cv-sub">2018.02 &ndash; 2021.12</span></div>
+        <span class="cv-title">Vice President (VP)</span> <span class="cv-ko">(상무이사)</span>, Head of Speech Processing Lab <span class="cv-sub">2018.02 &ndash; 2021.12</span></div>
         <div class="cv-loc">Seoul, Korea</div>
       </div>
     </div>
