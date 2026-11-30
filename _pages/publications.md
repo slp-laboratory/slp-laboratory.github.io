@@ -421,7 +421,10 @@ toc: true
         {%- if v.size == s and f.type == "journal" or v.size == s and f.type == "book" -%}, {{ v.name }}{% if f.jcr %}<span class="rank">({{ f.jcr.top }}%)</span>{% endif %}: {{ v.size }}{%- endif -%}
       {%- endfor -%}{%- endfor -%}
       {%- for name in venue_order -%}{%- for v in venues -%}{%- assign f = v.items | first -%}
-        {%- if v.name == name and f.type != "journal" and f.type != "book" -%}, {{ v.name }}: {{ v.size }}{%- endif -%}
+        {%- if v.name == name and f.type != "journal" and f.type != "book" -%}
+          {%- assign n_long = 0 -%}{%- for it in v.items -%}{%- if it.venue contains "Long Paper Track" -%}{%- assign n_long = n_long | plus: 1 -%}{%- endif -%}{%- endfor -%}
+          , {{ v.name }}: {{ v.size }}{%- if n_long > 0 %} (Long Paper Track-{{ n_long }}, Regular-{{ v.size | minus: n_long }}){%- endif -%}
+        {%- endif -%}
       {%- endfor -%}{%- endfor -%}
       {%- for s in (1..y.size) reversed -%}{%- for v in venues -%}{%- assign f = v.items | first -%}
         {%- unless venue_order contains v.name or venue_last contains v.name or f.type == "journal" or f.type == "book" or f.type == "domestic" -%}{%- if v.size == s -%}, {{ v.name }}: {{ v.size }}{%- endif -%}{%- endunless -%}
