@@ -446,6 +446,23 @@
       doi       = {10.1109/asru65441.2025.11434790},
       url       = {https://doi.org/10.1109/asru65441.2025.11434790}
     }
+- title: 'SLP-LLM: Sentence-level Translation Post-edited via LLM for High-Quality Contextual Fluency'
+  title_ko: 'SLP-LLM: 고품질의 문맥적 유창성 달성을 위한 문장 단위의 번역을 LLM으로 후편집하는 알고리즘'
+  authors: '[Ireh Kim], Chaeyoung Park and {Chanwoo Kim}*'
+  venue: Proc. Institute of Electronics and Information Engineers (IEIE) Fall Conference, Nov. 2025, pp. 642&ndash;646 (in Korean).
+  year: 2025
+  type: domestic
+  short: IEIE
+  image: /assets/images/paper/ieie2025_slp_llm.png
+  bibtex: |
+    @inproceedings{kim2025slpllm,
+      title     = {SLP-LLM: Sentence-level Translation Post-edited via LLM for High-Quality Contextual Fluency (in Korean)},
+      author    = {Kim, Ireh and Park, Chaeyoung and Kim, Chanwoo},
+      booktitle = {Proc. Institute of Electronics and Information Engineers (IEIE) Fall Conference},
+      pages     = {642--646},
+      month     = {nov},
+      year      = {2025}
+    }
 - title: A Novel Chain-of-Thought Reasoning Approach for Alzheimer’s Disease Detection Using Large Language and Vision-Language Models
   authors: '[Chanwoo Park] and {Chanwoo Kim}*'
   venue: IEEE Trans. Neural Systems and Rehabilitation Engineering (TNSRE), Nov. 2025.
