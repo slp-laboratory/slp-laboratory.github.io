@@ -73,6 +73,22 @@
       month     = {dec},
       year      = {2026}
     }
+- title: Analysis of Factors Preventing LLM-Based Natural Language Long-Term Profiles from Improving Sequential Recommendation Performance
+  title_ko: 'LLM 기반 자연어 장기 프로필이 순차적 추천 성능을 개선하지 못하는 요인 분석'
+  authors: '[Hyunju Lee], Yanghun Ham and {Chanwoo Kim}*'
+  venue: Proc. Korean Institute of Industrial Engineers (KIIE) Fall Conference, Dec. 2026 (in Korean).
+  year: 2026
+  type: domestic
+  short: KIIE
+  image: /assets/images/paper/kiie2026_llm_profile.png
+  bibtex: |
+    @inproceedings{lee2026analysis,
+      title     = {Analysis of Factors Preventing LLM-Based Natural Language Long-Term Profiles from Improving Sequential Recommendation Performance (in Korean)},
+      author    = {Lee, Hyunju and Ham, Yanghun and Kim, Chanwoo},
+      booktitle = {Proc. Korean Institute of Industrial Engineers (KIIE) Fall Conference},
+      month     = {dec},
+      year      = {2026}
+    }
 - title: Self-Supervised Delta2Gamma Multi-Band EEG Representation Learning for Dementia Classification
   authors: '[Chanwoo Park], Iksoo Choi, and {Chanwoo Kim}*'
   venue: IEEE Journal of Biomedical and Health Informatics (J-BHI), Nov. 2026.
@@ -128,6 +144,21 @@
       author    = {Baek, Sumin and Ham, Yanghun and Kim, Chanwoo},
       booktitle = {Proc. Korean Institute of Information Technology (KIIT) Fall Conference},
       month     = {nov},
+      year      = {2026}
+    }
+- title: Performance of Small Open-Weight Models and the Adverse Effect of Verification Agents in Financial Table Arithmetic Reasoning
+  title_ko: '재무제표 산술 추론에서 소형 공개 가중치 모델의 성능과 검증 에이전트의 역효과'
+  authors: '[Haeon Park], Yanghun Ham and {Chanwoo Kim}*'
+  venue: Proc. 7th Korea Artificial Intelligence Conference (KAIC 2026), Korean Institute of Communications and Information Sciences (KICS), Oct. 2026 (in Korean).
+  year: 2026
+  type: domestic
+  short: KAIC
+  bibtex: |
+    @inproceedings{park2026performance,
+      title     = {Performance of Small Open-Weight Models and the Adverse Effect of Verification Agents in Financial Table Arithmetic Reasoning (in Korean)},
+      author    = {Park, Haeon and Ham, Yanghun and Kim, Chanwoo},
+      booktitle = {Proc. 7th Korea Artificial Intelligence Conference (KAIC 2026)},
+      month     = {oct},
       year      = {2026}
     }
 - title: 'HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment'
