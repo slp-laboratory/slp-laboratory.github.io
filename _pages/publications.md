@@ -401,8 +401,10 @@ toc: true
 
   <div class="pub-filter" role="tablist">
     <button class="active" data-filter="all">All ({{ pubs | size }})</button>
-    <button data-filter="journal">Journals &amp; Book Chapter ({{ n_jb }})</button>
-    <button data-filter="conf">Conferences ({{ n_cd }})</button>
+    <button data-filter="journal">International Journals ({{ n_j }})</button>
+    <button data-filter="book">Book Chapters ({{ n_b }})</button>
+    <button data-filter="conference">International Conferences ({{ n_c }})</button>
+    <button data-filter="domestic">Domestic Conferences ({{ n_dc }})</button>
     <a class="bib-all" href="{{ '/assets/files/slp_publications.bib' | relative_url }}" download>Download all (.bib)</a>
     <a href="{{ '/patents/' | relative_url }}">Patents &rarr;</a>
   </div>
@@ -445,7 +447,7 @@ toc: true
       {%- else -%}{% assign code = "C" %}{% assign cls = "c" %}{% assign num = cnt_c %}{% assign cnt_c = cnt_c | minus: 1 %}{% assign dt = "conf" %}
     {%- endcase %}
     {%- assign authors = p.authors | replace: "[", '<span class="first-author">' | replace: "]", "</span>" | replace: "{", '<span class="pi-author">' | replace: "}", "</span>" | replace: "*", "<sup>*</sup>" %}
-    <div class="pub-item" data-type="{{ dt }}">
+    <div class="pub-item" data-type="{{ p.type | default: 'conference' }}">
       {% if p.image %}<img class="pub-thumb" src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy">{% else %}<div class="pub-thumb pub-thumb-ph {{ dt }}"><span class="ph-label{% if p.short.size > 7 %} small{% endif %}">{{ p.short }}</span></div>{% endif %}
       <div class="pub-info">
         <p class="pub-title"><span class="pub-no {{ cls }}">[{{ code }}-{{ num }}]</span> {{ p.title }}{% if p.title_ko %}<span class="pub-title-ko">{{ p.title_ko }}</span>{% endif %}</p>
