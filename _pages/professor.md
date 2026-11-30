@@ -284,7 +284,7 @@ toc: true
       <div class="cv-body">
         <div class="cv-head"><span class="cv-org">2019 IEEE Signal Processing Society Best Paper Award</span><span class="cv-date">2019</span></div>
         <div class="cv-role"><span class="first-au">1st author</span> &ndash; Chanwoo Kim and Richard M. Stern, <em>&ldquo;Power-Normalized Cepstral Coefficients (PNCC) for Robust Speech Recognition,&rdquo;</em> IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 24, no. 7, July 2016.</div>
-        <div class="cv-note">Honors the author(s) of a paper of exceptional merit, selected from papers published in the IEEE Signal Processing Society&rsquo;s transactions over the preceding several years. <a class="art" href="https://signalprocessingsociety.org/community-involvement/awards-submit-award-nomination">Award Description</a> <a class="art" href="https://signalprocessingsociety.org/sites/default/files/uploads/community_involvement/awards/Best_Paper.pdf">Recipients</a></div>
+        <div class="cv-note">Honors the author(s) of a paper of exceptional merit, selected from papers published in the IEEE Signal Processing Society&rsquo;s transactions during the preceding six years. <a class="art" href="https://signalprocessingsociety.org/community-involvement/awards-submit-award-nomination">Award Description</a> <a class="art" href="https://signalprocessingsociety.org/sites/default/files/uploads/community_involvement/awards/Best_Paper.pdf">Recipients</a></div>
       </div>
     </div>
     <div class="cv-item">
