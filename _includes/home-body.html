@@ -207,14 +207,12 @@
     {%- assign n_pc = site.data.publications | where: "type", "conference" | size -%}
     {%- assign n_pub = n_pj | plus: n_pc -%}
     {%- assign n_us = site.data.patents | where: "kind", "us" | size -%}
-    {%- assign n_kr = site.data.patents | where: "kind", "kr" | size -%}
-    {%- assign n_pat = n_us | plus: n_kr %}
     {%- assign py_j = py.items | where: "type", "journal" | size -%}
     {%- assign py_c = py.items | where: "type", "conference" | size -%}
     {%- assign py_n = py_j | plus: py_c %}
     <div class="slp-stat"><div class="num">{{ py_n }}</div><div class="label">International Journal &amp; Conference Papers in {{ py.name }}</div></div>
     <div class="slp-stat"><div class="num">{{ n_pub }}</div><div class="label">International Journal &amp; Conference Papers</div></div>
-    <div class="slp-stat"><div class="num">{{ n_pat }}</div><div class="label">Issued Patents (US {{ n_us }}, KR {{ n_kr }})</div></div>
+    <div class="slp-stat"><div class="num">{{ n_us }}</div><div class="label">US Issued Patents<br>(미국 등록 특허)</div></div>
     <div class="slp-stat"><div class="num">IEEE SPS</div><div class="label">Best Paper Award (2019)</div></div>
   </div>
 
