@@ -551,6 +551,7 @@
   year: 2024
   type: journal
   short: TMLR
+  image: /assets/images/paper/2024_tmlr_physics_informed_distillation_for.png
   url: https://openreview.net/forum?id=rOvaUsF996
   bibtex: |
     @article{tee2024physics,
@@ -608,6 +609,7 @@
   year: 2024
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2024_icassp_data_driven_grapheme_to.png
   kiise: true
   doi: 10.1109/icassp48485.2024.10446275
   bibtex: |
@@ -628,6 +630,7 @@
   year: 2024
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2024_icassp_adamer_ctc_connectionist_temporal.png
   kiise: true
   doi: 10.1109/icassp48485.2024.10446721
   bibtex: |
@@ -669,6 +672,7 @@
   year: 2023
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2023_interspeech_mitigating_the_exposure_bias.png
   kiise: true
   doi: 10.21437/interspeech.2023-2336
   bibtex: |
@@ -770,6 +774,7 @@
   year: 2022
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2022_interspeech_cross_modal_decision_regularization.png
   kiise: true
   doi: 10.21437/interspeech.2022-10617
   bibtex: |
@@ -790,6 +795,7 @@
   year: 2022
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2022_interspeech_prototypical_speaker_interference_loss.png
   kiise: true
   doi: 10.21437/interspeech.2022-11236
   bibtex: |
@@ -810,6 +816,7 @@
   year: 2021
   type: conference
   short: ASRU
+  image: /assets/images/paper/2021_asru_semi_supervised_transfer_learning.png
   doi: 10.1109/asru51503.2021.9688019
   bibtex: |
     @inproceedings{kim2021semi,
@@ -829,6 +836,7 @@
   year: 2021
   type: conference
   short: ASRU
+  image: /assets/images/paper/2021_asru_a_comparison_of_streaming.png
   doi: 10.1109/asru51503.2021.9688002
   bibtex: |
     @inproceedings{kim2021comparison,
@@ -867,6 +875,7 @@
   year: 2021
   type: conference
   short: ASRU
+  image: /assets/images/paper/2021_asru_two_pass_end_to.png
   doi: 10.1109/asru51503.2021.9688121
   bibtex: |
     @inproceedings{dawalatabad2021two,
@@ -924,6 +933,7 @@
   year: 2021
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2021_icassp_streaming_end_to_end.png
   kiise: true
   doi: 10.1109/icassp39728.2021.9414117
   bibtex: |
@@ -1003,6 +1013,7 @@
   year: 2020
   type: conference
   short: Asilomar
+  image: /assets/images/paper/2020_asilomar_a_review_of_on.png
   doi: 10.1109/ieeeconf51394.2020.9443456
   bibtex: |
     @inproceedings{kim2020review,
@@ -1022,6 +1033,7 @@
   year: 2020
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2020_interspeech_streaming_on_device_end.png
   kiise: true
   doi: 10.21437/interspeech.2020-3172
   bibtex: |
@@ -1042,6 +1054,7 @@
   year: 2020
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2020_interspeech_hierarchical_multi_stage_word.png
   kiise: true
   doi: 10.21437/interspeech.2020-3174
   bibtex: |
@@ -1062,6 +1075,7 @@
   year: 2020
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2020_interspeech_utterance_confidence_measure_for.png
   kiise: true
   doi: 10.21437/interspeech.2020-3216
   bibtex: |
@@ -1082,6 +1096,7 @@
   year: 2020
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2020_interspeech_utterance_invariant_training_for.png
   kiise: true
   doi: 10.21437/interspeech.2020-3230
   bibtex: |
@@ -1102,6 +1117,7 @@
   year: 2020
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2020_icassp_small_energy_masking_for.png
   kiise: true
   doi: 10.1109/icassp40776.2020.9054382
   bibtex: |
@@ -1122,6 +1138,7 @@
   year: 2020
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2020_icassp_end_end_speech_to.png
   kiise: true
   doi: 10.1109/icassp40776.2020.9054759
   bibtex: |
