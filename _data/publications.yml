@@ -714,6 +714,7 @@
   year: 2023
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2023_icassp_counterfactual_two_stage_debiasing.png
   kiise: true
   doi: 10.1109/icassp49357.2023.10095182
   bibtex: |
@@ -856,6 +857,7 @@
   year: 2021
   type: conference
   short: ASRU
+  image: /assets/images/paper/2021_asru_hitnet_byte_to_bpe.png
   doi: 10.1109/asru51503.2021.9687943
   bibtex: |
     @inproceedings{gowda2021hitnet,
@@ -895,6 +897,7 @@
   year: 2021
   type: conference
   short: ASRU
+  image: /assets/images/paper/2021_asru_comparative_study_of_different.png
   doi: 10.1109/asru51503.2021.9687921
   bibtex: |
     @inproceedings{singh2021comparative,
@@ -914,6 +917,7 @@
   year: 2021
   type: conference
   short: ASRU
+  image: /assets/images/paper/2021_asru_voice_to_action_spoken.png
   doi: 10.1109/asru51503.2021.9688150
   bibtex: |
     @inproceedings{gupta2021voice,
@@ -954,6 +958,7 @@
   year: 2021
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2021_icassp_neural_utterance_confidence_measure.png
   kiise: true
   doi: 10.1109/icassp39728.2021.9414467
   bibtex: |
@@ -974,6 +979,7 @@
   year: 2021
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2021_icassp_task_aware_multi_task.png
   kiise: true
   doi: 10.1109/icassp39728.2021.9414703
   bibtex: |
@@ -994,6 +1000,7 @@
   year: 2021
   type: conference
   short: SLT
+  image: /assets/images/paper/2021_slt_convolution_based_attention_model.png
   doi: 10.1109/slt48900.2021.9383583
   bibtex: |
     @inproceedings{park2021convolution,
