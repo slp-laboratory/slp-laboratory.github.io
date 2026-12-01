@@ -1410,6 +1410,7 @@
   year: 2017
   type: book
   short: Book Chapter
+  image: /assets/images/paper/2017_bookchapter_raw_multichannel_processing_using.png
   doi: 10.1007/978-3-319-64680-0_5
   bibtex: |
     @incollection{sainath2017raw,
