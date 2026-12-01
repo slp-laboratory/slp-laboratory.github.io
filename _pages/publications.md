@@ -230,9 +230,10 @@ toc: true
     display: inline-block;
     font-size: 14px;
     font-weight: 700;
-    color: #fff;
-    background: #1d4ed8;
-    border: 1px solid #1d4ed8;
+    color: #1f2937;
+    background: linear-gradient(180deg, #f8fafc 0%, #d1d5db 50%, #e5e7eb 100%);
+    border: 1px solid #9ca3af;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.8);
     border-radius: 4px;
     padding: 2px 10px;
     line-height: 1.5;
@@ -261,8 +262,8 @@ toc: true
   .pub-venue .award { color: #b91c1c; font-weight: 600; font-style: normal; }
   .pub-venue .note { color: #1f2937; font-weight: 400; font-style: normal; }
   .pub-venue .kiise { font-style: normal; }
-  .kiise.top { color: #fff; background: #b45309; border-color: #b45309; }
-  .kiise.q1 { color: #fff; background: #1d4ed8; border-color: #1d4ed8; }
+  /* Gold = KIISE 최우수 / JCR Top 10%, silver (base .kiise) = KIISE 우수 / JCR Q1 */
+  .kiise.top { color: #4a2c00; background: linear-gradient(180deg, #fde68a 0%, #f2c14e 45%, #d4a017 100%); border-color: #b8860b; }
   .pub-filter {
     display: flex;
     flex-wrap: wrap;
