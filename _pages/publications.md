@@ -224,6 +224,7 @@ toc: true
     font-weight: 600;
   }
 
+  .year-head { scroll-margin-top: 20px; }
   .year-head {
     font-size: 20px;
     font-weight: 800;
@@ -448,7 +449,7 @@ toc: true
   <div class="pub-list">
 {% assign years = pubs | group_by: "year" %}
 {% for y in years %}
-    <h2 class="year-head recent" data-year="{{ y.name }}">{{ y.name }} <span class="year-n">({{ y.size }} Paper{% if y.size > 1 %}s{% endif %})</span></h2>
+    <h2 class="year-head recent" id="y{{ y.name }}" data-year="{{ y.name }}">{{ y.name }} <span class="year-n">({{ y.size }} Paper{% if y.size > 1 %}s{% endif %})</span></h2>
     {%- assign venues = y.items | group_by: "short" -%}
     {%- comment -%} Count line order: journals/book chapters (by count), then conferences in the order of
         venue_order, then other conferences (by count), then venues in venue_last. {%- endcomment -%}

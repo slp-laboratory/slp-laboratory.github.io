@@ -85,6 +85,8 @@
   }
   .slp-stat { padding: 22px 12px; text-align: center; border-right: 1px solid var(--slp-line); }
   .slp-stat:last-child { border-right: none; }
+  a.slp-stat { display: block; color: inherit; text-decoration: none; transition: background .15s; }
+  a.slp-stat:hover { background: #f3f7fd; }
   .slp-stat .num { font-size: 30px; font-weight: 800; color: var(--slp-blue); line-height: 1.1; }
   .slp-stat .label { font-size: 13px; color: var(--slp-muted); margin-top: 6px; }
 
@@ -223,10 +225,10 @@
     {%- assign py_j = py.items | where: "type", "journal" | size -%}
     {%- assign py_c = py.items | where: "type", "conference" | size -%}
     {%- assign py_n = py_j | plus: py_c %}
-    <div class="slp-stat"><div class="num">{{ py_n }}</div><div class="label">International Journal &amp; Conference Papers in {{ py.name }}</div></div>
-    <div class="slp-stat"><div class="num">{{ n_pub }}</div><div class="label">International Journal &amp; Conference Papers</div></div>
-    <div class="slp-stat"><div class="num">{{ n_us }}</div><div class="label">US Issued Patents<br>(미국 등록 특허)</div></div>
-    <div class="slp-stat"><div class="num">IEEE SPS</div><div class="label">Best Paper Award (2019)</div></div>
+    <a class="slp-stat" href="/publications/#y{{ py.name }}"><div class="num">{{ py_n }}</div><div class="label">International Journal &amp; Conference Papers in {{ py.name }}</div></a>
+    <a class="slp-stat" href="/publications/"><div class="num">{{ n_pub }}</div><div class="label">International Journal &amp; Conference Papers</div></a>
+    <a class="slp-stat" href="/patents/"><div class="num">{{ n_us }}</div><div class="label">US Issued Patents<br>(미국 등록 특허)</div></a>
+    <a class="slp-stat" href="/publications/#kim2016power"><div class="num">IEEE SPS</div><div class="label">Best Paper Award (2019)</div></a>
   </div>
 
   <!-- ── Recent Highlights ── -->
