@@ -259,6 +259,7 @@ toc: true
   .pub-venue .award { color: #b91c1c; font-weight: 600; font-style: normal; }
   .pub-venue .note { color: #1f2937; font-weight: 400; font-style: normal; }
   .pub-venue .kiise { font-style: normal; }
+  .kiise.top { color: #fff; background: #b45309; border-color: #b45309; }
   .pub-filter {
     display: flex;
     flex-wrap: wrap;
@@ -402,7 +403,7 @@ toc: true
   <div class="pub-legend-container">
     <p class="legend-line"><span class="pub-no j">J</span> International journal &nbsp;<span class="pub-no b">B</span> Book chapter &nbsp;<span class="pub-no c">C</span> International conference &nbsp;<span class="pub-no dc">DC</span> Domestic conference (numbered from the oldest)</p>
     <p class="legend-line">Authors with <u><strong>underlined bold text</strong></u> represent the first authors of the publication.</p>
-    <p class="legend-line"><span class="kiise">한국정보과학회 우수학술대회</span> marks KIISE-recognized top-tier conferences (e.g., ICASSP, INTERSPEECH, EMNLP).</p>
+    <p class="legend-line"><span class="kiise top">한국정보과학회 최우수학술대회</span> / <span class="kiise">한국정보과학회 우수학술대회</span> mark KIISE-recognized top-tier conferences (e.g., AAAI / ICASSP, INTERSPEECH, EMNLP).</p>
     <p class="legend-line">The superscript asterisk (<span class="legend-star">*</span>) indicates the corresponding author.</p>
   </div>
 
@@ -459,7 +460,7 @@ toc: true
       <div class="pub-info">
         <p class="pub-title"><span class="pub-no {{ cls }}">[{{ code }}-{{ num }}]</span> {{ p.title }}{% if p.title_ko %}<span class="pub-title-ko">{{ p.title_ko }}</span>{% endif %}</p>
         <p class="pub-authors">{{ authors }}</p>
-        <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award">({{ p.award }})</span>{% endif %}{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}{% if p.jcr %} <span class="jcr">(JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}")</span>{% endif %}{% if p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}</p>
+        <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award">({{ p.award }})</span>{% endif %}{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}{% if p.jcr %} <span class="jcr">(JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}")</span>{% endif %}{% if p.kiise == "top" %} <span class="kiise top">한국정보과학회 최우수학술대회</span>{% elsif p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}</p>
         <p class="pub-links">{% if p.doi %}<a class="pub-link" href="https://doi.org/{{ p.doi }}">Paper Link</a> <a class="pub-doi" href="https://doi.org/{{ p.doi }}">DOI: {{ p.doi }}</a> {% elsif p.url %}<a class="pub-link" href="{{ p.url }}">{{ p.url_label | default: "Paper Link" }}</a> {% endif %}{% if p.bibtex %}<button class="pub-bib-btn" type="button">BibTeX</button>{% endif %}</p>
         {% if p.bibtex %}<pre class="pub-bib" hidden>{{ p.bibtex | strip | xml_escape }}</pre>{% endif %}
       </div>

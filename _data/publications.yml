@@ -11,7 +11,7 @@
 #   type     : journal | conference | book | domestic   ->  J / C / B / DC numbering
 #   short    : short venue name for yearly counts and the placeholder thumbnail (e.g. ICASSP)
 #   image    : (optional) thumbnail path, e.g. /assets/images/paper/xxx.png
-#   kiise    : (optional) true -> KIISE top-tier conference badge
+#   kiise    : (optional) true -> KIISE 우수학술대회 badge, top -> KIISE 최우수학술대회 badge
 #   jcr      : (optional) {top: "6.7", category: "..."} -> JIF Top x% tag
 #   award    : (optional) award, shown in bold red (e.g. Best Paper Award)
 #   note     : (optional) minor note, shown in plain text (e.g. challenge ranking)
@@ -21,6 +21,22 @@
 #
 # To add a new paper: copy an entry, put it at the right place (newest first) and edit it.
 
+- title: 'GRIT: Graph-Guided Refinement and Post-Retrieval Intent-Set Arbitration for Target-Free Out-of-Domain Multi-Intent Detection'
+  authors: '[Hyunku Kang], Ireh Kim, Eunseo Choi and {Chanwoo Kim}*'
+  venue: Proc. AAAI Conference on Artificial Intelligence (AAAI-27), Feb. 2027.
+  year: 2027
+  type: conference
+  short: AAAI
+  image: /assets/images/paper/aaai2027_grit.png
+  kiise: top
+  bibtex: |
+    @inproceedings{kang2027grit,
+      title     = {{GRIT}: Graph-Guided Refinement and Post-Retrieval Intent-Set Arbitration for Target-Free Out-of-Domain Multi-Intent Detection},
+      author    = {Kang, Hyunku and Kim, Ireh and Choi, Eunseo and Kim, Chanwoo},
+      booktitle = {Proc. AAAI Conference on Artificial Intelligence (AAAI-27)},
+      month     = {feb},
+      year      = {2027}
+    }
 - title: Dissecting Metric-Aligned Reinforcement Learning for AudioLLM Clinical Note Generation
   authors: '[Jeehan Ahn], Giyong Kim and {Chanwoo Kim}*'
   venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, Dec. 2026.
