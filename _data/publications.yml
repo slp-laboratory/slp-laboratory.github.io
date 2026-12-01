@@ -12,7 +12,8 @@
 #   short    : short venue name for yearly counts and the placeholder thumbnail (e.g. ICASSP)
 #   image    : (optional) thumbnail path, e.g. /assets/images/paper/xxx.png
 #   kiise    : (optional) true -> KIISE 우수학술대회 badge, top -> KIISE 최우수학술대회 badge
-#   jcr      : (optional) {top: "6.7", category: "..."} -> JIF Top x% tag
+#   jcr      : (optional) {top: "6.7", category: "..."} -> JCR badge + JIF Top x% line
+#              (top only, no category -> badge only, no JIF line)
 #   award    : (optional) award, shown in bold red (e.g. Best Paper Award)
 #   note     : (optional) minor note, shown in plain text (e.g. challenge ranking)
 #   doi      : (optional) DOI -> "Paper Link" and DOI link
@@ -1507,6 +1508,8 @@
 - title: Multichannel signal processing with deep neural networks for automatic speech recognition
   authors: '[T. Sainath], R. J. Weiss, K. W. Wilson, B. Li, A. Narayanan, E. Variani, M. Bacchiani, I. Shafran, A. Senior, K. Chin, A. Misra, and {Chanwoo Kim}'
   venue: <em>IEEE/ACM Trans. Audio, Speech, Lang. Process.</em>, Feb. 2017.
+  jcr:
+    top: '10'   # badge only (no category -> no "JIF Top x%" line)
   year: 2017
   type: journal
   short: TASLP
@@ -1547,6 +1550,8 @@
 - title: Power-normalized cepstral coefficients (PNCC) for robust speech recognition
   authors: '[{Chanwoo Kim}] and R. M. Stern'
   venue: <em>IEEE/ACM Trans. Audio, Speech, Lang. Process.</em>, pp. 1315&ndash;1329, July 2016.
+  jcr:
+    top: '10'   # badge only (no category -> no "JIF Top x%" line)
   year: 2016
   type: journal
   short: TASLP
