@@ -1330,6 +1330,7 @@
   year: 2018
   type: conference
   short: ISNN
+  image: /assets/images/paper/2018_isnn_a_comparative_study_of.png
   doi: 10.1007/978-3-319-92537-0_57
   bibtex: |
     @inbook{zhou2018comparative,
@@ -1954,6 +1955,7 @@
   year: 2006
   type: journal
   short: EURASIP
+  image: /assets/images/paper/2006_eurasip_a_robust_formant_extraction.png
   doi: 10.1155/asp/2006/67960
   bibtex: |
     @article{kim2006robust,
@@ -2071,6 +2073,7 @@
   year: 2001
   type: conference
   short: ICSP
+  image: /assets/images/paper/2001_icsp_vowel_pronunciation_accuracy_checking.png
   bibtex: |
     @inproceedings{kim2001vowel,
       title     = {Vowel pronunciation accuracy checking system based on phoneme segmentation and formants extraction},
