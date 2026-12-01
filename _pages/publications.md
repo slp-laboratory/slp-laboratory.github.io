@@ -349,6 +349,11 @@ toc: true
     cursor: pointer;
   }
   .pub-bib-btn:hover { background: #e5e7eb; }
+  /* Direct link to one paper (#bibtex-key); clicking copies the full URL */
+  .pub-perma { font-size: 14px; font-weight: 700; color: #374151 !important; background: #fff; border: 1px solid #d1d5db;
+    border-radius: 4px; padding: 3px 12px; text-decoration: none !important; }
+  .pub-perma:hover { background: #f3f4f6; }
+  .pub-perma.done { color: #047857 !important; border-color: #6ee7b7; background: #ecfdf5; }
   .pub-bib {
     position: relative;
     font-family: Menlo, Consolas, monospace;
@@ -504,7 +509,7 @@ toc: true
         <p class="pub-title"><span class="pub-no {{ cls }}">[{{ code }}-{{ num }}]</span> {{ p.title }}{% if p.title_ko %}<span class="pub-title-ko">{{ p.title_ko }}</span>{% endif %}</p>
         <p class="pub-authors">{{ authors }}</p>
         <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award"><img class="award-icon" src="/assets/images/trophy.svg" alt="Award">{{ p.award }}</span>{% if p.award_note %}<span class="award-note">{{ p.award_note }}</span>{% endif %}{% endif %}{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}{% if p.jcr %}{% assign jt = p.jcr.top | plus: 0 %}{% if jt <= 10 %} <span class="kiise top">JCR Top 10% Journal</span>{% elsif jt <= 25 %} <span class="kiise q1">JCR Q1 Journal</span>{% endif %}{% endif %}{% if p.kiise == "top" %} <span class="kiise top">한국정보과학회 최우수학술대회</span>{% if p.accept_rate %} <span class="acc-rate">(Acceptance rate: {{ p.accept_rate }}%)</span>{% endif %}{% elsif p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}{% if p.jcr.category %}<span class="jcr{% if jt <= 10 %} top10{% endif %}">JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}" in {{ p.jcr.year | default: p.year }}</span>{% endif %}</p>
-        <p class="pub-links">{% if p.doi %}<a class="pub-link" href="https://doi.org/{{ p.doi }}">Paper Link</a> <a class="pub-doi" href="https://doi.org/{{ p.doi }}">DOI: {{ p.doi }}</a> {% elsif p.url %}<a class="pub-link" href="{{ p.url }}">{{ p.url_label | default: "Paper Link" }}</a> {% endif %}{% if p.bibtex %}<button class="pub-bib-btn" type="button">BibTeX</button>{% endif %}</p>
+        <p class="pub-links">{% if p.doi %}<a class="pub-link" href="https://doi.org/{{ p.doi }}">Paper Link</a> <a class="pub-doi" href="https://doi.org/{{ p.doi }}">DOI: {{ p.doi }}</a> {% elsif p.url %}<a class="pub-link" href="{{ p.url }}">{{ p.url_label | default: "Paper Link" }}</a> {% endif %}{% if p.bibtex %}<button class="pub-bib-btn" type="button">BibTeX</button>{% endif %} <a class="pub-perma" href="#{{ pid }}" title="Copy a direct link to this paper">&#128279; Copy Link</a></p>
         {% if p.bibtex %}<pre class="pub-bib" hidden>{{ p.bibtex | strip | xml_escape }}</pre>{% endif %}
       </div>
     </div>
@@ -523,6 +528,18 @@ toc: true
         var show = pre.hasAttribute('hidden');
         if (show) pre.removeAttribute('hidden'); else pre.setAttribute('hidden', '');
         b.textContent = show ? 'Hide BibTeX' : 'BibTeX';
+      });
+    });
+    document.querySelectorAll('.pub-perma').forEach(function (a) {
+      a.addEventListener('click', function (ev) {
+        var url = location.origin + location.pathname + a.getAttribute('href');
+        if (!navigator.clipboard) return;          // fall back to a normal jump
+        ev.preventDefault();
+        history.replaceState(null, '', a.getAttribute('href'));
+        navigator.clipboard.writeText(url).then(function () {
+          a.classList.add('done'); a.textContent = '\u2713 Link copied';
+          setTimeout(function () { a.classList.remove('done'); a.innerHTML = '&#128279; Copy Link'; }, 1800);
+        });
       });
     });
     document.querySelectorAll('.pub-bib').forEach(function (pre) {
