@@ -230,9 +230,9 @@ toc: true
     display: inline-block;
     font-size: 14px;
     font-weight: 700;
-    color: #1d4ed8;
-    background: #eef4fb;
-    border: 1px solid #c7d7ea;
+    color: #fff;
+    background: #1d4ed8;
+    border: 1px solid #1d4ed8;
     border-radius: 4px;
     padding: 2px 10px;
     line-height: 1.5;
@@ -407,10 +407,10 @@ toc: true
   <div class="pub-legend-container">
     <p class="legend-line"><span class="pub-no j">J</span> International journal &nbsp;<span class="pub-no b">B</span> Book chapter &nbsp;<span class="pub-no c">C</span> International conference &nbsp;<span class="pub-no dc">DC</span> Domestic conference (numbered from the oldest)</p>
     <p class="legend-line">Authors with <u><strong>underlined bold text</strong></u> represent the first authors of the publication.</p>
-    <p class="legend-line"><span class="kiise top">JCR Top 10% Journal</span> Journal ranked in the top 10% by JIF in its JCR category</p>
-    <p class="legend-line"><span class="kiise q1">JCR Q1 Journal</span> Journal ranked in the top 25% (Q1) by JIF in its JCR category</p>
     <p class="legend-line"><span class="kiise top">한국정보과학회 최우수학술대회</span> Korean Institute of Information Scientists and Engineers (KIISE) <b>Top-tier</b> conference (최우수, highest grade)</p>
+    <p class="legend-line"><span class="kiise top">JCR Top 10% Journal</span> Journal ranked in the top 10% by JIF in its JCR category</p>
     <p class="legend-line"><span class="kiise">한국정보과학회 우수학술대회</span> Korean Institute of Information Scientists and Engineers (KIISE) <b>Excellent</b> conference (우수)</p>
+    <p class="legend-line"><span class="kiise q1">JCR Q1 Journal</span> Journal ranked in the top 25% (Q1) by JIF in its JCR category</p>
     <p class="legend-line">The superscript asterisk (<span class="legend-star">*</span>) indicates the corresponding author.</p>
   </div>
 
