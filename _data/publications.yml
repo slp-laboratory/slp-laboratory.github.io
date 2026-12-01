@@ -16,6 +16,7 @@
 #              (top only, no category -> badge only, no JIF line)
 #              JIF line ends with "in <year>": jcr.year if given, else the paper's year
 #   award    : (optional) award, shown in bold red (e.g. Best Paper Award)
+#   award_note: (optional) short description of the award, shown under it (HTML allowed)
 #   note     : (optional) minor note, shown in plain text (e.g. challenge ranking)
 #   doi      : (optional) DOI -> "Paper Link" and DOI link
 #   url      : (optional) link when there is no DOI (url_label: PDF to label it PDF)
@@ -1558,6 +1559,7 @@
   short: TASLP
   image: /assets/images/paper/2016_taslp_power_normalized_cepstral_coefficients.png
   award: IEEE Signal Processing Society (SPS) Best Paper Award - 2019
+  award_note: 'Honors the author(s) of a paper of exceptional merit, selected from papers published in the IEEE Signal Processing Society&rsquo;s transactions during the preceding six years. <a href="https://signalprocessingsociety.org/community-involvement/awards-submit-award-nomination">Award Description</a> &middot; <a href="https://signalprocessingsociety.org/sites/default/files/uploads/community_involvement/awards/Best_Paper.pdf">Recipients</a>'
   doi: 10.1109/taslp.2016.2545928
   bibtex: |
     @article{kim2016power,
