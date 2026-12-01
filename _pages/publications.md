@@ -276,7 +276,14 @@ toc: true
     font-weight: 600;
     cursor: pointer;
   }
-  .pub-filter button.active { background: #0b2545; color: #fff; border-color: #0b2545; }
+  /* Filter buttons share the colors of the [J]/[B]/[C]/[DC] badges, white text. */
+  .pub-filter button { --c: #0b2545; background: var(--c); color: #fff; border-color: var(--c); transition: filter .15s, box-shadow .15s; }
+  .pub-filter button[data-filter="journal"] { --c: #b91c4a; }
+  .pub-filter button[data-filter="book"] { --c: #7c3aed; }
+  .pub-filter button[data-filter="conference"] { --c: #1d4ed8; }
+  .pub-filter button[data-filter="domestic"] { --c: #047857; }
+  .pub-filter button:hover { filter: brightness(1.12); }
+  .pub-filter button.active { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--c); }
   .pub-filter a { margin-left: auto; font-size: 15.5px; font-weight: 600; color: #1d4ed8; }
   .pub-list .hidden { display: none; }
 
