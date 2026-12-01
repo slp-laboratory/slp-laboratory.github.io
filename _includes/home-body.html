@@ -204,7 +204,11 @@
 
   <!-- ── Stats ── -->
   <div class="slp-stats">
-    {%- assign py = site.data.publications | group_by: "year" | first -%}
+    {%- comment -%} Latest year that has already started (skips future years such as accepted 2027 papers). {%- endcomment -%}
+    {%- assign this_year = site.time | date: "%Y" | plus: 0 -%}
+    {%- assign pgroups = site.data.publications | group_by: "year" -%}
+    {%- assign py = pgroups | first -%}{%- assign found = false -%}
+    {%- for g in pgroups -%}{%- assign gy = g.name | plus: 0 -%}{%- if found == false and gy <= this_year -%}{%- assign py = g -%}{%- assign found = true -%}{%- endif -%}{%- endfor -%}
     {%- assign n_pj = site.data.publications | where: "type", "journal" | size -%}
     {%- assign n_pc = site.data.publications | where: "type", "conference" | size -%}
     {%- assign n_pub = n_pj | plus: n_pc -%}
@@ -226,6 +230,13 @@
     </div>
     <div class="slp-hl">
       <a class="slp-card" href="/publications/">
+        <img src="/assets/images/paper/aaai2027_grit.png" alt="GRIT overview">
+        <div class="body">
+          <span class="slp-venue">AAAI 2027</span>
+          <h3>GRIT: Graph-Guided Refinement and Post-Retrieval Intent-Set Arbitration for Target-Free Out-of-Domain Multi-Intent Detection</h3>
+        </div>
+      </a>
+      <a class="slp-card" href="/publications/">
         <img src="/assets/images/paper/jbhi_2026_fig_2.png" alt="Delta2Gamma multi-band EEG representation learning">
         <div class="body">
           <span class="slp-venue j">IEEE J-BHI 2026</span>
@@ -244,13 +255,6 @@
         <div class="body">
           <span class="slp-venue j">Information Sciences 2026</span>
           <h3>LMMSE: A Clinically Inspired Framework for Cognitive Evaluation of Large Language Models</h3>
-        </div>
-      </a>
-      <a class="slp-card" href="/publications/">
-        <img src="/assets/images/paper/novelcot.PNG" alt="Chain-of-thought reasoning for Alzheimer's disease detection">
-        <div class="body">
-          <span class="slp-venue j">IEEE TNSRE 2025</span>
-          <h3>A Novel Chain-of-Thought Reasoning Approach for Alzheimer&rsquo;s Disease Detection Using Large Language and Vision-Language Models</h3>
         </div>
       </a>
     </div>
