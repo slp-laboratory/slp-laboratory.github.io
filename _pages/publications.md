@@ -426,8 +426,8 @@ toc: true
     <p class="legend-line">Authors with <u><strong>underlined bold text</strong></u> represent the first authors of the publication.</p>
     <p class="legend-line"><span class="kiise top">한국정보과학회 최우수학술대회</span> Korean Institute of Information Scientists and Engineers (KIISE) <b>Top-tier</b> conference (최우수, highest grade)</p>
     <p class="legend-line"><span class="kiise top">JCR Top 10% Journal</span> Journal ranked in the top 10% by JIF in its JCR category</p>
-    <p class="legend-line"><span class="kiise">한국정보과학회 우수학술대회</span> Korean Institute of Information Scientists and Engineers (KIISE) <b>Excellent</b> conference (우수)</p>
     <p class="legend-line"><span class="kiise q1">JCR Q1 Journal</span> Journal ranked in the top 25% (Q1) by JIF in its JCR category</p>
+    <p class="legend-line"><span class="kiise">한국정보과학회 우수학술대회</span> Korean Institute of Information Scientists and Engineers (KIISE) <b>Excellent</b> conference (우수)</p>
     <p class="legend-line">The superscript asterisk (<span class="legend-star">*</span>) indicates the corresponding author.</p>
   </div>
 
@@ -476,8 +476,8 @@ toc: true
     <div class="year-count">
       {%- if l_top != "" %}<p class="yc-row"><span class="kiise top">한국정보과학회 최우수학술대회</span><span class="yc-list">{{ l_top | remove_first: ", " }}</span></p>{% endif %}
       {%- if l_j10 != "" %}<p class="yc-row"><span class="kiise top">JCR Top 10% Journal</span><span class="yc-list">{{ l_j10 | remove_first: ", " }}</span></p>{% endif %}
-      {%- if l_good != "" %}<p class="yc-row"><span class="kiise">한국정보과학회 우수학술대회</span><span class="yc-list">{{ l_good | remove_first: ", " }}</span></p>{% endif %}
       {%- if l_q1 != "" %}<p class="yc-row"><span class="kiise q1">JCR Q1 Journal</span><span class="yc-list">{{ l_q1 | remove_first: ", " }}</span></p>{% endif %}
+      {%- if l_good != "" %}<p class="yc-row"><span class="kiise">한국정보과학회 우수학술대회</span><span class="yc-list">{{ l_good | remove_first: ", " }}</span></p>{% endif %}
       {%- if l_other != "" %}<p class="yc-row"><span class="kiise plain">Other International</span><span class="yc-list">{{ l_other | remove_first: ", " }}</span></p>{% endif %}
       {%- if l_dom != "" %}<p class="yc-row"><span class="kiise plain">Other Domestic</span><span class="yc-list">{{ l_dom | remove_first: ", " }}</span></p>{% endif %}
     </div>
