@@ -1166,6 +1166,7 @@
   year: 2019
   type: conference
   short: ASRU
+  image: /assets/images/paper/2019_asru_power_law_nonlinearity_with.png
   doi: 10.1109/asru46091.2019.9003973
   bibtex: |
     @inproceedings{kim2019power,
@@ -1185,6 +1186,7 @@
   year: 2019
   type: conference
   short: ASRU
+  image: /assets/images/paper/2019_asru_end_to_end_training.png
   doi: 10.1109/asru46091.2019.9003976
   bibtex: |
     @inproceedings{kim2019end,
@@ -1204,6 +1206,7 @@
   year: 2019
   type: conference
   short: ASRU
+  image: /assets/images/paper/2019_asru_improved_multi_stage_training.png
   doi: 10.1109/asru46091.2019.9003936
   bibtex: |
     @inproceedings{garg2019improved,
@@ -1223,6 +1226,7 @@
   year: 2019
   type: conference
   short: ASRU
+  image: /assets/images/paper/2019_asru_attention_based_on_device.png
   doi: 10.1109/asru46091.2019.9004027
   bibtex: |
     @inproceedings{kim2019attention,
@@ -1242,6 +1246,7 @@
   year: 2019
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2019_interspeech_improved_vocal_tract_length.png
   kiise: true
   doi: 10.21437/interspeech.2019-3227
   bibtex: |
@@ -1262,6 +1267,7 @@
   year: 2019
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2019_interspeech_multi_task_multi_resolution.png
   kiise: true
   doi: 10.21437/interspeech.2019-3216
   bibtex: |
@@ -1282,6 +1288,7 @@
   year: 2019
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2019_icassp_robust_recognition_of_reverberant.png
   kiise: true
   doi: 10.1109/icassp.2019.8682581
   bibtex: |
@@ -1302,6 +1309,7 @@
   year: 2018
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2018_interspeech_efficient_implementation_of_the.png
   kiise: true
   doi: 10.21437/interspeech.2018-2566
   bibtex: |
@@ -1340,6 +1348,7 @@
   year: 2018
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2018_icassp_spectral_distortion_model_for.png
   kiise: true
   doi: 10.1109/icassp.2018.8462223
   bibtex: |
@@ -1360,6 +1369,7 @@
   year: 2018
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2018_icassp_sound_source_separation_using.png
   kiise: true
   doi: 10.1109/icassp.2018.8462269
   bibtex: |
@@ -1380,6 +1390,7 @@
   year: 2017
   type: conference
   short: ASRU
+  image: /assets/images/paper/2017_asru_binaural_processing_for_robust.png
   doi: 10.1109/asru.2017.8268912
   bibtex: |
     @inproceedings{menon2017binaural,
@@ -1417,6 +1428,7 @@
   year: 2017
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2017_interspeech_generation_of_simulated_utterances.png
   kiise: true
   doi: 10.21437/interspeech.2017-1510
   bibtex: |
@@ -1437,6 +1449,7 @@
   year: 2017
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2017_interspeech_acoustic_modeling_for_google.png
   kiise: true
   doi: 10.21437/interspeech.2017-234
   bibtex: |
@@ -1457,6 +1470,7 @@
   year: 2017
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2017_interspeech_robust_speech_recognition_based.png
   kiise: true
   doi: 10.21437/interspeech.2017-1665
   bibtex: |
@@ -1477,6 +1491,7 @@
   year: 2017
   type: journal
   short: TASLP
+  image: /assets/images/paper/2017_taslp_multichannel_signal_processing_with.png
   doi: 10.1109/taslp.2017.2672401
   bibtex: |
     @article{sainath2017multichannel,
@@ -1498,6 +1513,7 @@
   year: 2016
   type: conference
   short: ICA
+  image: /assets/images/paper/2016_ica_binaural_technology_and_automatic.png
   url: http://www.ica2016.org.ar/ica2016proceedings/ica2016/ICA2016-0633.pdf
   url_label: PDF
   bibtex: |
@@ -1515,6 +1531,7 @@
   year: 2016
   type: journal
   short: TASLP
+  image: /assets/images/paper/2016_taslp_power_normalized_cepstral_coefficients.png
   award: IEEE Signal Processing Society (SPS) Best Paper Award - 2019
   doi: 10.1109/taslp.2016.2545928
   bibtex: |
@@ -1537,6 +1554,7 @@
   year: 2016
   type: journal
   short: IEEE SPL
+  image: /assets/images/paper/2016_ieeespl_a_subband_based_stationary.png
   doi: 10.1109/lsp.2016.2554888
   bibtex: |
     @article{cho2016subband,
@@ -1558,6 +1576,7 @@
   year: 2015
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2015_interspeech_sound_source_separation_algorithm.png
   kiise: true
   doi: 10.21437/interspeech.2015-250
   bibtex: |
@@ -1578,6 +1597,7 @@
   year: 2014
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2014_interspeech_robust_speech_recognition_using.png
   kiise: true
   doi: 10.21437/interspeech.2014-157
   bibtex: |
@@ -1598,6 +1618,7 @@
   year: 2014
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2014_interspeech_robust_speech_recognition_in.png
   kiise: true
   doi: 10.21437/interspeech.2014-153
   bibtex: |
@@ -1618,6 +1639,7 @@
   year: 2012
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2012_icassp_two_microphone_source_separation.png
   kiise: true
   doi: 10.1109/icassp.2012.6288950
   bibtex: |
@@ -1638,6 +1660,7 @@
   year: 2012
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2012_icassp_power_normalized_cepstral_coefficients.png
   kiise: true
   award: 17th Samsung Humantech Thesis Bronze Prize
   doi: 10.1109/icassp.2012.6288820
@@ -1659,6 +1682,7 @@
   year: 2011
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2011_icassp_delta_spectral_cepstral_coefficients.png
   kiise: true
   doi: 10.1109/icassp.2011.5947425
   bibtex: |
@@ -1679,6 +1703,7 @@
   year: 2011
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2011_icassp_binaural_sound_source_separation.png
   kiise: true
   doi: 10.1109/icassp.2011.5947497
   bibtex: |
@@ -1699,6 +1724,7 @@
   year: 2010
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2010_interspeech_nonlinear_enhancement_of_onset.png
   kiise: true
   doi: 10.21437/interspeech.2010-581
   bibtex: |
@@ -1719,6 +1745,7 @@
   year: 2010
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2010_interspeech_automatic_selection_of_thresholds.png
   kiise: true
   doi: 10.21437/interspeech.2010-271
   bibtex: |
@@ -1739,6 +1766,7 @@
   year: 2010
   type: conference
   short: ICASSP
+  image: /assets/images/paper/2010_icassp_feature_extraction_for_robust.png
   kiise: true
   doi: 10.1109/icassp.2010.5495570
   bibtex: |
@@ -1758,6 +1786,7 @@
   year: 2009
   type: conference
   short: ASRU
+  image: /assets/images/paper/2009_asru_robust_speech_recognition_using.png
   award: 16th Samsung Humantech Thesis Honour Prize
   doi: 10.1109/asru.2009.5373230
   bibtex: |
@@ -1778,6 +1807,7 @@
   year: 2009
   type: conference
   short: ASRU
+  image: /assets/images/paper/2009_asru_power_function_based_power.png
   doi: 10.1109/asru.2009.5373233
   bibtex: |
     @inproceedings{kim2009power,
@@ -1797,6 +1827,7 @@
   year: 2009
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2009_interspeech_feature_extraction_for_robust.png
   kiise: true
   doi: 10.21437/interspeech.2009-5
   bibtex: |
@@ -1817,6 +1848,7 @@
   year: 2009
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2009_interspeech_signal_separation_for_robust.png
   kiise: true
   doi: 10.21437/interspeech.2009-372
   bibtex: |
@@ -1837,6 +1869,7 @@
   year: 2008
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2008_interspeech_robust_signal_to_noise.png
   kiise: true
   doi: 10.21437/interspeech.2008-644
   bibtex: |
@@ -1857,6 +1890,7 @@
   year: 2008
   type: conference
   short: HSCMA
+  image: /assets/images/paper/2008_hscma_binaural_and_multiple_microphone.png
   doi: 10.1109/hscma.2008.4538697
   bibtex: |
     @inproceedings{stern2008binaural,
@@ -1876,6 +1910,7 @@
   year: 2006
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2006_interspeech_physiologically_motivated_synchrony_based.png
   kiise: true
   doi: 10.21437/interspeech.2006-424
   bibtex: |
@@ -1896,6 +1931,7 @@
   year: 2006
   type: journal
   short: IEICE
+  image: /assets/images/paper/2006_ieice_efficient_media_synchronization_method.png
   doi: 10.1093/ietisy/e89-d.6.1901
   bibtex: |
     @article{kim2006efficient,
@@ -1937,6 +1973,7 @@
   year: 2006
   type: conference
   short: ICCE
+  image: /assets/images/paper/2006_icce_efficient_audio_video_synchronization.png
   doi: 10.1109/icce.2006.1598348
   bibtex: |
     @inproceedings{kimefficient,
@@ -1968,6 +2005,7 @@
   year: 2005
   type: journal
   short: IEEE T-CE
+  image: /assets/images/paper/2005_ieeetce_robust_dtw_based_recognition.png
   doi: 10.1109/tce.2005.1468022
   bibtex: |
     @article{kim2005robust,
@@ -1989,6 +2027,7 @@
   year: 2005
   type: conference
   short: ICCE
+  image: /assets/images/paper/2005_icce_robust_dtw_based_recognition.png
   doi: 10.1109/tce.2005.1468022
   bibtex: |
     @article{kim2005robustb,
@@ -2010,6 +2049,7 @@
   year: 2002
   type: conference
   short: INTERSPEECH
+  image: /assets/images/paper/2002_interspeech_implementation_of_intonational_quality.png
   kiise: true
   doi: 10.21437/icslp.2002-250
   bibtex: |
