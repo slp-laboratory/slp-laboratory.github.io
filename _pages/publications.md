@@ -479,7 +479,7 @@ toc: true
       {%- if l_q1 != "" %}<p class="yc-row"><span class="kiise q1">JCR Q1 Journal</span><span class="yc-list">{{ l_q1 | remove_first: ", " }}</span></p>{% endif %}
       {%- if l_good != "" %}<p class="yc-row"><span class="kiise">한국정보과학회 우수학술대회</span><span class="yc-list">{{ l_good | remove_first: ", " }}</span></p>{% endif %}
       {%- if l_other != "" %}<p class="yc-row"><span class="kiise plain">Other International</span><span class="yc-list">{{ l_other | remove_first: ", " }}</span></p>{% endif %}
-      {%- if l_dom != "" %}<p class="yc-row"><span class="kiise plain">Other Domestic</span><span class="yc-list">{{ l_dom | remove_first: ", " }}</span></p>{% endif %}
+      {%- if l_dom != "" %}<p class="yc-row"><span class="kiise plain">Domestic</span><span class="yc-list">{{ l_dom | remove_first: ", " }}</span></p>{% endif %}
     </div>
 {% for p in y.items %}
     {%- case p.type -%}
