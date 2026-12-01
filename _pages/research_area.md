@@ -16,6 +16,7 @@ toc: true
     box-shadow: 0 10px 28px rgba(11,37,69,0.15);
   }
   .section:nth-of-type(even) { flex-direction: row-reverse; background: linear-gradient(135deg, #13315c 0%, #1d4ed8 100%); }
+  .section { scroll-margin-top: 20px; }
   .content { flex: 1 1 55%; }
   .image { flex: 1 1 40%; }
   .section h2 { font-size: 24px; margin: 0 0 14px; color: #fff; border: none; }
@@ -31,7 +32,7 @@ toc: true
 </style>
 
 
-<div class="section">
+<div class="section" id="genspeech">
   <div class="content">
     <h2>1. Generative Speech/Language Model</h2>
     <p>Researching techniques to engineer AI models that generate text or speech closely resembling human communication.</p>
@@ -46,7 +47,7 @@ toc: true
     <img src="../assets/images/research_area/genspeech.PNG" alt="Generate Speech">
   </div>
 </div>
-<div class="section">
+<div class="section" id="compression">
   <div class="content">
     <h2>2. Model Compression & Optimization</h2>
     <p>Developing methods to reduce the size and computational demands of AI models while preserving or enhancing their performance.</p>
@@ -60,7 +61,7 @@ toc: true
     <img src="../assets/images/research_area/compression.PNG" alt="Model Compression">
   </div>
 </div>
-<div class="section">
+<div class="section" id="multimodal">
   <div class="content">
     <h2>3. Multimodal Processing</h2>
     <p>Investigating approaches to integrate and analyze data from multiple sensory modes to improve AI's interpretation and response accuracy.</p>
@@ -74,7 +75,7 @@ toc: true
     <img src="../assets/images/research_area/multimodal.PNG" alt="Multimodal">
   </div>
 </div>
-<div class="section">
+<div class="section" id="speech">
   <div class="content">
     <h2>4. Speech Recognition/Synthesis</h2>
     <p>Exploring techniques to accurately transcribe spoken language into text and generate spoken language from text, aiming to mirror natural human speech.</p>
@@ -88,7 +89,7 @@ toc: true
     <img src="../assets/images/research_area/speech.PNG" alt="Speech">
   </div>
 </div>
-<div class="section">
+<div class="section" id="nlu">
   <div class="content">
     <h2>5. Natural Language Understanding</h2>
     <p>Advancing methods to enable AI systems to comprehend, interpret, and reason about human language in a manner that mirrors human understanding.</p>
@@ -102,7 +103,7 @@ toc: true
     <img src="../assets/images/research_area/nlu.PNG" alt="nlu">
   </div>
 </div>
-<div class="section">
+<div class="section" id="biomedical">
   <div class="content">
     <h2>6. Biomedical AI & Biosignal Processing</h2>
     <p>Developing AI-driven methods to analyze biomedical signals and healthcare data for improved health assessment, monitoring, and clinical decision support.</p>
