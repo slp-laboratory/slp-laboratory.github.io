@@ -271,7 +271,8 @@ toc: true
     letter-spacing: 0.04em;
   }
   .ph-label.small { font-size: 20px; }
-  .pub-venue .award { color: #b91c1c; font-weight: 600; font-style: normal; }
+  .pub-venue .award { color: #b91c1c; font-weight: 700; font-style: normal; white-space: nowrap; }
+  .award-icon { width: 26px; height: 26px; vertical-align: -6px; margin: 0 4px 0 2px; }
   .pub-venue .note { color: #1f2937; font-weight: 400; font-style: normal; }
   .pub-venue .kiise { font-style: normal; }
   /* Gold = KIISE 최우수 / JCR Top 10%, silver (base .kiise) = KIISE 우수 / JCR Q1 */
@@ -498,7 +499,7 @@ toc: true
       <div class="pub-info">
         <p class="pub-title"><span class="pub-no {{ cls }}">[{{ code }}-{{ num }}]</span> {{ p.title }}{% if p.title_ko %}<span class="pub-title-ko">{{ p.title_ko }}</span>{% endif %}</p>
         <p class="pub-authors">{{ authors }}</p>
-        <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award">({{ p.award }})</span>{% endif %}{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}{% if p.jcr %}{% assign jt = p.jcr.top | plus: 0 %}{% if jt <= 10 %} <span class="kiise top">JCR Top 10% Journal</span>{% elsif jt <= 25 %} <span class="kiise q1">JCR Q1 Journal</span>{% endif %}{% endif %}{% if p.kiise == "top" %} <span class="kiise top">한국정보과학회 최우수학술대회</span>{% if p.accept_rate %} <span class="acc-rate">(Acceptance rate: {{ p.accept_rate }}%)</span>{% endif %}{% elsif p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}{% if p.jcr.category %}<span class="jcr{% if jt <= 10 %} top10{% endif %}">JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}" in {{ p.jcr.year | default: p.year }}</span>{% endif %}</p>
+        <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award"><img class="award-icon" src="/assets/images/trophy.svg" alt="Award">{{ p.award }}</span>{% endif %}{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}{% if p.jcr %}{% assign jt = p.jcr.top | plus: 0 %}{% if jt <= 10 %} <span class="kiise top">JCR Top 10% Journal</span>{% elsif jt <= 25 %} <span class="kiise q1">JCR Q1 Journal</span>{% endif %}{% endif %}{% if p.kiise == "top" %} <span class="kiise top">한국정보과학회 최우수학술대회</span>{% if p.accept_rate %} <span class="acc-rate">(Acceptance rate: {{ p.accept_rate }}%)</span>{% endif %}{% elsif p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}{% if p.jcr.category %}<span class="jcr{% if jt <= 10 %} top10{% endif %}">JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}" in {{ p.jcr.year | default: p.year }}</span>{% endif %}</p>
         <p class="pub-links">{% if p.doi %}<a class="pub-link" href="https://doi.org/{{ p.doi }}">Paper Link</a> <a class="pub-doi" href="https://doi.org/{{ p.doi }}">DOI: {{ p.doi }}</a> {% elsif p.url %}<a class="pub-link" href="{{ p.url }}">{{ p.url_label | default: "Paper Link" }}</a> {% endif %}{% if p.bibtex %}<button class="pub-bib-btn" type="button">BibTeX</button>{% endif %}</p>
         {% if p.bibtex %}<pre class="pub-bib" hidden>{{ p.bibtex | strip | xml_escape }}</pre>{% endif %}
       </div>
