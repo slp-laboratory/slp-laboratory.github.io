@@ -14,6 +14,7 @@
 #   kiise    : (optional) true -> KIISE 우수학술대회 badge, top -> KIISE 최우수학술대회 badge
 #   jcr      : (optional) {top: "6.7", category: "..."} -> JCR badge + JIF Top x% line
 #              (top only, no category -> badge only, no JIF line)
+#              JIF line ends with "in <year>": jcr.year if given, else the paper's year
 #   award    : (optional) award, shown in bold red (e.g. Best Paper Award)
 #   note     : (optional) minor note, shown in plain text (e.g. challenge ranking)
 #   doi      : (optional) DOI -> "Paper Link" and DOI link
