@@ -29,6 +29,7 @@
   short: AAAI
   image: /assets/images/paper/aaai2027_grit.png
   kiise: top
+  accept_rate: '13.2'
   bibtex: |
     @inproceedings{kang2027grit,
       title     = {{GRIT}: Graph-Guided Refinement and Post-Retrieval Intent-Set Arbitration for Target-Free Out-of-Domain Multi-Intent Detection},
