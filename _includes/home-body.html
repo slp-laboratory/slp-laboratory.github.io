@@ -204,8 +204,8 @@
 
   <!-- ── Stats ── -->
   <div class="slp-stats">
-    {%- comment -%} Latest year that has already started (skips future years such as accepted 2027 papers). {%- endcomment -%}
-    {%- assign this_year = site.time | date: "%Y" | plus: 0 -%}
+    {%- comment -%} Year shown in the "Papers in YYYY" stat. Change by hand when the new year has enough papers. {%- endcomment -%}
+    {%- assign this_year = 2026 -%}
     {%- assign pgroups = site.data.publications | group_by: "year" -%}
     {%- assign py = pgroups | first -%}{%- assign found = false -%}
     {%- for g in pgroups -%}{%- assign gy = g.name | plus: 0 -%}{%- if found == false and gy <= this_year -%}{%- assign py = g -%}{%- assign found = true -%}{%- endif -%}{%- endfor -%}
