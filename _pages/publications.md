@@ -348,8 +348,7 @@ toc: true
   }
   .pub-filter a.bib-all { margin-left: auto; }
   .pub-filter a.bib-all + a { margin-left: 12px; }
-  .pub-venue .jcr { color: #1d4ed8; font-weight: 700; font-style: normal; }
-  .pub-venue .jcr.top10 { color: #b45309; }
+  .pub-venue .jcr { display: block; margin-top: 4px; color: #222; font-weight: 400; font-style: normal; }
   .pub-doi {
     font-family: Menlo, Consolas, monospace;
     font-size: 14px;
@@ -468,7 +467,7 @@ toc: true
       <div class="pub-info">
         <p class="pub-title"><span class="pub-no {{ cls }}">[{{ code }}-{{ num }}]</span> {{ p.title }}{% if p.title_ko %}<span class="pub-title-ko">{{ p.title_ko }}</span>{% endif %}</p>
         <p class="pub-authors">{{ authors }}</p>
-        <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award">({{ p.award }})</span>{% endif %}{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}{% if p.jcr %}{% assign jt = p.jcr.top | plus: 0 %} <span class="jcr{% if jt <= 10 %} top10{% endif %}">(JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}")</span>{% if jt <= 10 %} <span class="kiise top">JCR Top 10% Journal</span>{% elsif jt <= 25 %} <span class="kiise q1">JCR Q1 Journal</span>{% endif %}{% endif %}{% if p.kiise == "top" %} <span class="kiise top">한국정보과학회 최우수학술대회</span>{% elsif p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}</p>
+        <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award">({{ p.award }})</span>{% endif %}{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}{% if p.jcr %}{% assign jt = p.jcr.top | plus: 0 %}{% if jt <= 10 %} <span class="kiise top">JCR Top 10% Journal</span>{% elsif jt <= 25 %} <span class="kiise q1">JCR Q1 Journal</span>{% endif %}{% endif %}{% if p.kiise == "top" %} <span class="kiise top">한국정보과학회 최우수학술대회</span>{% elsif p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}{% if p.jcr %}<span class="jcr">JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}"</span>{% endif %}</p>
         <p class="pub-links">{% if p.doi %}<a class="pub-link" href="https://doi.org/{{ p.doi }}">Paper Link</a> <a class="pub-doi" href="https://doi.org/{{ p.doi }}">DOI: {{ p.doi }}</a> {% elsif p.url %}<a class="pub-link" href="{{ p.url }}">{{ p.url_label | default: "Paper Link" }}</a> {% endif %}{% if p.bibtex %}<button class="pub-bib-btn" type="button">BibTeX</button>{% endif %}</p>
         {% if p.bibtex %}<pre class="pub-bib" hidden>{{ p.bibtex | strip | xml_escape }}</pre>{% endif %}
       </div>
