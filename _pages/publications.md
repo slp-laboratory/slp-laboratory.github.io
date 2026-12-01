@@ -50,6 +50,15 @@ toc: true
   }
 
   /* ── Thumbnail ── */
+  /* Click a thumbnail to open it large. */
+  img.pub-thumb { cursor: zoom-in; }
+  .pub-lightbox { position: fixed; inset: 0; z-index: 10000; display: none; align-items: center; justify-content: center;
+    padding: 24px; background: rgba(10, 15, 30, .82); cursor: zoom-out; }
+  .pub-lightbox.open { display: flex; }
+  .pub-lightbox img { max-width: min(1400px, 95vw); max-height: 90vh; background: #fff; border-radius: 6px;
+    box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+  .pub-lightbox .lb-close { position: absolute; top: 14px; right: 22px; color: #fff; font-size: 38px; line-height: 1;
+    background: none; border: 0; cursor: pointer; }
   .pub-thumb {
     flex: 0 0 220px;
     width: 220px;
@@ -550,6 +559,22 @@ toc: true
         apply(b.getAttribute('data-filter'));
       });
     });
+  })();
+</script>
+
+<div class="pub-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged figure"><button class="lb-close" type="button" aria-label="Close">&times;</button><img alt=""></div>
+<script>
+  (function () {
+    var box = document.querySelector('.pub-lightbox'), big = box.querySelector('img');
+    function close() { box.classList.remove('open'); big.removeAttribute('src'); document.body.style.overflow = ''; }
+    document.querySelectorAll('img.pub-thumb').forEach(function (im) {
+      im.addEventListener('click', function () {
+        big.src = im.currentSrc || im.src; big.alt = im.alt;
+        box.classList.add('open'); document.body.style.overflow = 'hidden';
+      });
+    });
+    box.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
   })();
 </script>
 
