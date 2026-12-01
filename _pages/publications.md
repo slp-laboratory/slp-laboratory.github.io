@@ -405,8 +405,8 @@ toc: true
   <div class="pub-legend-container">
     <p class="legend-line"><span class="pub-no j">J</span> International journal &nbsp;<span class="pub-no b">B</span> Book chapter &nbsp;<span class="pub-no c">C</span> International conference &nbsp;<span class="pub-no dc">DC</span> Domestic conference (numbered from the oldest)</p>
     <p class="legend-line">Authors with <u><strong>underlined bold text</strong></u> represent the first authors of the publication.</p>
-    <p class="legend-line"><span class="kiise top">한국정보과학회 최우수학술대회</span> KIISE <b>Top-tier</b> conference (최우수, highest grade, e.g., AAAI)</p>
-    <p class="legend-line"><span class="kiise">한국정보과학회 우수학술대회</span> KIISE <b>Excellent</b> conference (우수, e.g., ICASSP, INTERSPEECH, EMNLP)</p>
+    <p class="legend-line"><span class="kiise top">한국정보과학회 최우수학술대회</span> KIISE <b>Top-tier</b> conference (최우수, highest grade)</p>
+    <p class="legend-line"><span class="kiise">한국정보과학회 우수학술대회</span> KIISE <b>Excellent</b> conference (우수)</p>
     <p class="legend-line">The superscript asterisk (<span class="legend-star">*</span>) indicates the corresponding author.</p>
   </div>
 
