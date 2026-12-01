@@ -1,5 +1,5 @@
 {%- comment -%} Used by the Publications page: appends one venue count ("yc_txt") to the
-    yearly-count row of its badge tier (KIISE 최우수 > JCR Top 10% > KIISE 우수 > JCR Q1 > other international > domestic).
+    yearly-count row of its badge tier (KIISE 최우수 > JCR Top 10% > KIISE 우수 > JCR Top 10–25% > other international > domestic).
     Expects f = first paper of the venue group. {%- endcomment -%}
 {%- assign yc_jt = 100 -%}{%- if f.jcr -%}{%- assign yc_jt = f.jcr.top | plus: 0 -%}{%- endif -%}
 {%- if f.kiise == "top" -%}{%- capture l_top -%}{{ l_top }}, {{ yc_txt }}{%- endcapture -%}
