@@ -372,6 +372,7 @@ toc: true
   }
   .year-count .yc-row { display: flex; align-items: flex-start; gap: 10px; margin: 0 0 6px; font-size: inherit; }
   .year-count .yc-row .kiise { flex: 0 0 200px; text-align: center; box-sizing: border-box; }
+  .kiise.plain { color: #4b5563; background: #fff; border-color: #d1d5db; box-shadow: none; font-weight: 600; }
   .year-count .yc-list { line-height: 1.6; padding-top: 1px; }
   @media (max-width: 640px) { .year-count .yc-row { flex-direction: column; gap: 3px; } .year-count .yc-row .kiise { flex: none; } }
   .year-count + .pub-item { border-top: none; padding-top: 0; }
@@ -440,7 +441,7 @@ toc: true
         venue_order, then other conferences (by count), then venues in venue_last. {%- endcomment -%}
     {%- assign venue_order = "EMNLP,EMNLP (Findings),INTERSPEECH,ICASSP,ASRU,SLT,BioCAS,IJCNN" | split: "," -%}
     {%- assign venue_last = "SLT (Challenge Track)" | split: "," -%}
-    {%- assign l_top = "" -%}{%- assign l_j10 = "" -%}{%- assign l_good = "" -%}{%- assign l_q1 = "" -%}{%- assign l_other = "" -%}
+    {%- assign l_top = "" -%}{%- assign l_j10 = "" -%}{%- assign l_good = "" -%}{%- assign l_q1 = "" -%}{%- assign l_other = "" -%}{%- assign l_dom = "" -%}
     {%- for s in (1..y.size) reversed -%}{%- for v in venues -%}{%- assign f = v.items | first -%}
       {%- if v.size == s and f.type == "journal" or v.size == s and f.type == "book" -%}
         {%- capture yc_txt -%}{{ v.name }}{% if f.jcr %}{% assign jt = f.jcr.top | plus: 0 %}<span class="rank{% if jt <= 10 %} top10{% endif %}">({{ f.jcr.top }}%)</span>{% endif %}: {{ v.size }}{%- endcapture -%}{%- include pub-yc-add.html -%}
@@ -461,14 +462,15 @@ toc: true
       {%- if v.name == name -%}{%- capture yc_txt -%}{{ v.name }}: {{ v.size }}{%- endcapture -%}{%- include pub-yc-add.html -%}{%- endif -%}
     {%- endfor -%}{%- endfor -%}
     {%- for v in venues -%}{%- assign f = v.items | first -%}
-      {%- if f.type == "domestic" -%}{%- capture yc_txt -%}{{ v.name }} (Domestic): {{ v.size }}{%- endcapture -%}{%- include pub-yc-add.html -%}{%- endif -%}
+      {%- if f.type == "domestic" -%}{%- capture yc_txt -%}{{ v.name }}: {{ v.size }}{%- endcapture -%}{%- include pub-yc-add.html -%}{%- endif -%}
     {%- endfor %}
     <div class="year-count">
       {%- if l_top != "" %}<p class="yc-row"><span class="kiise top">한국정보과학회 최우수학술대회</span><span class="yc-list">{{ l_top | remove_first: ", " }}</span></p>{% endif %}
       {%- if l_j10 != "" %}<p class="yc-row"><span class="kiise top">JCR Top 10% Journal</span><span class="yc-list">{{ l_j10 | remove_first: ", " }}</span></p>{% endif %}
       {%- if l_good != "" %}<p class="yc-row"><span class="kiise">한국정보과학회 우수학술대회</span><span class="yc-list">{{ l_good | remove_first: ", " }}</span></p>{% endif %}
       {%- if l_q1 != "" %}<p class="yc-row"><span class="kiise q1">JCR Q1 Journal</span><span class="yc-list">{{ l_q1 | remove_first: ", " }}</span></p>{% endif %}
-      {%- if l_other != "" %}<p class="yc-row"><span class="yc-list">{{ l_other | remove_first: ", " }}</span></p>{% endif %}
+      {%- if l_other != "" %}<p class="yc-row"><span class="kiise plain">Other International</span><span class="yc-list">{{ l_other | remove_first: ", " }}</span></p>{% endif %}
+      {%- if l_dom != "" %}<p class="yc-row"><span class="kiise plain">Other Domestic</span><span class="yc-list">{{ l_dom | remove_first: ", " }}</span></p>{% endif %}
     </div>
 {% for p in y.items %}
     {%- case p.type -%}
