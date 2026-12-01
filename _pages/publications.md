@@ -41,6 +41,9 @@ toc: true
     gap: 36px;
   }
 
+  /* Each paper has id = its BibTeX key, so /publications/#kang2027grit jumps to it */
+  .pub-item { scroll-margin-top: 24px; }
+  .pub-item:target { background: #fffbeb; box-shadow: 0 0 0 8px #fffbeb; border-radius: 4px; transition: background .6s; }
   .pub-item {
     display: flex;
     flex-direction: row;
@@ -489,7 +492,8 @@ toc: true
       {%- else -%}{% assign code = "C" %}{% assign cls = "c" %}{% assign num = cnt_c %}{% assign cnt_c = cnt_c | minus: 1 %}{% assign dt = "conf" %}
     {%- endcase %}
     {%- assign authors = p.authors | replace: "[", '<span class="first-author">' | replace: "]", "</span>" | replace: "{", '<span class="pi-author">' | replace: "}", "</span>" | replace: "*", "<sup>*</sup>" %}
-    <div class="pub-item" data-type="{{ p.type | default: 'conference' }}">
+    {%- assign pid = p.bibtex | split: "{" | slice: 1 | first | split: "," | first | strip %}
+    <div class="pub-item" id="{{ pid }}" data-type="{{ p.type | default: 'conference' }}">
       {% if p.image %}<img class="pub-thumb" src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy">{% else %}<div class="pub-thumb pub-thumb-ph {{ dt }}"><span class="ph-label{% if p.short.size > 7 %} small{% endif %}">{{ p.short }}</span></div>{% endif %}
       <div class="pub-info">
         <p class="pub-title"><span class="pub-no {{ cls }}">[{{ code }}-{{ num }}]</span> {{ p.title }}{% if p.title_ko %}<span class="pub-title-ko">{{ p.title_ko }}</span>{% endif %}</p>
