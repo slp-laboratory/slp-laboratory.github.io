@@ -2,6 +2,7 @@
 # style: cards -> photo cards (name, name_ko, photo, email, interests)
 # style: list  -> simple text list (items)
 # anchor: optional id used by the Members submenu links (/members/#anchor)
+# role: optional role badge shown on the photo (e.g. Lead Graduate Student (랩장))
 # easter: optional easter-egg (click the name, then type the sequence)
 
 sections:
@@ -38,6 +39,7 @@ sections:
     - Spoken Language Understanding
   - name: Kyungseok Oh
     name_ko: 오경석
+    role: Lead Graduate Student (랩장)
     photo: /assets/images/member/kyoungseok.png
     email: lshh0000@korea.ac.kr
     interests:

@@ -18,6 +18,15 @@ toc: true
     background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden;
     transition: transform .18s ease, box-shadow .18s ease;
   }
+  .student { position: relative; }
+  .student.has-role { border: 2px solid #d4a017; box-shadow: 0 0 0 3px rgba(242,193,78,.25); }
+  .role-badge {
+    position: absolute; top: 10px; left: 10px; z-index: 1;
+    font-size: 12px; font-weight: 800; color: #4a2c00; white-space: nowrap;
+    background: linear-gradient(180deg,#fde68a 0%,#f2c14e 45%,#d4a017 100%);
+    border: 1px solid #b8860b; border-radius: 999px; padding: 3px 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.8);
+  }
   .student:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(11,37,69,0.14); }
   .student img { width: 100%; aspect-ratio: 3 / 4; height: auto; object-fit: cover; display: block; }
   .info { padding: 14px 16px 16px; }
@@ -39,7 +48,8 @@ toc: true
   <h1>{{ sec.title }} <span class="count">({{ sec.members | size }})</span></h1>
   <div class="profile">
     {%- for m in sec.members %}
-    <div class="student" data-nosnippet>
+    <div class="student{% if m.role %} has-role{% endif %}" data-nosnippet>
+      {%- if m.role %}<span class="role-badge">&#9733; {{ m.role }}</span>{% endif %}
       <img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">
       <div class="info">
         <div class="name{% if m.easter %} easter-trigger" data-sequence="{{ m.easter.sequence }}" data-img="{{ m.easter.img }}{% endif %}">{{ m.name }}{% if m.name_ko %} ({{ m.name_ko }}){% endif %}</div>
