@@ -349,6 +349,11 @@ toc: true
     cursor: pointer;
   }
   .pub-bib-btn:hover { background: #e5e7eb; }
+  /* arXiv / Code / Project / Demo / Video / Dataset / Slides buttons */
+  .pub-extra { font-size: 14px; font-weight: 700; color: #0b2545 !important; background: #f0f5ff; border: 1px solid #c7d7ea;
+    border-radius: 4px; padding: 3px 10px; text-decoration: none !important; white-space: nowrap; }
+  .pub-extra:hover { background: #e0ebff; }
+  .pub-extra i { margin-right: 3px; }
   /* Direct link to one paper (#bibtex-key); clicking copies the full URL */
   .pub-perma { font-size: 14px; font-weight: 700; color: #374151 !important; background: #fff; border: 1px solid #d1d5db;
     border-radius: 4px; padding: 3px 12px; text-decoration: none !important; }
@@ -509,7 +514,7 @@ toc: true
         <p class="pub-title"><span class="pub-no {{ cls }}">[{{ code }}-{{ num }}]</span> {{ p.title }}{% if p.title_ko %}<span class="pub-title-ko">{{ p.title_ko }}</span>{% endif %}</p>
         <p class="pub-authors">{{ authors }}</p>
         <p class="pub-venue">{{ p.venue }}{% if p.award %} <span class="award"><img class="award-icon" src="/assets/images/trophy.svg" alt="Award">{{ p.award }}</span>{% if p.award_note %}<span class="award-note">{{ p.award_note }}</span>{% endif %}{% endif %}{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}{% if p.jcr %}{% assign jt = p.jcr.top | plus: 0 %}{% if jt <= 10 %} <span class="kiise top">JCR Top 10% Journal</span>{% elsif jt <= 25 %} <span class="kiise q1">JCR Top 10&ndash;25% Journal</span>{% endif %}{% endif %}{% if p.kiise == "top" %} <span class="kiise top">한국정보과학회 최우수학술대회</span>{% if p.accept_rate %} <span class="acc-rate">(Acceptance rate: {{ p.accept_rate }}%)</span>{% endif %}{% elsif p.kiise %} <span class="kiise">한국정보과학회 우수학술대회</span>{% endif %}{% if p.jcr.category %}<span class="jcr{% if jt <= 10 %} top10{% endif %}">JIF Top {{ p.jcr.top }}% in the JCR category of "{{ p.jcr.category }}" in {{ p.jcr.year | default: p.year }}</span>{% endif %}</p>
-        <p class="pub-links">{% if p.doi %}<a class="pub-link" href="https://doi.org/{{ p.doi }}">Paper Link</a> <a class="pub-doi" href="https://doi.org/{{ p.doi }}">DOI: {{ p.doi }}</a> {% elsif p.url %}<a class="pub-link" href="{{ p.url }}">{{ p.url_label | default: "Paper Link" }}</a> {% endif %}{% if p.bibtex %}<button class="pub-bib-btn" type="button">BibTeX</button>{% endif %} <a class="pub-perma" href="#{{ pid }}" title="Copy a direct link to this paper">&#128279; Copy Link</a></p>
+        <p class="pub-links">{% if p.doi %}<a class="pub-link" href="https://doi.org/{{ p.doi }}">Paper Link</a> <a class="pub-doi" href="https://doi.org/{{ p.doi }}">DOI: {{ p.doi }}</a> {% elsif p.url %}<a class="pub-link" href="{{ p.url }}">{{ p.url_label | default: "Paper Link" }}</a> {% endif %}{% if p.arxiv %}{% if p.arxiv contains "://" %}{% assign ax = p.arxiv %}{% else %}{% assign ax = "https://arxiv.org/abs/" | append: p.arxiv %}{% endif %}<a class="pub-extra" href="{{ ax }}"><i class="ai fas fa-file-alt"></i> arXiv</a> {% endif %}{% if p.code %}<a class="pub-extra" href="{{ p.code }}"><i class="fab fa-github"></i> Code</a> {% endif %}{% if p.project %}<a class="pub-extra" href="{{ p.project }}"><i class="fas fa-globe"></i> Project</a> {% endif %}{% if p.demo %}<a class="pub-extra" href="{{ p.demo }}"><i class="fas fa-play-circle"></i> Demo</a> {% endif %}{% if p.video %}<a class="pub-extra" href="{{ p.video }}"><i class="fab fa-youtube"></i> Video</a> {% endif %}{% if p.dataset %}<a class="pub-extra" href="{{ p.dataset }}"><i class="fas fa-database"></i> Dataset</a> {% endif %}{% if p.slides %}<a class="pub-extra" href="{{ p.slides }}"><i class="fas fa-chalkboard"></i> Slides</a> {% endif %}{% if p.bibtex %}<button class="pub-bib-btn" type="button">BibTeX</button>{% endif %} <a class="pub-perma" href="#{{ pid }}" title="Copy a direct link to this paper">&#128279; Copy Link</a></p>
         {% if p.bibtex %}<pre class="pub-bib" hidden>{{ p.bibtex | strip | xml_escape }}</pre>{% endif %}
       </div>
     </div>

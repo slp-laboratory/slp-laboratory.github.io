@@ -32,6 +32,13 @@ toc: true
   .info { padding: 14px 16px 16px; }
   .name { font-size: 17px; font-weight: 800; color: #0b2545; }
   .email { margin-top: 4px; font-size: 13px; color: #4b5563; word-break: break-all; }
+  .program { margin-top: 2px; font-size: 13px; font-weight: 700; color: #8b0029; }
+  .links { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .links a { font-size: 12px; font-weight: 700; color: #0b2545; background: #f3f4f6; border: 1px solid #e5e7eb;
+    border-radius: 999px; padding: 2px 9px; text-decoration: none; white-space: nowrap; }
+  .links a:hover { background: #e0ebff; border-color: #c7d7ea; }
+  .alum .now { color: #047857; font-weight: 700; }
+  .alum a { color: #0b2545; margin-left: 2px; }
   .info ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
   .container .info li {
     font-size: 12px !important; font-weight: 600; color: #1d4ed8; background: #eff6ff;
@@ -53,7 +60,17 @@ toc: true
       <img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">
       <div class="info">
         <div class="name{% if m.easter %} easter-trigger" data-sequence="{{ m.easter.sequence }}" data-img="{{ m.easter.img }}{% endif %}">{{ m.name }}{% if m.name_ko %} ({{ m.name_ko }}){% endif %}</div>
+        {%- if m.program or m.since %}<div class="program">{{ m.program }}{% if m.program and m.since %} &middot; {% endif %}{% if m.since %}since {{ m.since }}{% endif %}</div>{% endif %}
         <div class="email"><strong>Email</strong>: {{ m.email }}</div>
+        {%- if m.homepage or m.github or m.scholar or m.linkedin or m.cv %}
+        <div class="links">
+          {%- if m.homepage %}<a href="{{ m.homepage }}" title="Personal page"><i class="fas fa-home"></i> Homepage</a>{% endif %}
+          {%- if m.github %}<a href="{{ m.github }}" title="GitHub"><i class="fab fa-github"></i> GitHub</a>{% endif %}
+          {%- if m.scholar %}<a href="{{ m.scholar }}" title="Google Scholar"><i class="fas fa-graduation-cap"></i> Scholar</a>{% endif %}
+          {%- if m.linkedin %}<a href="{{ m.linkedin }}" title="LinkedIn"><i class="fab fa-linkedin"></i> LinkedIn</a>{% endif %}
+          {%- if m.cv %}<a href="{{ m.cv }}" title="CV"><i class="fas fa-file-alt"></i> CV</a>{% endif %}
+        </div>
+        {%- endif %}
         <ul>
           {%- for i in m.interests %}
           <li>{{ i }}</li>
@@ -67,7 +84,18 @@ toc: true
   <h1>{{ sec.title }}</h1>
   <ul>
     {%- for i in sec.items %}
+    {%- if i.name or i.name_ko %}
+    <li class="alum"><b>{% if i.name_ko %}{{ i.name_ko }}{% if i.name %} ({{ i.name }}){% endif %}{% else %}{{ i.name }}{% endif %}</b>
+      {%- if i.degree %} &ndash; {{ i.degree }}{% if i.year %}, {{ i.year }}{% endif %}{% endif %}
+      {%- if i.thesis %} &middot; <em>{{ i.thesis }}</em>{% endif %}
+      {%- if i.now %} <span class="now">&rarr; {{ i.now }}</span>{% endif %}
+      {%- if i.email %} &middot; {{ i.email }}{% endif %}
+      {%- if i.homepage %} <a href="{{ i.homepage }}"><i class="fas fa-home"></i></a>{% endif %}
+      {%- if i.linkedin %} <a href="{{ i.linkedin }}"><i class="fab fa-linkedin"></i></a>{% endif %}
+      {%- if i.github %} <a href="{{ i.github }}"><i class="fab fa-github"></i></a>{% endif %}</li>
+    {%- else %}
     <li>{{ i }}</li>
+    {%- endif %}
     {%- endfor %}
   </ul>
   {%- endif %}

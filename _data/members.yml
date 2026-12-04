@@ -2,6 +2,13 @@
 # style: cards -> photo cards (name, name_ko, photo, email, interests)
 # style: list  -> simple text list (items)
 # anchor: optional id used by the Members submenu links (/members/#anchor)
+# Optional card fields:
+#   program  : e.g. "Ph.D. Student", "M.S./Ph.D. Integrated", "M.S. Student"  (shown under the name)
+#   since    : e.g. "2025.03"                                                   (shown as "since 2025.03")
+#   homepage / github / scholar / linkedin / cv : URLs -> link buttons on the card
+# Alumni items: either plain text, or
+#   - {name_ko: 박찬우, name: Chanwoo Park, degree: Ph.D., year: '2026.08', thesis: ..., now: 'Samsung Research',
+#      email: ..., homepage: ..., linkedin: ..., github: ...}
 # role: optional role badge shown on the photo (e.g. Lead Graduate Student (랩장))
 # easter: optional easter-egg (click the name, then type the sequence)
 
@@ -205,8 +212,17 @@ sections:
   anchor: alumni
   style: list
   items:
-  - 박찬우 (Ph.D, 2026.08), cksdn1290@korea.ac.kr
-  - 우성묵 (MS, 2026.08), woomook0524@korea.ac.kr
+  - name_ko: 박찬우
+    name: Chanwoo Park
+    degree: Ph.D.
+    year: '2026.08'
+    now:          # current position, e.g. Samsung Research
+    email: cksdn1290@korea.ac.kr
+  - name_ko: 우성묵
+    degree: M.S.
+    year: '2026.08'
+    now:
+    email: woomook0524@korea.ac.kr
 - title: Part-time thesis MS Student
   style: list
   items:

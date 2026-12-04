@@ -20,6 +20,13 @@
 #   note     : (optional) minor note, shown in plain text (e.g. challenge ranking)
 #   doi      : (optional) DOI -> "Paper Link" and DOI link
 #   url      : (optional) link when there is no DOI (url_label: PDF to label it PDF)
+#   arxiv    : (optional) arXiv id (e.g. 2501.01234) or full URL -> "arXiv" button
+#   code     : (optional) code URL (e.g. GitHub)           -> "Code" button
+#   project  : (optional) project page URL                 -> "Project" button
+#   demo     : (optional) demo page URL (e.g. audio samples) -> "Demo" button
+#   video    : (optional) video URL (e.g. YouTube talk)    -> "Video" button
+#   dataset  : (optional) dataset URL                      -> "Dataset" button
+#   slides   : (optional) slides URL                       -> "Slides" button
 #   bibtex   : BibTeX entry shown on the page and included in the .bib download
 #
 # To add a new paper: copy an entry, put it at the right place (newest first) and edit it.
