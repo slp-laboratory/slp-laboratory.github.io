@@ -66,6 +66,7 @@ sections:
     name_ko: 강현구
     photo: /assets/images/member/hyunku.jpg
     email: kahk000@korea.ac.kr
+    scholar: https://scholar.google.com/citations?user=rCF1hagAAAAJ
     interests:
     - Speech
     - Self Supervised Learning
