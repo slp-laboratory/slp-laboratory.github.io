@@ -58,6 +58,7 @@ sections:
     name_ko: 김태우
     photo: /assets/images/member/TaewooKim.png
     email: rlataewoo@gmail.com
+    scholar: https://scholar.google.com/citations?user=UovK60MAAAAJ
     interests:
     - Generative AI
     - Emotional Speech Synthesis
