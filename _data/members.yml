@@ -7,7 +7,7 @@
 #   since    : e.g. "2025.03"                                                   (shown as "since 2025.03")
 #   scholar / homepage / linkedin / cv : URLs -> icon is colored and linked; missing -> grey (inactive) icon
 #   github   : URL -> GitHub icon (shown only when given)
-# Alumni items: either plain text, or
+# Alumni: "members:" -> photo cards (as above, plus now:), "items:" -> compact list; an item is plain text, or
 #   - {name_ko: 박찬우, name: Chanwoo Park, degree: Ph.D., year: '2026.08', thesis: ..., now: 'Samsung Research',
 #      email: ..., homepage: ..., linkedin: ..., github: ...}
 # role: optional role badge shown on the photo (e.g. Lead Graduate Student (랩장))
@@ -213,13 +213,15 @@ sections:
 - title: Alumni
   anchor: alumni
   style: list
-  items:
-  - name_ko: 박찬우
-    name: Chanwoo Park
-    degree: Ph.D.
-    year: '2026.08'
-    now:          # current position, e.g. Samsung Research
+  members:        # alumni shown as photo cards (same fields as student cards, plus now: current position)
+  - name: Chanwoo Park
+    name_ko: 박찬우
+    photo:          # e.g. /assets/images/member/chanwoo_park.jpg (placeholder icon until set)
+    program: Ph.D., 2026.08 (1st Ph.D. graduate of SLP Lab)
+    now:            # current position, e.g. Samsung Research
     email: cksdn1290@korea.ac.kr
+    scholar: https://scholar.google.com/citations?user=y0_c3NUAAAAJ
+  items:
   - name_ko: 우성묵
     degree: M.S.
     year: '2026.08'

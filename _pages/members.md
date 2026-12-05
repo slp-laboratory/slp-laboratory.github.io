@@ -32,6 +32,10 @@ toc: true
   .info { padding: 14px 16px 16px; }
   .name { font-size: 17px; font-weight: 800; color: #0b2545; }
   .email { margin-top: 4px; font-size: 13px; color: #4b5563; word-break: break-all; }
+  .photo-ph { width: 100%; aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #e5edf8, #c7d7ea); color: #0b2545; font-size: 72px; }
+  .now-line { margin-top: 2px; font-size: 13px; font-weight: 700; color: #047857; }
+  .profile + ul { margin-top: 18px; }
   .program { margin-top: 2px; font-size: 13px; font-weight: 700; color: #8b0029; }
   .links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
   .links a, .links span { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px;
@@ -62,33 +66,19 @@ toc: true
   <h1>{{ sec.title }} <span class="count">({{ sec.members | size }})</span></h1>
   <div class="profile">
     {%- for m in sec.members %}
-    <div class="student{% if m.role %} has-role{% endif %}" data-nosnippet>
-      {%- if m.role %}<span class="role-badge">&#9733; {{ m.role }}</span>{% endif %}
-      <img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">
-      <div class="info">
-        <div class="name{% if m.easter %} easter-trigger" data-sequence="{{ m.easter.sequence }}" data-img="{{ m.easter.img }}{% endif %}">{{ m.name }}{% if m.name_ko %} ({{ m.name_ko }}){% endif %}</div>
-        {%- if m.program or m.since %}<div class="program">{{ m.program }}{% if m.program and m.since %} &middot; {% endif %}{% if m.since %}since {{ m.since }}{% endif %}</div>{% endif %}
-        <div class="email"><strong>Email</strong>: {{ m.email }}</div>
-        {%- comment -%} Scholar / Homepage / LinkedIn / CV icons are always shown: colored + linked when the
-            member gave the URL in _data/members.yml, grey (inactive) otherwise. GitHub only when given. {%- endcomment %}
-        <div class="links">
-          {%- if m.scholar %}<a class="on sch" href="{{ m.scholar }}" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>{% else %}<span class="off" title="Google Scholar (not provided)"><i class="fas fa-graduation-cap"></i></span>{% endif %}
-          {%- if m.homepage %}<a class="on home" href="{{ m.homepage }}" title="Personal homepage"><i class="fas fa-home"></i></a>{% else %}<span class="off" title="Homepage (not provided)"><i class="fas fa-home"></i></span>{% endif %}
-          {%- if m.linkedin %}<a class="on li" href="{{ m.linkedin }}" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>{% else %}<span class="off" title="LinkedIn (not provided)"><i class="fab fa-linkedin-in"></i></span>{% endif %}
-          {%- if m.cv %}<a class="on cv" href="{{ m.cv }}" title="CV"><i class="fas fa-file-alt"></i></a>{% else %}<span class="off" title="CV (not provided)"><i class="fas fa-file-alt"></i></span>{% endif %}
-          {%- if m.github %}<a class="on gh" href="{{ m.github }}" title="GitHub"><i class="fab fa-github"></i></a>{% endif %}
-        </div>
-        <ul>
-          {%- for i in m.interests %}
-          <li>{{ i }}</li>
-          {%- endfor %}
-        </ul>
-      </div>
-    </div>
+    {%- include member-card.html %}
     {%- endfor %}
   </div>
   {%- else %}
   <h1>{{ sec.title }}</h1>
+  {%- if sec.members %}
+  <div class="profile">
+    {%- for m in sec.members %}
+    {%- include member-card.html %}
+    {%- endfor %}
+  </div>
+  {%- endif %}
+  {%- if sec.items %}
   <ul>
     {%- for i in sec.items %}
     {%- if i.name or i.name_ko %}
@@ -105,6 +95,7 @@ toc: true
     {%- endif %}
     {%- endfor %}
   </ul>
+  {%- endif %}
   {%- endif %}
 </div>
 {% endfor %}
