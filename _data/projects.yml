@@ -1,26 +1,31 @@
 # Research projects, NEWEST FIRST (by start date). The page numbers them oldest = 1 and groups by start year.
 # kind: gov = 정부과제 (government R&D), industry = 산학과제, contract = 연구용역과제
+# pi: true = 연구책임자 (Prof. Kim is the Principal Investigator); shown as a badge.
 # start / end: "YYYY-MM-DD" (keep the quotes). Ongoing/completed status is computed at build time.
 
 - title: 오디오 딥페이크 탐지 취약성 데이터 생성 파이프라인 SW
+  pi: true
   sponsor: 한국전자기술연구원(KETI; Korea Electronics Institute Technology Institute)
   kind: contract
   start: '2026-09-01'
   end: '2026-11-30'
   image: /assets/images/projects/spo_project_deepfake_2026.png
 - title: 노년층 인지 능력 저하 탐지를 위한 거대 언어 모델(LLM) 프롬프트 자동 최적화 기술 개발
+  pi: true
   sponsor: 한국 연구재단 - 핵심 연구(기본연구A)
   kind: gov
   start: '2026-09-01'
   end: '2027-08-31'
   image: /assets/images/projects/apollo.png
 - title: 청음 품질 지능형 자동 판정 고도화를 위한 AI모델 및 Agent개발
+  pi: true
   sponsor: (주) 에이아이웍스 (AIWORKX)
   kind: industry
   start: '2026-08-01'
   end: '2026-12-31'
   image: /assets/images/projects/rag.png
 - title: AI 기반 SoC 불량 조기 검출을 위한 모바일 게임 QA 테스트
+  pi: true
   sponsor: (주) 에이아이웍스 (AIWORKX)
   kind: industry
   start: '2026-06-01'
@@ -39,12 +44,14 @@
   end: '2028-03-31'
   image: /assets/images/projects/912_tipa.png
 - title: 영어독서플랫폼 AI 음성 및 감정 분석 API 개발
+  pi: true
   sponsor: (주) 아이스크림 미디어
   kind: industry
   start: '2026-02-01'
   end: '2026-07-31'
   image: /assets/images/projects/iscream.png
 - title: 극소량 파인튜닝을 통해 LLM으로부터 구현하는 범용 생성형 음성 모델
+  pi: true
   sponsor: 한국 연구재단 - 우수 신진 씨앗 과제
   kind: gov
   start: '2025-09-01'
@@ -69,18 +76,21 @@
   end: '2030-12-31'
   image: /assets/images/projects/starfellowship.PNG
 - title: 삼성전자 DS부문 DRAM 연구개발 IT Master Plan
+  pi: true
   sponsor: (주) 에코아이티
   kind: industry
   start: '2025-01-20'
   end: '2025-02-28'
   image: /assets/images/projects/ey.png
 - title: GAN기반 적대적 음성 생성 메커니즘을 통한 고도화된 적대적 perturbation 생성 알고리즘 개발
+  pi: true
   sponsor: LINC 3.0 사업 지원과제
   kind: gov
   start: '2024-10-01'
   end: '2025-01-31'
   image: /assets/images/projects/9-1-2_DidimDol.png
 - title: 고성능 한국어 화자 식별 및 인증 시스템 개발
+  pi: true
   sponsor: (주) 엘솔루 (LLsoLLu)
   kind: industry
   start: '2024-09-02'

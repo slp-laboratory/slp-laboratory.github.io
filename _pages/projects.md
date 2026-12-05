@@ -77,6 +77,7 @@ title: "Projects"
   .proj-kind.gov { color: #1d4ed8; background: #eff6ff; border: 1px solid #bfdbfe; }
   .proj-kind.industry { color: #c2410c; background: #fff7ed; border: 1px solid #fed7aa; }
   .proj-kind.contract { color: #047857; background: #ecfdf5; border: 1px solid #a7f3d0; }
+  .proj-pi { display:inline-block; font-family:Arial,sans-serif; font-size:12px; font-weight:800; border-radius:4px; padding:2px 8px; white-space:nowrap; color:#5c3a00; background:linear-gradient(135deg,#fde68a,#f2c14e); border:1px solid #d4a017; }
   .proj-status.on { color: #b91c1c; background: #fef2f2; border: 1px solid #fecaca; }
   .proj-status.off { color: #6b7280; background: #f3f4f6; border: 1px solid #e5e7eb; }
   .proj-title { font-size: 17px; font-weight: 700; color: #111; line-height: 1.45; margin: 0; }
@@ -97,12 +98,14 @@ title: "Projects"
 {% assign n_gov = projs | where: "kind", "gov" | size %}
 {% assign n_ind = projs | where: "kind", "industry" | size %}
 {% assign n_con = projs | where: "kind", "contract" | size %}
+{% assign n_pi = projs | where: "pi", true | size %}
 {% assign n_on = 0 %}{% for p in projs %}{% if p.end >= today %}{% assign n_on = n_on | plus: 1 %}{% endif %}{% endfor %}
 <div class="proj-wrap">
   <div class="proj-legend">
     <p><span class="proj-no gov">#</span> <b>정부과제</b> (Government R&amp;D: NRF, IITP, TIPA 등) &nbsp;
        <span class="proj-no industry">#</span> <b>산학과제</b> (Industry-funded) &nbsp;
        <span class="proj-no contract">#</span> <b>연구용역과제</b> (Research contracts)</p>
+    <p><span class="proj-pi">&#9733; 연구책임자 · PI</span> 김찬우 교수가 연구책임자(Principal Investigator)인 과제</p>
     <p>Projects are numbered in order of start date (oldest = 1) and grouped by start year.</p>
   </div>
 
@@ -111,6 +114,7 @@ title: "Projects"
     <button data-filter="gov">정부과제 ({{ n_gov }})</button>
     <button data-filter="industry">산학과제 ({{ n_ind }})</button>
     <button data-filter="contract">연구용역과제 ({{ n_con }})</button>
+    <button data-filter="pi">연구책임자 ({{ n_pi }})</button>
     <button data-filter="ongoing">진행중 ({{ n_on }})</button>
   </div>
 
@@ -130,10 +134,10 @@ title: "Projects"
       {%- when "contract" -%}{% assign kl = "연구용역과제" %}
       {%- else -%}{% assign kl = "정부과제" %}
     {%- endcase %}
-    <div class="proj-item" data-kind="{{ p.kind }}">
+    <div class="proj-item" data-kind="{{ p.kind }}"{% if p.pi %} data-pi="1"{% endif %}>
       <img class="proj-thumb" src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy">
       <div class="proj-info">
-        <p class="proj-meta"><span class="proj-no {{ p.kind }}">{{ num }}</span><span class="proj-kind {{ p.kind }}">{{ kl }}</span>{% if p.end >= today %}<span class="proj-status on">진행중 · Ongoing</span>{% else %}<span class="proj-status off">종료 · Completed</span>{% endif %}</p>
+        <p class="proj-meta"><span class="proj-no {{ p.kind }}">{{ num }}</span><span class="proj-kind {{ p.kind }}">{{ kl }}</span>{% if p.pi %}<span class="proj-pi">&#9733; 연구책임자 · PI</span>{% endif %}{% if p.end >= today %}<span class="proj-status on">진행중 · Ongoing</span>{% else %}<span class="proj-status off">종료 · Completed</span>{% endif %}</p>
         <p class="proj-title">{{ p.title }}</p>
         <p class="proj-tag">{{ p.sponsor }}</p>
         <p class="proj-period">{{ p.start | replace: "-", "." }} &ndash; {{ p.end | replace: "-", "." }}</p>
@@ -152,7 +156,8 @@ title: "Projects"
     function apply(f) {
       list.querySelectorAll('.proj-item').forEach(function (it) {
         var ok = f === 'all' || it.getAttribute('data-kind') === f ||
-                 (f === 'ongoing' && it.querySelector('.proj-status.on'));
+                 (f === 'ongoing' && it.querySelector('.proj-status.on')) ||
+                 (f === 'pi' && it.getAttribute('data-pi') === '1');
         it.classList.toggle('hidden', !ok);
       });
       list.querySelectorAll('.year-head').forEach(function (h) {
