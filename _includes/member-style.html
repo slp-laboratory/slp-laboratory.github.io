@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
 {%- comment -%} Styles shared by the Members and Alumni pages. {%- endcomment -%}
 <style>
   .container { width: 100%; max-width: 1300px; margin: 10px auto; padding: 10px 8px 60px; }
@@ -30,20 +31,21 @@
   .now-line { margin-top: 2px; font-size: 13px; font-weight: 700; color: #047857; }
   .profile + ul { margin-top: 18px; }
   .program { margin-top: 2px; font-size: 13px; font-weight: 700; color: #8b0029; }
+  /* Link icons: brand-colored glyph on white when given (fills with the color on hover); faint grey when not */
   .links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 5px; }
-  .links a, .links span { display: inline-flex; align-items: center; justify-content: center; width: 29px; height: 29px;
-    border-radius: 50%; font-size: 14px; text-decoration: none; transition: transform .15s, box-shadow .15s; }
-  /* Solid, clearly different hue per link (LinkedIn / ORCID / GitHub keep their brand colors) */
-  .links a.on { color: #fff; }
-  .links a.on:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,.25); }
-  .links a.sch   { background: #7c3aed; }
-  .links a.home  { background: #f59e0b; }
-  .links a.li    { background: #0a66c2; }
-  .links a.cv    { background: #e11d48; }
-  .links a.orcid { background: #7cb342; font-size: 17px; }
-  .links a.gh    { background: #24292f; }
-  .links span.off .fa-orcid { font-size: 17px; }
-  .links span.off { color: #c4c9d1; background: #f3f4f6; border: 1px dashed #d1d5db; cursor: default; }
+  .links a, .links span { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px;
+    border-radius: 50%; font-size: 14px; text-decoration: none; background: #fff;
+    transition: background .15s, color .15s, transform .15s, box-shadow .15s; }
+  .links .ai { font-size: 16px; }
+  .links a.on { --c: #0b2545; color: var(--c); border: 1.5px solid var(--c); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .links a.on:hover { background: var(--c); color: #fff; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,.18); }
+  .links a.sch   { --c: #4285f4; }
+  .links a.home  { --c: #8b0029; }
+  .links a.li    { --c: #0a66c2; }
+  .links a.cv    { --c: #b45309; }
+  .links a.orcid { --c: #7fa82a; }
+  .links a.gh    { --c: #24292f; }
+  .links span.off { color: #d1d5db; border: 1.5px solid #eceef1; cursor: default; }
   .alum .now { color: #047857; font-weight: 700; }
   .alum a { color: #0b2545; margin-left: 2px; }
   .info ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
