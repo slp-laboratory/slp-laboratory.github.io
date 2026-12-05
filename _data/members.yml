@@ -216,6 +216,15 @@ sections:
     - Speech
     - Multimodal
     - LLM
+  - name: Gise Kim
+    name_ko: 김기세
+    photo: /assets/images/member/gise.jpg
+  - name: Sangho Lee
+    name_ko: 이상호
+    photo: /assets/images/member/sangho.jpg
+  - name: Doyoung Ko
+    name_ko: 고도영
+    photo: /assets/images/member/doyoung.jpg
 - title: Alumni
   anchor: alumni
   page: alumni    # shown on the separate /alumni/ page, not on /members/
