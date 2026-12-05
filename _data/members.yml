@@ -212,6 +212,7 @@ sections:
     - LLM
 - title: Alumni
   anchor: alumni
+  page: alumni    # shown on the separate /alumni/ page, not on /members/
   style: list
   members:        # alumni shown as photo cards (same fields as student cards, plus now: current position)
   - name: Chanwoo Park

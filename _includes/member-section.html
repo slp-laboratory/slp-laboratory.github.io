@@ -1,0 +1,38 @@
+{%- comment -%} One section of _data/members.yml (cards or list). Expects sec. {%- endcomment -%}
+<div class="container"{% if sec.anchor %} id="{{ sec.anchor }}"{% endif %}>
+  {%- if sec.style == "cards" %}
+  <h1>{{ sec.title }} <span class="count">({{ sec.members | size }})</span></h1>
+  <div class="profile">
+    {%- for m in sec.members %}
+    {%- include member-card.html %}
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <h1>{{ sec.title }}</h1>
+  {%- if sec.members %}
+  <div class="profile">
+    {%- for m in sec.members %}
+    {%- include member-card.html %}
+    {%- endfor %}
+  </div>
+  {%- endif %}
+  {%- if sec.items %}
+  <ul>
+    {%- for i in sec.items %}
+    {%- if i.name or i.name_ko %}
+    <li class="alum"><b>{% if i.name_ko %}{{ i.name_ko }}{% if i.name %} ({{ i.name }}){% endif %}{% else %}{{ i.name }}{% endif %}</b>
+      {%- if i.degree %} &ndash; {{ i.degree }}{% if i.year %}, {{ i.year }}{% endif %}{% endif %}
+      {%- if i.thesis %} &middot; <em>{{ i.thesis }}</em>{% endif %}
+      {%- if i.now %} <span class="now">&rarr; {{ i.now }}</span>{% endif %}
+      {%- if i.email %} &middot; {{ i.email }}{% endif %}
+      {%- if i.homepage %} <a href="{{ i.homepage }}"><i class="fas fa-home"></i></a>{% endif %}
+      {%- if i.linkedin %} <a href="{{ i.linkedin }}"><i class="fab fa-linkedin"></i></a>{% endif %}
+      {%- if i.github %} <a href="{{ i.github }}"><i class="fab fa-github"></i></a>{% endif %}</li>
+    {%- else %}
+    <li>{{ i }}</li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- endif %}
+</div>
