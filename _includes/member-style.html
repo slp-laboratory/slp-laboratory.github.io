@@ -30,17 +30,18 @@
   .now-line { margin-top: 2px; font-size: 13px; font-weight: 700; color: #047857; }
   .profile + ul { margin-top: 18px; }
   .program { margin-top: 2px; font-size: 13px; font-weight: 700; color: #8b0029; }
-  .links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
-  .links a, .links span { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px;
-    border-radius: 50%; font-size: 15px; text-decoration: none; transition: transform .15s, box-shadow .15s; }
-  .links a.on { color: #fff; border: 2px solid #fff; transform: scale(1.06); }
-  .links a.on:hover { transform: translateY(-2px) scale(1.12); }
-  .links a.sch  { background: linear-gradient(135deg,#60a5fa,#2563eb); box-shadow: 0 3px 10px rgba(37,99,235,.45); }
-  .links a.home { background: linear-gradient(135deg,#fbbf24,#ea580c); box-shadow: 0 3px 10px rgba(234,88,12,.45); }
-  .links a.li   { background: linear-gradient(135deg,#38bdf8,#0a66c2); box-shadow: 0 3px 10px rgba(10,102,194,.45); }
-  .links a.cv   { background: linear-gradient(135deg,#fb7185,#be123c); box-shadow: 0 3px 10px rgba(190,18,60,.45); }
-  .links a.orcid { background: linear-gradient(135deg,#bef264,#65a30d); box-shadow: 0 3px 10px rgba(101,163,13,.45); font-size: 17px; }
-  .links a.gh   { background: linear-gradient(135deg,#a78bfa,#4c1d95); box-shadow: 0 3px 10px rgba(76,29,149,.45); }
+  .links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 5px; }
+  .links a, .links span { display: inline-flex; align-items: center; justify-content: center; width: 29px; height: 29px;
+    border-radius: 50%; font-size: 14px; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+  /* Solid, clearly different hue per link (LinkedIn / ORCID / GitHub keep their brand colors) */
+  .links a.on { color: #fff; }
+  .links a.on:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,.25); }
+  .links a.sch   { background: #7c3aed; }
+  .links a.home  { background: #f59e0b; }
+  .links a.li    { background: #0a66c2; }
+  .links a.cv    { background: #e11d48; }
+  .links a.orcid { background: #7cb342; font-size: 17px; }
+  .links a.gh    { background: #24292f; }
   .links span.off .fa-orcid { font-size: 17px; }
   .links span.off { color: #c4c9d1; background: #f3f4f6; border: 1px dashed #d1d5db; cursor: default; }
   .alum .now { color: #047857; font-weight: 700; }
