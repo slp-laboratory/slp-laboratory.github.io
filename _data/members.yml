@@ -23,6 +23,7 @@ sections:
     name_ko: 타히르
     photo: /assets/images/member/tahir.png
     email: tahir2011.iiui@gmail.com
+    scholar: https://scholar.google.com/citations?user=gCqG60IAAAAJ
     interests:
     - Generative AI
     - AI for healthcare
