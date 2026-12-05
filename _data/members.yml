@@ -5,7 +5,8 @@
 # Optional card fields:
 #   program  : e.g. "Ph.D. Student", "M.S./Ph.D. Integrated", "M.S. Student"  (shown under the name)
 #   since    : e.g. "2025.03"                                                   (shown as "since 2025.03")
-#   homepage / github / scholar / linkedin / cv : URLs -> link buttons on the card
+#   scholar / homepage / linkedin / cv : URLs -> icon is colored and linked; missing -> grey (inactive) icon
+#   github   : URL -> GitHub icon (shown only when given)
 # Alumni items: either plain text, or
 #   - {name_ko: 박찬우, name: Chanwoo Park, degree: Ph.D., year: '2026.08', thesis: ..., now: 'Samsung Research',
 #      email: ..., homepage: ..., linkedin: ..., github: ...}

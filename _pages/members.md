@@ -33,10 +33,17 @@ toc: true
   .name { font-size: 17px; font-weight: 800; color: #0b2545; }
   .email { margin-top: 4px; font-size: 13px; color: #4b5563; word-break: break-all; }
   .program { margin-top: 2px; font-size: 13px; font-weight: 700; color: #8b0029; }
-  .links { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
-  .links a { font-size: 12px; font-weight: 700; color: #0b2545; background: #f3f4f6; border: 1px solid #e5e7eb;
-    border-radius: 999px; padding: 2px 9px; text-decoration: none; white-space: nowrap; }
-  .links a:hover { background: #e0ebff; border-color: #c7d7ea; }
+  .links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .links a, .links span { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px;
+    border-radius: 50%; font-size: 15px; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+  .links a.on { color: #fff; box-shadow: 0 2px 6px rgba(11,37,69,.2); }
+  .links a.on:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(11,37,69,.3); }
+  .links a.sch { background: #4285f4; }
+  .links a.home { background: #0b2545; }
+  .links a.li { background: #0a66c2; }
+  .links a.cv { background: #8b0029; }
+  .links a.gh { background: #24292f; }
+  .links span.off { color: #c4c9d1; background: #f3f4f6; border: 1px dashed #d1d5db; cursor: default; }
   .alum .now { color: #047857; font-weight: 700; }
   .alum a { color: #0b2545; margin-left: 2px; }
   .info ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
@@ -62,15 +69,15 @@ toc: true
         <div class="name{% if m.easter %} easter-trigger" data-sequence="{{ m.easter.sequence }}" data-img="{{ m.easter.img }}{% endif %}">{{ m.name }}{% if m.name_ko %} ({{ m.name_ko }}){% endif %}</div>
         {%- if m.program or m.since %}<div class="program">{{ m.program }}{% if m.program and m.since %} &middot; {% endif %}{% if m.since %}since {{ m.since }}{% endif %}</div>{% endif %}
         <div class="email"><strong>Email</strong>: {{ m.email }}</div>
-        {%- if m.homepage or m.github or m.scholar or m.linkedin or m.cv %}
+        {%- comment -%} Scholar / Homepage / LinkedIn / CV icons are always shown: colored + linked when the
+            member gave the URL in _data/members.yml, grey (inactive) otherwise. GitHub only when given. {%- endcomment %}
         <div class="links">
-          {%- if m.homepage %}<a href="{{ m.homepage }}" title="Personal page"><i class="fas fa-home"></i> Homepage</a>{% endif %}
-          {%- if m.github %}<a href="{{ m.github }}" title="GitHub"><i class="fab fa-github"></i> GitHub</a>{% endif %}
-          {%- if m.scholar %}<a href="{{ m.scholar }}" title="Google Scholar"><i class="fas fa-graduation-cap"></i> Scholar</a>{% endif %}
-          {%- if m.linkedin %}<a href="{{ m.linkedin }}" title="LinkedIn"><i class="fab fa-linkedin"></i> LinkedIn</a>{% endif %}
-          {%- if m.cv %}<a href="{{ m.cv }}" title="CV"><i class="fas fa-file-alt"></i> CV</a>{% endif %}
+          {%- if m.scholar %}<a class="on sch" href="{{ m.scholar }}" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>{% else %}<span class="off" title="Google Scholar (not provided)"><i class="fas fa-graduation-cap"></i></span>{% endif %}
+          {%- if m.homepage %}<a class="on home" href="{{ m.homepage }}" title="Personal homepage"><i class="fas fa-home"></i></a>{% else %}<span class="off" title="Homepage (not provided)"><i class="fas fa-home"></i></span>{% endif %}
+          {%- if m.linkedin %}<a class="on li" href="{{ m.linkedin }}" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>{% else %}<span class="off" title="LinkedIn (not provided)"><i class="fab fa-linkedin-in"></i></span>{% endif %}
+          {%- if m.cv %}<a class="on cv" href="{{ m.cv }}" title="CV"><i class="fas fa-file-alt"></i></a>{% else %}<span class="off" title="CV (not provided)"><i class="fas fa-file-alt"></i></span>{% endif %}
+          {%- if m.github %}<a class="on gh" href="{{ m.github }}" title="GitHub"><i class="fab fa-github"></i></a>{% endif %}
         </div>
-        {%- endif %}
         <ul>
           {%- for i in m.interests %}
           <li>{{ i }}</li>
