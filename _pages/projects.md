@@ -121,12 +121,12 @@ title: "Projects"
 
   <div class="proj-filter">
     <button class="active" data-filter="all">All ({{ total }})</button>
-    <button data-filter="gov">정부과제 ({{ n_gov }})</button>
-    <button data-filter="industry">산학과제 ({{ n_ind }})</button>
-    <button data-filter="contract">연구용역과제 ({{ n_con }})</button>
-    <button data-filter="pi">연구책임자 ({{ n_pi }})</button>
-    <button data-filter="copi">공동연구기관 책임자 ({{ n_copi }})</button>
-    <button data-filter="ongoing">진행중 ({{ n_on }})</button>
+    <button data-filter="gov">정부과제 · Government ({{ n_gov }})</button>
+    <button data-filter="industry">산학과제 · Industry ({{ n_ind }})</button>
+    <button data-filter="contract">연구용역과제 · Contract ({{ n_con }})</button>
+    <button data-filter="pi">연구책임자 · PI ({{ n_pi }})</button>
+    <button data-filter="copi">공동연구기관 책임자 · Co-PI ({{ n_copi }})</button>
+    <button data-filter="ongoing">진행중 · Ongoing ({{ n_on }})</button>
   </div>
 
   <div class="proj-list">
@@ -137,7 +137,7 @@ title: "Projects"
   {%- assign yi = y.items | where: "kind", "industry" | size -%}
   {%- assign yc = y.items | where: "kind", "contract" | size %}
     <h2 class="year-head" data-year="{{ y.name }}">{{ y.name }} <span class="year-n">({{ y.size }} Project{% if y.size > 1 %}s{% endif %})</span></h2>
-    {%- capture pline -%}{% if yg > 0 %}, 정부과제: {{ yg }}{% endif %}{% if yi > 0 %}, 산학과제: {{ yi }}{% endif %}{% if yc > 0 %}, 연구용역과제: {{ yc }}{% endif %}{%- endcapture %}
+    {%- capture pline -%}{% if yg > 0 %}, 정부과제 (Government): {{ yg }}{% endif %}{% if yi > 0 %}, 산학과제 (Industry): {{ yi }}{% endif %}{% if yc > 0 %}, 연구용역과제 (Contract): {{ yc }}{% endif %}{%- endcapture %}
     <p class="year-count">{{ pline | remove_first: ", " }}</p>
 {% for p in y.items %}
     {%- case p.kind -%}
