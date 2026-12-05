@@ -64,20 +64,22 @@ title: "Projects"
   .proj-no, .proj-kind, .proj-status {
     display: inline-block;
     font-family: Arial, sans-serif;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 800;
-    border-radius: 4px;
-    padding: 2px 8px;
+    border-radius: 5px;
+    padding: 3px 10px;
     white-space: nowrap;
   }
-  .proj-no { color: #fff; min-width: 28px; text-align: center; font-size: 13px; }
+  .proj-no { color: #fff; min-width: 34px; text-align: center; font-size: 15px; }
   .proj-no.gov { background: #1d4ed8; }
   .proj-no.industry { background: #c2410c; }
   .proj-no.contract { background: #047857; }
   .proj-kind.gov { color: #1d4ed8; background: #eff6ff; border: 1px solid #bfdbfe; }
   .proj-kind.industry { color: #c2410c; background: #fff7ed; border: 1px solid #fed7aa; }
   .proj-kind.contract { color: #047857; background: #ecfdf5; border: 1px solid #a7f3d0; }
-  .proj-role { display:inline-block; font-family:Arial,sans-serif; font-size:12px; font-weight:800; border-radius:4px; padding:2px 8px; white-space:nowrap; }
+  .proj-role { display:inline-block; font-family:Arial,sans-serif; font-size:15px; font-weight:800; border-radius:5px; padding:4px 12px; white-space:nowrap; }
+  .proj-rolerow { margin: 2px 0 0; }
+  .proj-legend .proj-role { font-size:12.5px; padding:2px 8px; }
   .proj-role.pi { color:#5c3a00; background:linear-gradient(135deg,#fde68a,#f2c14e); border:1px solid #d4a017; }
   .proj-role.copi { color:#374151; background:linear-gradient(135deg,#f3f4f6,#cbd5e1); border:1px solid #94a3b8; }
   .proj-role.pl { color:#fff; background:linear-gradient(135deg,#d6a27a,#a0522d); border:1px solid #8b4513; }
@@ -146,12 +148,13 @@ title: "Projects"
     <div class="proj-item" data-kind="{{ p.kind }}"{% if p.role %} data-role="{{ p.role }}"{% endif %}>
       <img class="proj-thumb" src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy">
       <div class="proj-info">
-        <p class="proj-meta"><span class="proj-no {{ p.kind }}">{{ num }}</span><span class="proj-kind {{ p.kind }}">{{ kl }}</span>{%- case p.role -%}
+        <p class="proj-meta"><span class="proj-no {{ p.kind }}">{{ num }}</span><span class="proj-kind {{ p.kind }}">{{ kl }}</span>{% if p.end >= today %}<span class="proj-status on">진행중 · Ongoing</span>{% else %}<span class="proj-status off">종료 · Completed</span>{% endif %}</p>
+        {% if p.role %}<p class="proj-rolerow">{%- case p.role -%}
           {%- when "pi" -%}<span class="proj-role pi">&#9733; 연구책임자 · PI</span>
           {%- when "copi" -%}<span class="proj-role copi">공동연구기관 책임자 · Co-PI</span>
           {%- when "pl" -%}<span class="proj-role pl">세부과제 책임자 · Project Leader (PL)</span>
           {%- when "member" -%}<span class="proj-role member">참여연구원 · Participating Researcher</span>
-        {%- endcase -%}{% if p.end >= today %}<span class="proj-status on">진행중 · Ongoing</span>{% else %}<span class="proj-status off">종료 · Completed</span>{% endif %}</p>
+        {%- endcase -%}</p>{% endif %}
         <p class="proj-title">{{ p.title }}</p>
         <p class="proj-tag">{{ p.sponsor }}</p>
         <p class="proj-period">{{ p.start | replace: "-", "." }} &ndash; {{ p.end | replace: "-", "." }}</p>
