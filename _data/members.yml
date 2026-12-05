@@ -6,6 +6,7 @@
 #   program  : e.g. "Ph.D. Student", "M.S./Ph.D. Integrated", "M.S. Student"  (shown under the name)
 #   since    : e.g. "2025.03"                                                   (shown as "since 2025.03")
 #   scholar / homepage / linkedin / cv : URLs -> icon is colored and linked; missing -> grey (inactive) icon
+#   orcid    : URL (https://orcid.org/0000-...) -> ORCID icon (shown only when given)
 #   github   : URL -> GitHub icon (shown only when given)
 # Alumni: "members:" -> photo cards (as above, plus now:), "items:" -> compact list; an item is plain text, or
 #   - {name_ko: 박찬우, name: Chanwoo Park, degree: Ph.D., year: '2026.08', thesis: ..., now: 'Samsung Research',
