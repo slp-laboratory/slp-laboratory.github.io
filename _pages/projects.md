@@ -77,7 +77,11 @@ title: "Projects"
   .proj-kind.gov { color: #1d4ed8; background: #eff6ff; border: 1px solid #bfdbfe; }
   .proj-kind.industry { color: #c2410c; background: #fff7ed; border: 1px solid #fed7aa; }
   .proj-kind.contract { color: #047857; background: #ecfdf5; border: 1px solid #a7f3d0; }
-  .proj-pi { display:inline-block; font-family:Arial,sans-serif; font-size:12px; font-weight:800; border-radius:4px; padding:2px 8px; white-space:nowrap; color:#5c3a00; background:linear-gradient(135deg,#fde68a,#f2c14e); border:1px solid #d4a017; }
+  .proj-role { display:inline-block; font-family:Arial,sans-serif; font-size:12px; font-weight:800; border-radius:4px; padding:2px 8px; white-space:nowrap; }
+  .proj-role.pi { color:#5c3a00; background:linear-gradient(135deg,#fde68a,#f2c14e); border:1px solid #d4a017; }
+  .proj-role.copi { color:#374151; background:linear-gradient(135deg,#f3f4f6,#cbd5e1); border:1px solid #94a3b8; }
+  .proj-role.pl { color:#fff; background:linear-gradient(135deg,#d6a27a,#a0522d); border:1px solid #8b4513; }
+  .proj-role.member { color:#4b5563; background:#fff; border:1px solid #d1d5db; font-weight:700; }
   .proj-status.on { color: #b91c1c; background: #fef2f2; border: 1px solid #fecaca; }
   .proj-status.off { color: #6b7280; background: #f3f4f6; border: 1px solid #e5e7eb; }
   .proj-title { font-size: 17px; font-weight: 700; color: #111; line-height: 1.45; margin: 0; }
@@ -98,14 +102,18 @@ title: "Projects"
 {% assign n_gov = projs | where: "kind", "gov" | size %}
 {% assign n_ind = projs | where: "kind", "industry" | size %}
 {% assign n_con = projs | where: "kind", "contract" | size %}
-{% assign n_pi = projs | where: "pi", true | size %}
+{% assign n_pi = projs | where: "role", "pi" | size %}
+{% assign n_copi = projs | where: "role", "copi" | size %}
 {% assign n_on = 0 %}{% for p in projs %}{% if p.end >= today %}{% assign n_on = n_on | plus: 1 %}{% endif %}{% endfor %}
 <div class="proj-wrap">
   <div class="proj-legend">
     <p><span class="proj-no gov">#</span> <b>정부과제</b> (Government R&amp;D: NRF, IITP, TIPA 등) &nbsp;
        <span class="proj-no industry">#</span> <b>산학과제</b> (Industry-funded) &nbsp;
        <span class="proj-no contract">#</span> <b>연구용역과제</b> (Research contracts)</p>
-    <p><span class="proj-pi">&#9733; 연구책임자 · PI</span> 김찬우 교수가 연구책임자(Principal Investigator)인 과제</p>
+    <p>김찬우 교수의 역할: <span class="proj-role pi">&#9733; 연구책임자 · PI</span> 과제 전체 책임 &nbsp;
+       <span class="proj-role copi">공동연구기관 책임자 · Co-PI</span> 고려대(공동연구기관) 책임 &nbsp;
+       <span class="proj-role pl">세부과제 책임자 · Project Leader (PL)</span> &nbsp;
+       <span class="proj-role member">참여연구원 · Participating Researcher</span></p>
     <p>Projects are numbered in order of start date (oldest = 1) and grouped by start year.</p>
   </div>
 
@@ -115,6 +123,7 @@ title: "Projects"
     <button data-filter="industry">산학과제 ({{ n_ind }})</button>
     <button data-filter="contract">연구용역과제 ({{ n_con }})</button>
     <button data-filter="pi">연구책임자 ({{ n_pi }})</button>
+    <button data-filter="copi">공동연구기관 책임자 ({{ n_copi }})</button>
     <button data-filter="ongoing">진행중 ({{ n_on }})</button>
   </div>
 
@@ -134,10 +143,15 @@ title: "Projects"
       {%- when "contract" -%}{% assign kl = "연구용역과제" %}
       {%- else -%}{% assign kl = "정부과제" %}
     {%- endcase %}
-    <div class="proj-item" data-kind="{{ p.kind }}"{% if p.pi %} data-pi="1"{% endif %}>
+    <div class="proj-item" data-kind="{{ p.kind }}"{% if p.role %} data-role="{{ p.role }}"{% endif %}>
       <img class="proj-thumb" src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy">
       <div class="proj-info">
-        <p class="proj-meta"><span class="proj-no {{ p.kind }}">{{ num }}</span><span class="proj-kind {{ p.kind }}">{{ kl }}</span>{% if p.pi %}<span class="proj-pi">&#9733; 연구책임자 · PI</span>{% endif %}{% if p.end >= today %}<span class="proj-status on">진행중 · Ongoing</span>{% else %}<span class="proj-status off">종료 · Completed</span>{% endif %}</p>
+        <p class="proj-meta"><span class="proj-no {{ p.kind }}">{{ num }}</span><span class="proj-kind {{ p.kind }}">{{ kl }}</span>{%- case p.role -%}
+          {%- when "pi" -%}<span class="proj-role pi">&#9733; 연구책임자 · PI</span>
+          {%- when "copi" -%}<span class="proj-role copi">공동연구기관 책임자 · Co-PI</span>
+          {%- when "pl" -%}<span class="proj-role pl">세부과제 책임자 · Project Leader (PL)</span>
+          {%- when "member" -%}<span class="proj-role member">참여연구원 · Participating Researcher</span>
+        {%- endcase -%}{% if p.end >= today %}<span class="proj-status on">진행중 · Ongoing</span>{% else %}<span class="proj-status off">종료 · Completed</span>{% endif %}</p>
         <p class="proj-title">{{ p.title }}</p>
         <p class="proj-tag">{{ p.sponsor }}</p>
         <p class="proj-period">{{ p.start | replace: "-", "." }} &ndash; {{ p.end | replace: "-", "." }}</p>
@@ -157,7 +171,7 @@ title: "Projects"
       list.querySelectorAll('.proj-item').forEach(function (it) {
         var ok = f === 'all' || it.getAttribute('data-kind') === f ||
                  (f === 'ongoing' && it.querySelector('.proj-status.on')) ||
-                 (f === 'pi' && it.getAttribute('data-pi') === '1');
+                 ((f === 'pi' || f === 'copi') && it.getAttribute('data-role') === f);
         it.classList.toggle('hidden', !ok);
       });
       list.querySelectorAll('.year-head').forEach(function (h) {
