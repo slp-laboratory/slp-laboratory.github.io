@@ -119,7 +119,8 @@
   .slp-card p { font-size: 14px; color: var(--slp-muted); margin: 0; line-height: 1.55; }
 
   /* ── Highlights ── */
-  .slp-hl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .slp-hl { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+  @media (max-width: 1200px) { .slp-hl { grid-template-columns: repeat(3, 1fr); } }
   .slp-hl .slp-card img { height: 140px; object-fit: contain; background: #fff; padding: 8px; border-bottom: 1px solid var(--slp-line); }
   .slp-venue {
     display: inline-block;
@@ -244,6 +245,14 @@
           <span class="slp-venue">AAAI 2027</span>
           <span class="slp-gold">한국정보과학회 최우수학술대회</span>
           <h3>GRIT: Graph-Guided Refinement and Post-Retrieval Intent-Set Arbitration for Target-Free Out-of-Domain Multi-Intent Detection</h3>
+        </div>
+      </a>
+      <a class="slp-card" href="/publications/#kim2027moderating">
+        <img src="/assets/images/paper/aaai2027_moderating.svg" alt="Dual-evidence retrieval for guideline-grounded abuse classification">
+        <div class="body">
+          <span class="slp-venue">AAAI 2027</span>
+          <span class="slp-gold">한국정보과학회 최우수학술대회</span>
+          <h3>Moderating by the Rules: Dual-Evidence Retrieval for Annotation-Guideline-Grounded Abuse Classification</h3>
         </div>
       </a>
       <a class="slp-card" href="/publications/#park2026self">
