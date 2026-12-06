@@ -3,6 +3,7 @@
 # role: Prof. Kim's role, shown as a badge --
 #   pi = 연구책임자 (PI, gold) | copi = 공동연구기관 책임자 (Co-PI, silver)
 #   pl = 세부과제 책임자 (Project Leader, bronze) | member = 참여연구원 (grey)
+# grant_no: 과제번호 (e.g. RS-2026-25600470), shown under the sponsor line. For multi-year grants whose number changes yearly, keep the current year's.
 # start / end: "YYYY-MM-DD" (keep the quotes). Ongoing/completed status is computed at build time.
 
 - title: 오디오 딥페이크 탐지 취약성 데이터 생성 파이프라인 SW
@@ -13,6 +14,7 @@
   end: '2026-11-30'
   image: /assets/images/projects/spo_project_deepfake_2026.png
 - title: 노년층 인지 능력 저하 탐지를 위한 거대 언어 모델(LLM) 프롬프트 자동 최적화 기술 개발
+  grant_no: RS-2026-25600470
   role: pi
   sponsor: 한국 연구재단 - 핵심 연구(기본연구A)
   kind: gov
@@ -62,6 +64,7 @@
   end: '2026-08-31'
   image: /assets/images/projects/ssiat.png
 - title: SDx 지능형 서비스의 최적 실행을 위한 생성형AI 지원 시스템SW 프레임워크 기술개발
+  grant_no: RS-2025-25442867
   role: copi
   sponsor: 정보통신기획평가원(Institute of Information & communications Technology Planning & Evaluation; IITP)
   kind: gov
@@ -76,6 +79,7 @@
   end: '2025-12-31'
   image: /assets/images/projects/912_tipa.png
 - title: AI스타펠로우십지원, 사회적 가치 정렬을 내재한 체화된 온디바이스 에이전트
+  grant_no: RS-2026-02304828
   role: pl
   sponsor: 정보통신기획평가원(Institute of Information & communications Technology Planning & Evaluation; IITP)
   kind: gov

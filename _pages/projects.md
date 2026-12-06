@@ -88,6 +88,8 @@ title: "Projects"
   .proj-status.off { color: #6b7280; background: #f3f4f6; border: 1px solid #e5e7eb; }
   .proj-title { font-size: 17px; font-weight: 700; color: #111; line-height: 1.45; margin: 0; }
   .proj-tag { font-size: 14px; font-weight: 600; color: #374151; margin: 0; }
+  .proj-grant { font-size: 14px; color: #374151; margin: 0; }
+  .proj-grant code { font-family: Consolas, Menlo, monospace; font-size: 14px; color: #0b2545; background: #f3f4f6; border: 1px solid #e5e7eb; border-radius: 4px; padding: 1px 6px; }
   .proj-period { font-size: 14px; font-style: italic; color: #555; margin: 0; }
   .proj-wrap .hidden { display: none; }
 
@@ -157,6 +159,7 @@ title: "Projects"
         {%- endcase -%}</p>{% endif %}
         <p class="proj-title">{{ p.title }}</p>
         <p class="proj-tag">{{ p.sponsor }}</p>
+        {% if p.grant_no %}<p class="proj-grant">과제번호 · Grant No. <code>{{ p.grant_no }}</code></p>{% endif %}
         <p class="proj-period">{{ p.start | replace: "-", "." }} &ndash; {{ p.end | replace: "-", "." }}</p>
       </div>
     </div>
