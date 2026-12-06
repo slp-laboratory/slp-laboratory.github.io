@@ -48,6 +48,22 @@
       month     = {feb},
       year      = {2027}
     }
+- title: 'Moderating by the Rules: Dual-Evidence Retrieval for Annotation-Guideline-Grounded Abuse Classification'
+  authors: '[Giyong Kim], Jeehan Ahn and {Chanwoo Kim}*'
+  venue: Proc. AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact, Feb. 2027.
+  year: 2027
+  type: conference
+  short: AAAI
+  kiise: top
+  accept_rate: '20.0'
+  bibtex: |
+    @inproceedings{kim2027moderating,
+      title     = {Moderating by the Rules: Dual-Evidence Retrieval for Annotation-Guideline-Grounded Abuse Classification},
+      author    = {Kim, Giyong and Ahn, Jeehan and Kim, Chanwoo},
+      booktitle = {Proc. AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact},
+      month     = {feb},
+      year      = {2027}
+    }
 - title: Dissecting Metric-Aligned Reinforcement Learning for AudioLLM Clinical Note Generation
   authors: '[Jeehan Ahn], Giyong Kim and {Chanwoo Kim}*'
   venue: Proc. IEEE Spoken Language Technology Workshop (SLT), Challenge Track, Dec. 2026.
