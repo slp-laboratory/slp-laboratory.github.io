@@ -56,6 +56,7 @@
   year: 2027
   type: conference
   short: AAAI
+  image: /assets/images/paper/aaai2027_moderating.png
   kiise: top
   accept_rate: '20.0'
   accept_track: AI for Social Impact Track
