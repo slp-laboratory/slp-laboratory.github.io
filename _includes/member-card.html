@@ -4,6 +4,28 @@
   {%- if m.photo %}<img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% else %}<div class="photo-ph"><i class="fas fa-user-graduate"></i></div>{% endif %}
   <div class="info">
     <div class="name{% if m.easter %} easter-trigger" data-sequence="{{ m.easter.sequence }}" data-img="{{ m.easter.img }}{% endif %}">{{ m.name }}{% if m.name_ko %} ({{ m.name_ko }}){% endif %}</div>
+    {%- comment -%} Top-venue badges, generated from _data/publications.yml: papers where this member is the (leading) FIRST author
+        (authors start with [Name]; for co-first papers only the first-listed author gets the badge); gold = JCR Top 10% / KIISE 최우수, silver = JCR Top 10-25% / KIISE 우수. Gold first, newest first, max 3. {%- endcomment -%}
+    {%- assign fa = "[" | append: m.name | append: "]" -%}
+    {%- capture gold -%}{%- endcapture -%}{%- capture silver -%}{%- endcapture -%}
+    {%- for p in site.data.publications -%}
+      {%- assign lead = p.authors | slice: 0, fa.size -%}
+      {%- if lead == fa -%}
+        {%- assign tier = "" -%}
+        {%- if p.jcr -%}{%- assign jt = p.jcr.top | plus: 0 -%}{%- if jt <= 10 -%}{%- assign tier = "gold" -%}{%- elsif jt <= 25 -%}{%- assign tier = "silver" -%}{%- endif -%}{%- endif -%}
+        {%- if p.kiise == "top" -%}{%- assign tier = "gold" -%}{%- elsif p.kiise and tier == "" -%}{%- assign tier = "silver" -%}{%- endif -%}
+        {%- if tier != "" -%}
+          {%- assign pid = p.bibtex | split: "{" | slice: 1 | first | split: "," | first | strip -%}
+          {%- assign yy = p.year | append: "" | slice: 2, 2 -%}
+          {%- capture chip -%}<a class="vb {{ tier }}" href="/publications/#{{ pid }}" title="{{ p.title | escape }}">{{ p.short | remove: "(" | remove: ")" }} &rsquo;{{ yy }}</a>|{%- endcapture -%}
+          {%- if tier == "gold" -%}{%- assign gold = gold | append: chip -%}{%- else -%}{%- assign silver = silver | append: chip -%}{%- endif -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- assign chips = gold | append: silver | split: "|" -%}
+    {%- if chips.size > 0 %}
+    <div class="venue-badges">{% for c in chips limit: 3 %}{{ c }}{% endfor %}</div>
+    {%- endif %}
     {%- if m.program or m.since %}<div class="program">{{ m.program }}{% if m.program and m.since %} &middot; {% endif %}{% if m.since %}since {{ m.since }}{% endif %}</div>{% endif %}
     {%- if m.now %}<div class="now-line">&rarr; {{ m.now }}</div>{% endif %}
     {%- if m.email %}<div class="email"><strong>Email</strong>: {{ m.email }}</div>{% endif %}
