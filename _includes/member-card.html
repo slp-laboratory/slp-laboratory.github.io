@@ -25,7 +25,7 @@
     </ul>
     {%- endif %}
     {%- comment -%} Top-venue badges, generated from _data/publications.yml: papers where this member is the (leading) FIRST author
-        (authors start with [Name]; for co-first papers only the first-listed author gets the badge); gold = JCR Top 10% / KIISE 최우수, silver = JCR Top 10-25% / KIISE 우수. Gold first, newest first, all shown. Long-paper-track papers get "(Long)" and a gold badge. {%- endcomment -%}
+        (authors start with [Name]; for co-first papers only the first-listed author gets the badge); gold = JCR Top 10% / KIISE 최우수, silver = JCR Top 10-25% / KIISE 우수. Gold first, newest first, all shown. Long-paper-track papers get a small gold "Long" tag inside the badge. {%- endcomment -%}
     {%- assign fa = "[" | append: m.name | append: "]" -%}
     {%- capture gold -%}{%- endcapture -%}{%- capture silver -%}{%- endcapture -%}
     {%- for p in site.data.publications -%}
@@ -34,11 +34,10 @@
         {%- assign tier = "" -%}
         {%- if p.jcr -%}{%- assign jt = p.jcr.top | plus: 0 -%}{%- if jt <= 10 -%}{%- assign tier = "gold" -%}{%- elsif jt <= 25 -%}{%- assign tier = "silver" -%}{%- endif -%}{%- endif -%}
         {%- if p.kiise == "top" -%}{%- assign tier = "gold" -%}{%- elsif p.kiise and tier == "" -%}{%- assign tier = "silver" -%}{%- endif -%}
-        {%- if tier != "" and p.venue contains "Long Paper" -%}{%- assign tier = "gold" -%}{%- endif -%}
         {%- if tier != "" -%}
           {%- assign pid = p.bibtex | split: "{" | slice: 1 | first | split: "," | first | strip -%}
           {%- assign yy = p.year | append: "" | slice: 2, 2 -%}
-          {%- capture chip -%}<a class="vb {{ tier }}" href="/publications/#{{ pid }}" title="{{ p.title | escape }}">{{ p.short | remove: "(" | remove: ")" }} &rsquo;{{ yy }}{% if p.venue contains "Long Paper" %} (Long){% endif %}</a>|{%- endcapture -%}
+          {%- capture chip -%}<a class="vb {{ tier }}" href="/publications/#{{ pid }}" title="{{ p.title | escape }}">{{ p.short | remove: "(" | remove: ")" }} &rsquo;{{ yy }}{% if p.venue contains "Long Paper" %} <span class="long">Long</span>{% endif %}</a>|{%- endcapture -%}
           {%- if tier == "gold" -%}{%- assign gold = gold | append: chip -%}{%- else -%}{%- assign silver = silver | append: chip -%}{%- endif -%}
         {%- endif -%}
       {%- endif -%}
