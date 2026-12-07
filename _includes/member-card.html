@@ -25,7 +25,7 @@
     </ul>
     {%- endif %}
     {%- comment -%} Top-venue badges, generated from _data/publications.yml: papers where this member is the (leading) FIRST author
-        (authors start with [Name]; for co-first papers only the first-listed author gets the badge); gold = JCR Top 10% / KIISE 최우수, silver = JCR Top 10-25% / KIISE 우수. Gold first, newest first, all shown. Long-paper-track papers get "(Long)" written in gold text. {%- endcomment -%}
+        (authors start with [Name]; for co-first papers only the first-listed author gets the badge); gold = JCR Top 10% / KIISE 최우수, silver = JCR Top 10-25% / KIISE 우수. Gold first, newest first, all shown. Long-paper-track papers get "(Long)" written in red text. {%- endcomment -%}
     {%- assign fa = "[" | append: m.name | append: "]" -%}
     {%- capture gold -%}{%- endcapture -%}{%- capture silver -%}{%- endcapture -%}
     {%- for p in site.data.publications -%}
