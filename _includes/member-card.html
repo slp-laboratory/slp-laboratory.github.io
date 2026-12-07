@@ -4,6 +4,26 @@
   {%- if m.photo %}<img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% else %}<div class="photo-ph"><i class="fas fa-user-graduate"></i></div>{% endif %}
   <div class="info">
     <div class="name{% if m.easter %} easter-trigger" data-sequence="{{ m.easter.sequence }}" data-img="{{ m.easter.img }}{% endif %}">{{ m.name }}{% if m.name_ko %} ({{ m.name_ko }}){% endif %}</div>
+    {%- if m.program or m.since %}<div class="program">{{ m.program }}{% if m.program and m.since %} &middot; {% endif %}{% if m.since %}since {{ m.since }}{% endif %}</div>{% endif %}
+    {%- if m.now %}<div class="now-line">&rarr; {{ m.now }}</div>{% endif %}
+    {%- if m.email %}<div class="email"><strong>Email</strong>: {{ m.email }}</div>{% endif %}
+    {%- comment -%} Scholar / Homepage / LinkedIn / CV / ORCID icons are always shown: colored + linked when the
+        member gave the URL in _data/members.yml, grey (inactive) otherwise. GitHub only when given. {%- endcomment %}
+    <div class="links">
+      {%- if m.scholar %}<a class="on sch" href="{{ m.scholar }}"><i class="fas fa-link"></i>Google Scholar</a>{% else %}<span class="off" title="Google Scholar (not provided)"><i class="fas fa-link"></i>Google Scholar</span>{% endif %}
+      {%- if m.homepage %}<a class="on home" href="{{ m.homepage }}"><i class="fas fa-home"></i>Homepage</a>{% else %}<span class="off" title="Homepage (not provided)"><i class="fas fa-home"></i>Homepage</span>{% endif %}
+      {%- if m.linkedin %}<a class="on li" href="{{ m.linkedin }}"><i class="fab fa-linkedin"></i>LinkedIn</a>{% else %}<span class="off" title="LinkedIn (not provided)"><i class="fab fa-linkedin"></i>LinkedIn</span>{% endif %}
+      {%- if m.cv %}<a class="on cv" href="{{ m.cv }}"><i class="fas fa-file"></i>CV</a>{% else %}<span class="off" title="CV (not provided)"><i class="fas fa-file"></i>CV</span>{% endif %}
+      {%- if m.orcid %}<a class="on orcid" href="{{ m.orcid }}"><i class="ai ai-orcid"></i>ORCID</a>{% else %}<span class="off" title="ORCID (not provided)"><i class="ai ai-orcid"></i>ORCID</span>{% endif %}
+      {%- if m.github %}<a class="on gh" href="{{ m.github }}"><i class="fab fa-github"></i>GitHub</a>{% endif %}
+    </div>
+    {%- if m.interests %}
+    <ul>
+      {%- for i in m.interests %}
+      <li>{{ i }}</li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
     {%- comment -%} Top-venue badges, generated from _data/publications.yml: papers where this member is the (leading) FIRST author
         (authors start with [Name]; for co-first papers only the first-listed author gets the badge); gold = JCR Top 10% / KIISE 최우수, silver = JCR Top 10-25% / KIISE 우수. Gold first, newest first, max 3. {%- endcomment -%}
     {%- assign fa = "[" | append: m.name | append: "]" -%}
@@ -25,26 +45,6 @@
     {%- assign chips = gold | append: silver | split: "|" -%}
     {%- if chips.size > 0 %}
     <div class="venue-badges">{% for c in chips limit: 3 %}{{ c }}{% endfor %}</div>
-    {%- endif %}
-    {%- if m.program or m.since %}<div class="program">{{ m.program }}{% if m.program and m.since %} &middot; {% endif %}{% if m.since %}since {{ m.since }}{% endif %}</div>{% endif %}
-    {%- if m.now %}<div class="now-line">&rarr; {{ m.now }}</div>{% endif %}
-    {%- if m.email %}<div class="email"><strong>Email</strong>: {{ m.email }}</div>{% endif %}
-    {%- comment -%} Scholar / Homepage / LinkedIn / CV / ORCID icons are always shown: colored + linked when the
-        member gave the URL in _data/members.yml, grey (inactive) otherwise. GitHub only when given. {%- endcomment %}
-    <div class="links">
-      {%- if m.scholar %}<a class="on sch" href="{{ m.scholar }}"><i class="fas fa-link"></i>Google Scholar</a>{% else %}<span class="off" title="Google Scholar (not provided)"><i class="fas fa-link"></i>Google Scholar</span>{% endif %}
-      {%- if m.homepage %}<a class="on home" href="{{ m.homepage }}"><i class="fas fa-home"></i>Homepage</a>{% else %}<span class="off" title="Homepage (not provided)"><i class="fas fa-home"></i>Homepage</span>{% endif %}
-      {%- if m.linkedin %}<a class="on li" href="{{ m.linkedin }}"><i class="fab fa-linkedin"></i>LinkedIn</a>{% else %}<span class="off" title="LinkedIn (not provided)"><i class="fab fa-linkedin"></i>LinkedIn</span>{% endif %}
-      {%- if m.cv %}<a class="on cv" href="{{ m.cv }}"><i class="fas fa-file"></i>CV</a>{% else %}<span class="off" title="CV (not provided)"><i class="fas fa-file"></i>CV</span>{% endif %}
-      {%- if m.orcid %}<a class="on orcid" href="{{ m.orcid }}"><i class="ai ai-orcid"></i>ORCID</a>{% else %}<span class="off" title="ORCID (not provided)"><i class="ai ai-orcid"></i>ORCID</span>{% endif %}
-      {%- if m.github %}<a class="on gh" href="{{ m.github }}"><i class="fab fa-github"></i>GitHub</a>{% endif %}
-    </div>
-    {%- if m.interests %}
-    <ul>
-      {%- for i in m.interests %}
-      <li>{{ i }}</li>
-      {%- endfor %}
-    </ul>
     {%- endif %}
   </div>
 </div>
