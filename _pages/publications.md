@@ -243,10 +243,11 @@ toc: true
     display: inline-block;
     font-size: 14px;
     font-weight: 700;
-    color: #1f2937;
-    background: linear-gradient(180deg, #f8fafc 0%, #d1d5db 50%, #e5e7eb 100%);
-    border: 1px solid #9ca3af;
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.8);
+    color: #111827;
+    background: linear-gradient(180deg,#ffffff 0%,#f1f4f8 18%,#c9d0da 52%,#9ea8b6 82%,#b9c1cc 100%);
+    border: 1px solid #6b7280;
+    text-shadow: 0 1px 0 rgba(255,255,255,.75);
+    box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(0,0,0,.2);
     border-radius: 4px;
     padding: 2px 10px;
     line-height: 1.5;
