@@ -33,6 +33,21 @@
 #
 # To add a new paper: copy an entry, put it at the right place (newest first) and edit it.
 
+- title: 'TimePrune: Adaptive Temporal Resolution for Efficient Audio Large Language Models'
+  authors: '[Seongwoon Jo], Kyungseok Oh, Dongjun Kim and {Chanwoo Kim}*'
+  venue: Proc. International Conference on Learning Representations (ICLR 2027).
+  year: 2027
+  type: conference
+  short: ICLR
+  image: /assets/images/paper/iclr2027_timeprune.png
+  kiise: top
+  bibtex: |
+    @inproceedings{jo2027timeprune,
+      title     = {{TimePrune}: Adaptive Temporal Resolution for Efficient Audio Large Language Models},
+      author    = {Jo, Seongwoon and Oh, Kyungseok and Kim, Dongjun and Kim, Chanwoo},
+      booktitle = {Proc. International Conference on Learning Representations (ICLR)},
+      year      = {2027}
+    }
 - title: 'GRIT: Graph-Guided Refinement and Post-Retrieval Intent-Set Arbitration for Target-Free Out-of-Domain Multi-Intent Detection'
   authors: '[Hyunku Kang], Ireh Kim, Eunseo Choi and {Chanwoo Kim}*'
   venue: Proc. AAAI Conference on Artificial Intelligence (AAAI-27), Feb. 2027.

@@ -108,6 +108,7 @@ sections:
       sequence: rrrrrrrrrr
       img: /assets/images/member/yerinegg.jpg
   - name: Seongwoon Cho
+    aka: Seongwoon Jo   # spelling used on papers (for the venue badges)
     name_ko: 조성운
     photo: /assets/images/member/seoungwoon.jpg
     email: swjo@korea.ac.kr

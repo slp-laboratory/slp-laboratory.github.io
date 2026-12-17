@@ -30,6 +30,7 @@
     {%- capture gold -%}{%- endcapture -%}{%- capture silver -%}{%- endcapture -%}
     {%- for p in site.data.publications -%}
       {%- assign lead = p.authors | slice: 0, fa.size -%}
+      {%- if m.aka -%}{%- assign fa2 = "[" | append: m.aka | append: "]" -%}{%- assign lead2 = p.authors | slice: 0, fa2.size -%}{%- if lead2 == fa2 -%}{%- assign lead = fa -%}{%- endif -%}{%- endif -%}
       {%- if lead == fa -%}
         {%- assign tier = "" -%}
         {%- if p.jcr -%}{%- assign jt = p.jcr.top | plus: 0 -%}{%- if jt <= 10 -%}{%- assign tier = "gold" -%}{%- elsif jt <= 25 -%}{%- assign tier = "silver" -%}{%- endif -%}{%- endif -%}
