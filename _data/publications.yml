@@ -41,6 +41,7 @@
   short: ICLR
   image: /assets/images/paper/iclr2027_timeprune.png
   kiise: top
+  accept_rate: '24'
   bibtex: |
     @inproceedings{jo2027timeprune,
       title     = {{TimePrune}: Adaptive Temporal Resolution for Efficient Audio Large Language Models},
