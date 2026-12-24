@@ -92,6 +92,15 @@ title: "Projects"
   .proj-grant code { font-family: Consolas, Menlo, monospace; font-size: 14px; color: #0b2545; background: #f3f4f6; border: 1px solid #e5e7eb; border-radius: 4px; padding: 1px 6px; }
   .proj-period { font-size: 14px; font-style: italic; color: #555; margin: 0; }
   .proj-wrap .hidden { display: none; }
+  /* Click a thumbnail to open it large. */
+  img.proj-thumb { cursor: zoom-in; }
+  .proj-lightbox { position: fixed; inset: 0; z-index: 10000; display: none; align-items: center; justify-content: center;
+    padding: 24px; background: rgba(10, 15, 30, .82); cursor: zoom-out; }
+  .proj-lightbox.open { display: flex; }
+  .proj-lightbox img { max-width: min(1400px, 95vw); max-height: 90vh; background: #fff; border-radius: 6px;
+    box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+  .proj-lightbox .lb-close { position: absolute; top: 14px; right: 22px; color: #fff; font-size: 38px; line-height: 1;
+    background: none; border: 0; cursor: pointer; }
 
   @media (max-width: 640px) {
     .proj-item { flex-direction: column; gap: 12px; }
@@ -198,5 +207,21 @@ title: "Projects"
         apply(b.getAttribute('data-filter'));
       });
     });
+  })();
+</script>
+
+<div class="proj-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged figure"><button class="lb-close" type="button" aria-label="Close">&times;</button><img alt=""></div>
+<script>
+  (function () {
+    var box = document.querySelector('.proj-lightbox'), big = box.querySelector('img');
+    function close() { box.classList.remove('open'); big.removeAttribute('src'); document.body.style.overflow = ''; }
+    document.querySelectorAll('img.proj-thumb').forEach(function (im) {
+      im.addEventListener('click', function () {
+        big.src = im.currentSrc || im.src; big.alt = im.alt;
+        box.classList.add('open'); document.body.style.overflow = 'hidden';
+      });
+    });
+    box.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
   })();
 </script>
