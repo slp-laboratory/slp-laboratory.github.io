@@ -148,7 +148,7 @@ title: "Projects"
       {%- else -%}{% assign kl = "정부과제" %}
     {%- endcase %}
     <div class="proj-item" data-kind="{{ p.kind }}"{% if p.role %} data-role="{{ p.role }}"{% endif %}>
-      <img class="proj-thumb" src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy">
+      {% if p.image %}<img class="proj-thumb" src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy">{% else %}<div class="proj-thumb"></div>{% endif %}
       <div class="proj-info">
         <p class="proj-meta"><span class="proj-no {{ p.kind }}">{{ num }}</span><span class="proj-kind {{ p.kind }}">{{ kl }}</span>{% if p.end >= today %}<span class="proj-status on">진행중 · Ongoing</span>{% else %}<span class="proj-status off">종료 · Completed</span>{% endif %}</p>
         {% if p.role %}<p class="proj-rolerow">{%- case p.role -%}

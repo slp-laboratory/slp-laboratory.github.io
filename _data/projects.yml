@@ -5,6 +5,14 @@
 #   pl = 세부과제 책임자 (Project Leader, bronze) | member = 참여연구원 (grey)
 # grant_no: 과제번호 (e.g. RS-2026-25600470), shown under the sponsor line. For multi-year grants whose number changes yearly, keep the current year's.
 # start / end: "YYYY-MM-DD" (keep the quotes). Ongoing/completed status is computed at build time.
+# image: optional -- leave it out to show a blank grey placeholder.
+
+- title: AI 기반 음원 분리 품질 평가 연구개발
+  role: pi
+  sponsor: (주) 휘릭에이아이
+  kind: industry
+  start: '2026-12-10'
+  end: '2027-03-10'
 
 - title: 오디오 딥페이크 탐지 취약성 데이터 생성 파이프라인 SW
   role: pi
