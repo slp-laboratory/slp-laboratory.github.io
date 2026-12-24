@@ -13,7 +13,7 @@
   kind: industry
   start: '2026-12-10'
   end: '2027-03-10'
-  image: /assets/images/projects/source_separation_quality.jpg
+  image: /assets/images/projects/source_separation_quality.png
 
 - title: 오디오 딥페이크 탐지 취약성 데이터 생성 파이프라인 SW
   role: pi
