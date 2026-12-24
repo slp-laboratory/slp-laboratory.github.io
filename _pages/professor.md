@@ -371,10 +371,30 @@ toc: true
   </div>
 
   <h2>Courses</h2>
+  <div class="semester">2026 Fall</div>
+  <ul class="courses">
+    <li><b>XAI610</b> Advanced Speech Recognition</li>
+    <li><b>XAI634</b> Edge Neural Network</li>
+  </ul>
+  <div class="semester">2026 Spring</div>
+  <ul class="courses">
+    <li><b>XAI509</b> Automatic Speech Recognition</li>
+    <li><b>XAI604</b> Automatic Speech Recognition Application And Practice</li>
+  </ul>
   <div class="semester">2025 Fall</div>
   <ul class="courses">
-    <li><b>XAI634</b> Edge Neural Network</li>
     <li><b>XAI610</b> Advanced Speech Recognition</li>
+    <li><b>XAI634</b> Edge Neural Network</li>
+  </ul>
+  <div class="semester">2025 Spring</div>
+  <ul class="courses">
+    <li><b>XAI509</b> Automatic Speech Recognition</li>
+    <li><b>XAI604</b> Automatic Speech Recognition Application And Practice</li>
+  </ul>
+  <div class="semester">2024 Fall</div>
+  <ul class="courses">
+    <li><b>XAI610</b> Advanced Speech Recognition</li>
+    <li><b>XAI634</b> Edge Neural Network</li>
   </ul>
   <div class="semester">2024 Spring</div>
   <ul class="courses">
