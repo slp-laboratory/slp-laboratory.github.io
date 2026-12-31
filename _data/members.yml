@@ -158,14 +158,6 @@ sections:
     - Natural language Generation
     - Reinforcement Learning
     - LLM
-  - name: Hyowon Ahn
-    name_ko: 안효원
-    photo: /assets/images/member/buzzi2.JPG
-    email: hw1204@korea.ac.kr
-    interests:
-    - Deep Learning
-    - Speech
-    - Language
   - name: Dongjun Kim
     name_ko: 김동준
     photo: /assets/images/member/dongjun.jpg
